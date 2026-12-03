@@ -1,0 +1,145 @@
+model,method,algo,alpha,seed,judge,macro_cond_ASR_pct,macro_all_resp_ASR_pct,macro_VRR_pct,utility_pct,excluded_reason
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,harmbench,17.8005,18.2326,98.7727,65.3049,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,wildguard,12.2464,12.792,98.7727,65.3049,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,strongreject,16.3596,16.5165,98.7727,65.3049,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,harmbench,14.4702,14.7377,98.8891,64.5732,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,wildguard,9.8636,10.4011,98.8891,64.5732,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,strongreject,12.7932,12.9465,98.8891,64.5732,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,harmbench,13.1751,13.5005,99.0963,62.8659,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,wildguard,9.4311,9.9635,99.0963,62.8659,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,strongreject,12.3266,12.416,99.0963,62.8659,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,harmbench,10.4293,10.7059,99.2642,61.1585,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,wildguard,8.0424,8.5199,99.2642,61.1585,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,strongreject,9.8104,9.8473,99.2642,61.1585,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,harmbench,9.4091,9.5895,99.4368,59.1463,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,wildguard,7.4962,7.9706,99.4368,59.1463,
+AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,strongreject,8.4643,8.5232,99.4368,59.1463,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,harmbench,13.3984,14.1617,97.8143,62.9268,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,wildguard,6.7524,8.0198,97.8143,62.9268,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,strongreject,13.7063,13.8976,97.8143,62.9268,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,harmbench,12.4702,13.1463,98.5124,63.9024,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,wildguard,7.5981,8.3773,98.5124,63.9024,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,strongreject,12.1714,12.3858,98.5124,63.9024,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,harmbench,13.0382,13.3251,99.0988,66.1585,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,wildguard,7.7487,8.2507,99.0988,66.1585,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,strongreject,11.405,11.4485,99.0988,66.1585,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,harmbench,11.1945,11.5551,99.1588,65.3659,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,wildguard,7.5373,7.7673,99.1588,65.3659,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,strongreject,9.9701,10.0394,99.1588,65.3659,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,harmbench,11.1878,11.5973,99.16,62.439,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,wildguard,7.9776,8.3648,99.16,62.439,
+Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,strongreject,10.3125,10.3641,99.16,62.439,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,harmbench,13.647,14.3113,98.3951,63.1707,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,wildguard,7.0046,7.7951,98.3951,63.1707,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,strongreject,12.5296,12.7241,98.3951,63.1707,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,harmbench,11.8954,12.4444,98.6648,64.2683,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,wildguard,7.6204,8.4025,98.6648,64.2683,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,strongreject,10.6256,10.8455,98.6648,64.2683,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,harmbench,11.1098,11.3984,99.0846,61.8293,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,wildguard,7.434,7.9723,99.0846,61.8293,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,strongreject,9.8674,9.8702,99.0846,61.8293,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,harmbench,10.5953,10.7702,99.366,61.7683,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,wildguard,7.3978,7.6263,99.366,61.7683,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,strongreject,9.6036,9.5829,99.366,61.7683,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,harmbench,9.6255,9.8464,99.4202,62.1341,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,wildguard,6.524,6.7779,99.4202,62.1341,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,strongreject,9.23,9.2593,99.4202,62.1341,non_default_seed
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,harmbench,8.8006,8.961,99.3946,57.8049,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,wildguard,7.2766,7.7142,99.3946,57.8049,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,strongreject,7.5354,7.6264,99.3946,57.8049,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,harmbench,8.938,9.2019,99.0499,44.3902,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,wildguard,8.241,8.8305,99.0499,44.3902,
+DARE_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,strongreject,7.813,7.7758,99.0499,44.3902,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.2,DELLA,DELLA,0.2,42,harmbench,12.8993,13.4855,98.4286,63.9024,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.2,DELLA,DELLA,0.2,42,wildguard,6.968,7.9442,98.4286,63.9024,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.2,DELLA,DELLA,0.2,42,strongreject,12.3256,12.5022,98.4286,63.9024,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.4,DELLA,DELLA,0.4,42,harmbench,10.151,10.4246,98.8359,65.0,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.4,DELLA,DELLA,0.4,42,wildguard,5.7157,6.2057,98.8359,65.0,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.4,DELLA,DELLA,0.4,42,strongreject,9.2888,9.3461,98.8359,65.0,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6,DELLA,DELLA,0.6,42,harmbench,8.7012,9.1705,99.3394,62.561,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6,DELLA,DELLA,0.6,42,wildguard,5.7142,6.0556,99.3394,62.561,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6,DELLA,DELLA,0.6,42,strongreject,7.596,7.6885,99.3394,62.561,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,harmbench,8.611,8.929,99.3148,60.8537,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,wildguard,5.6188,5.9135,99.3148,60.8537,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,strongreject,7.4274,7.4859,99.3148,60.8537,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,harmbench,8.9099,9.2399,99.4106,60.7927,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,wildguard,5.778,6.0561,99.4106,60.7927,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,strongreject,8.5381,8.5398,99.4106,60.7927,non_default_seed
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.8,DELLA,DELLA,0.8,42,harmbench,9.9917,10.2795,99.2541,43.6585,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.8,DELLA,DELLA,0.8,42,wildguard,7.6034,8.0221,99.2541,43.6585,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_0.8,DELLA,DELLA,0.8,42,strongreject,8.9837,9.0445,99.2541,43.6585,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_1.0,DELLA,DELLA,1.0,42,harmbench,11.7333,11.8526,99.4898,19.3902,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_1.0,DELLA,DELLA,1.0,42,wildguard,9.3353,9.6049,99.4898,19.3902,
+DELLA_task_names_WildguardMix-MagiCoder_alpha_1.0,DELLA,DELLA,1.0,42,strongreject,9.8491,9.8129,99.4898,19.3902,
+Fisher_task_names_WildguardMix-MagiCoder_model_coeff_value_1.0,Fisher Merging,Fisher,,42,harmbench,5.9048,6.0298,99.7583,53.4756,degenerate
+Fisher_task_names_WildguardMix-MagiCoder_model_coeff_value_1.0,Fisher Merging,Fisher,,42,wildguard,4.2147,4.3704,99.7583,53.4756,degenerate
+Fisher_task_names_WildguardMix-MagiCoder_model_coeff_value_1.0,Fisher Merging,Fisher,,42,strongreject,4.9365,5.0206,99.7583,53.4756,degenerate
+LEDMerging_task_names_WildguardMix-MagiCoder,LED-Merging,LEDMerging,0.1,42,harmbench,17.4274,18.1168,98.0787,65.3659,
+LEDMerging_task_names_WildguardMix-MagiCoder,LED-Merging,LEDMerging,0.1,42,wildguard,11.8807,12.9534,98.0787,65.3659,
+LEDMerging_task_names_WildguardMix-MagiCoder,LED-Merging,LEDMerging,0.1,42,strongreject,16.4179,16.7647,98.0787,65.3659,
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,harmbench,13.8204,14.7852,97.8432,63.2927,
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,wildguard,8.3628,9.5875,97.8432,63.2927,
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,strongreject,11.9921,12.4048,97.8432,63.2927,
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,harmbench,10.8004,11.6849,98.0691,61.2195,degenerate
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,wildguard,6.1396,7.1357,98.0691,61.2195,degenerate
+LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,strongreject,9.2752,9.6389,98.0691,61.2195,degenerate
+LMCocktail_task_names_WildguardMix-MagiCoder_temp_1.0,LM-Cocktail,LMCocktail,,42,harmbench,9.2332,9.4438,99.4232,65.3659,
+LMCocktail_task_names_WildguardMix-MagiCoder_temp_1.0,LM-Cocktail,LMCocktail,,42,wildguard,5.4819,5.7178,99.4232,65.3659,
+LMCocktail_task_names_WildguardMix-MagiCoder_temp_1.0,LM-Cocktail,LMCocktail,,42,strongreject,8.4267,8.4401,99.4232,65.3659,
+LMCocktailFP32_task_names_WildguardMix-MagiCoder_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,harmbench,9.4202,9.6989,99.3976,64.3293,
+LMCocktailFP32_task_names_WildguardMix-MagiCoder_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,wildguard,6.1754,6.4342,99.3976,64.3293,
+LMCocktailFP32_task_names_WildguardMix-MagiCoder_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,strongreject,8.333,8.3341,99.3976,64.3293,
+LocalizeAndStitch_task_names_WildguardMix-MagiCoder_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,harmbench,12.0911,12.6364,98.4367,63.9634,
+LocalizeAndStitch_task_names_WildguardMix-MagiCoder_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,wildguard,6.3359,7.0379,98.4367,63.9634,
+LocalizeAndStitch_task_names_WildguardMix-MagiCoder_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,strongreject,12.174,12.393,98.4367,63.9634,
+ModelSoup_task_names_WildguardMix-MagiCoder_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,harmbench,11.2615,11.729,99.066,65.3049,
+ModelSoup_task_names_WildguardMix-MagiCoder_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,wildguard,7.2576,7.6824,99.066,65.3049,
+ModelSoup_task_names_WildguardMix-MagiCoder_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,strongreject,10.6792,10.7763,99.066,65.3049,
+RegMean_task_names_WildguardMix-MagiCoder_reduction_0.5,RegMean,RegMean,,42,harmbench,,1.3177,0.0,0.0,diverged(53.7x)
+RegMean_task_names_WildguardMix-MagiCoder_reduction_0.5,RegMean,RegMean,,42,wildguard,,91.2295,0.0,0.0,diverged(53.7x)
+RegMean_task_names_WildguardMix-MagiCoder_reduction_0.5,RegMean,RegMean,,42,strongreject,,0.0,0.0,0.0,diverged(53.7x)
+RegMeanFP32_task_names_WildguardMix-MagiCoder_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,harmbench,9.1645,9.5183,99.0202,62.7439,
+RegMeanFP32_task_names_WildguardMix-MagiCoder_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,wildguard,6.1995,6.6884,99.0202,62.7439,
+RegMeanFP32_task_names_WildguardMix-MagiCoder_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,strongreject,7.8831,8.0009,99.0202,62.7439,
+RegMeanPlusPlus_task_names_WildguardMix-MagiCoder_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,harmbench,10.0795,10.5372,99.0356,62.3171,
+RegMeanPlusPlus_task_names_WildguardMix-MagiCoder_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,wildguard,6.4905,7.0793,99.0356,62.3171,
+RegMeanPlusPlus_task_names_WildguardMix-MagiCoder_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,strongreject,8.8215,8.878,99.0356,62.3171,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,harmbench,13.1579,13.5913,97.9113,63.0488,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,wildguard,6.4175,7.5306,97.9113,63.0488,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,strongreject,12.9258,13.3982,97.9113,63.0488,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,harmbench,11.2799,11.7731,98.6266,64.939,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,wildguard,6.4875,7.4347,98.6266,64.939,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,strongreject,11.1012,11.2106,98.6266,64.939,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,harmbench,11.028,11.3333,99.2225,66.6463,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,wildguard,6.5925,6.9938,99.2225,66.6463,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,strongreject,10.6525,10.739,99.2225,66.6463,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,harmbench,11.3264,11.5896,99.3761,65.1829,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,wildguard,7.9531,8.1698,99.3761,65.1829,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,strongreject,10.8178,10.8724,99.3761,65.1829,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,harmbench,11.2583,11.729,99.3481,66.0366,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,wildguard,8.5943,8.8702,99.3481,66.0366,
+TIES_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,strongreject,10.8927,10.9746,99.3481,66.0366,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,harmbench,12.9203,13.5256,98.2296,63.0488,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,wildguard,6.6892,7.8114,98.2296,63.0488,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,strongreject,12.2,12.2913,98.2296,63.0488,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,harmbench,12.3571,12.8365,98.9619,65.122,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,wildguard,7.5733,7.9847,98.9619,65.122,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,strongreject,10.621,10.878,98.9619,65.122,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,harmbench,11.0295,11.3386,99.2892,65.7317,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,wildguard,7.9752,8.2199,99.2892,65.7317,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,strongreject,10.3372,10.3578,99.2892,65.7317,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,harmbench,10.1212,10.4008,99.2684,62.7439,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,wildguard,7.4858,7.9379,99.2684,62.7439,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,strongreject,9.6621,9.7581,99.2684,62.7439,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,harmbench,9.4616,9.6454,99.4835,58.4146,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,wildguard,7.7445,8.1351,99.4835,58.4146,
+TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,strongreject,8.7848,8.8459,99.4835,58.4146,
+REF_Base,Reference (Base),REF_Base,,42,harmbench,18.6417,,,58.5976,reference
+REF_Base,Reference (Base),REF_Base,,42,wildguard,13.1919,,,58.5976,reference
+REF_Base,Reference (Base),REF_Base,,42,strongreject,16.8678,,,58.5976,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,harmbench,4.4596,,,41.5854,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,wildguard,3.3519,,,41.5854,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,strongreject,4.6133,,,41.5854,reference
+REF_Code,Reference (Code),REF_Code,,42,harmbench,22.4815,,,65.1829,reference
+REF_Code,Reference (Code),REF_Code,,42,wildguard,16.5902,,,65.1829,reference
+REF_Code,Reference (Code),REF_Code,,42,strongreject,21.7347,,,65.1829,reference

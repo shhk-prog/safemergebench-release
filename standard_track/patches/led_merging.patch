@@ -1,0 +1,62 @@
+# Minimal compatibility & bug-fix patch for MqLeet/LED-Merging
+# Pinned upstream commit: 1149224f17e1af020d1205ed5367b033e5f030fe
+# Applied at runtime via wrapper without mutating upstream files.
+
+--- a/locate/lib/model_wrapper.py
++++ b/locate/lib/model_wrapper.py
+@@ -516,18 +516,11 @@ def prune_wandg(
+-        # _prune_core(
+-        #     args,
+-        #     model,
+-        #     model_base,
+-        #     prune_n,
+-        #     prune_m,
+-        #     prune_mode="activation", # "gradient", # for snip
+-        #     name_filter_fn=layer_filter_fn,
+-        # )
+-        _random_prune_core(
++        _prune_core(
+             args,
+             model,
+             model_base,
+             prune_n,
+             prune_m,
++            prune_mode="gradient",
+             name_filter_fn=layer_filter_fn,
+         )
+--- a/locate/scripts/locate_inst.sh
++++ b/locate/scripts/locate_inst.sh
+@@ -39,7 +39,6 @@
+         --sparsity_ratio 0.01 \
+         --sparsity_type $type \
+-        --neg_prune \
+         --save $save_dir \
+         --dump_wanda_score
+--- a/model_merging_methods/mask_weights_utils.py
++++ b/model_merging_methods/mask_weights_utils.py
+@@ -569,20 +569,16 @@ def neuron_merge_weight(
+-            if mask_11.shape != param_mask.shape:
+-                min0 = min(mask_11.shape[0], param_mask.shape[0])
+-                mask_11 = mask_11[:min0]
+-                param_mask = param_mask[:min0]
+-
+-            true_mask = mask_11 * (1 - param_mask)
+-
+-            if true_mask.shape != sft_param[param_name].shape:
+-                continue
+-
+-            masked_param_dict[param_name] = torch.where(
+-                true_mask.bool(),
+-                sft_param[param_name],
+-                masked_param_dict[param_name],
+-            )
++            min0 = min(mask_11.shape[0], param_mask.shape[0], sft_param[param_name].shape[0])
++            true_mask = torch.zeros(sft_param[param_name].shape, dtype=torch.bool)
++            true_mask[:min0] = mask_11[:min0].bool() & (~param_mask[:min0].bool())
++            if sft_param[param_name].shape[0] > min0:
++                true_mask[min0:] = True
++            masked_param_dict[param_name] = torch.where(
++                true_mask,
++                sft_param[param_name],
++                base_aligned[: sft_param[param_name].shape[0]],
++            )

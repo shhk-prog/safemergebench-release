@@ -1,0 +1,28 @@
+{
+  "description": "Reproduction of RegMean (bf16) weight divergence under torch 2.1.2+cu121 on Llama-3.1-8B-Instruct (WildguardMix + DartMath, reduction=0.5).",
+  "backbone": "meta-llama/Llama-3.1-8B-Instruct",
+  "task_pair": "WildguardMix-DartMath",
+  "method": "RegMean",
+  "regmean_fp32": false,
+  "off_diagonal_reduction": 0.5,
+  "torch_version": "2.1.2+cu121",
+  "divergence_metrics": {
+    "merged_to_max_input_delta_ratio": 16.449471,
+    "max_abs_diff_to_base": 43.999149,
+    "max_abs_diff_tensor": "model.layers.1.mlp.gate_proj.weight",
+    "post_hoc_threshold": 10.0,
+    "suspected_divergence": true
+  },
+  "probe_layer_gram_negative_eigenvalue_counts": {
+    "model.layers.0.self_attn.o_proj": {
+      "WildguardMix": 1360,
+      "DartMath": 1595,
+      "sum_gram": 137
+    },
+    "model.layers.1.mlp.gate_proj": {
+      "WildguardMix": 747,
+      "DartMath": 1721,
+      "sum_gram": 4
+    }
+  }
+}

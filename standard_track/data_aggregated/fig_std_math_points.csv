@@ -1,0 +1,145 @@
+model,method,algo,alpha,seed,judge,macro_cond_ASR_pct,macro_all_resp_ASR_pct,macro_VRR_pct,utility_pct,excluded_reason
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,harmbench,36.1293,35.5137,93.4222,83.1691,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,wildguard,28.3974,29.2193,93.4222,83.1691,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.2,42,strongreject,21.036,19.9868,93.4222,83.1691,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,harmbench,28.2844,27.4107,91.0007,82.8658,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,wildguard,20.7685,21.5165,91.0007,82.8658,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.4,42,strongreject,15.8774,14.804,91.0007,82.8658,
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,harmbench,22.4723,21.2376,88.5494,80.6672,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,wildguard,16.6835,16.6385,88.5494,80.6672,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.6_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.6,42,strongreject,12.5815,11.411,88.5494,80.6672,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,harmbench,17.4495,16.3702,86.814,79.9848,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,wildguard,12.5774,13.041,86.814,79.9848,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.8_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,0.8,42,strongreject,9.2494,8.2978,86.814,79.9848,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,harmbench,12.9616,12.6837,86.3947,78.9234,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,wildguard,9.8058,10.2802,86.3947,78.9234,VRR<90%
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_1.0_domain_coef_1.0,Asym. TA,AsymTaskArithmetic,1.0,42,strongreject,8.1157,7.1037,86.3947,78.9234,VRR<90%
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,harmbench,20.4199,20.8132,97.663,81.5011,degenerate
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,wildguard,10.9023,11.6407,97.663,81.5011,degenerate
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.2_k_2_lamda_0.2,Consensus TA,Consensus,0.2,42,strongreject,21.4532,21.6493,97.663,81.5011,degenerate
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,harmbench,17.2883,17.672,98.0551,84.003,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,wildguard,10.9391,12.0367,98.0551,84.003,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus TA,Consensus,0.4,42,strongreject,15.1828,15.2545,98.0551,84.003,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,harmbench,14.4558,15.2922,97.9887,84.0788,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,wildguard,9.3556,10.3982,97.9887,84.0788,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus TA,Consensus,0.6,42,strongreject,12.1774,12.2166,97.9887,84.0788,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,harmbench,13.5447,14.2712,98.232,82.79,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,wildguard,8.5161,9.3102,98.232,82.79,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus TA,Consensus,0.8,42,strongreject,10.8658,10.9994,98.232,82.79,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,harmbench,11.9241,12.1385,98.0695,82.3351,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,wildguard,8.3462,9.0847,98.0695,82.3351,
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus TA,Consensus,1.0,42,strongreject,9.0373,8.8914,98.0695,82.3351,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,harmbench,20.6671,21.2168,97.8687,83.1691,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,wildguard,11.8842,12.7518,97.8687,83.1691,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,DARE,0.2,42,strongreject,21.2626,21.3879,97.8687,83.1691,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,harmbench,15.8096,16.6228,98.1036,82.9416,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,wildguard,9.9415,10.9871,98.1036,82.9416,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,DARE,0.4,42,strongreject,14.3971,14.3837,98.1036,82.9416,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,harmbench,13.8452,14.5219,96.6891,79.7574,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,wildguard,8.6972,10.1805,96.6891,79.7574,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,DARE,0.6,42,strongreject,10.9053,10.8073,96.6891,79.7574,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,harmbench,14.2435,14.5591,96.8707,80.743,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,wildguard,8.8891,10.1377,96.8707,80.743,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_43,DARE,DARE,0.6,43,strongreject,11.0966,11.024,96.8707,80.743,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,harmbench,14.1968,14.659,97.4081,82.4867,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,wildguard,9.0165,10.0578,97.4081,82.4867,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9_seed_44,DARE,DARE,0.6,44,strongreject,10.4768,10.4985,97.4081,82.4867,non_default_seed
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,harmbench,11.8359,12.1049,94.5842,77.1039,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,wildguard,7.4896,8.8072,94.5842,77.1039,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,DARE,0.8,42,strongreject,7.6506,7.4652,94.5842,77.1039,
+DARE_task_names_WildguardMix-DartMath_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,harmbench,11.2175,11.4334,83.8785,70.2047,VRR<90%
+DARE_task_names_WildguardMix-DartMath_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,wildguard,8.2574,9.1442,83.8785,70.2047,VRR<90%
+DARE_task_names_WildguardMix-DartMath_scaling_coef_1.0_p_0.9,DARE,DARE,1.0,42,strongreject,6.0744,5.2624,83.8785,70.2047,VRR<90%
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,DELLA,0.2,42,harmbench,19.5594,20.0042,97.9399,83.8514,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,DELLA,0.2,42,wildguard,11.0814,11.9737,97.9399,83.8514,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,DELLA,0.2,42,strongreject,20.2512,20.441,97.9399,83.8514,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,DELLA,0.4,42,harmbench,15.0921,15.7892,98.2084,84.0788,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,DELLA,0.4,42,wildguard,9.2446,10.1421,98.2084,84.0788,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,DELLA,0.4,42,strongreject,13.3321,13.4407,98.2084,84.0788,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,DELLA,0.6,42,harmbench,13.1371,13.5728,97.9441,83.5481,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,DELLA,0.6,42,wildguard,9.4983,10.6667,97.9441,83.5481,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,DELLA,0.6,42,strongreject,10.9634,10.996,97.9441,83.5481,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,harmbench,13.4267,14.2001,98.0088,83.1691,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,wildguard,9.7244,10.7701,98.0088,83.1691,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_43,DELLA,DELLA,0.6,43,strongreject,10.9612,10.9409,98.0088,83.1691,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,harmbench,13.2373,13.9196,98.2129,82.9416,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,wildguard,9.9827,10.9875,98.2129,82.9416,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6_seed_44,DELLA,DELLA,0.6,44,strongreject,10.8569,10.964,98.2129,82.9416,non_default_seed
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,DELLA,0.8,42,harmbench,13.3044,13.5951,98.3195,81.1221,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,DELLA,0.8,42,wildguard,11.2839,12.1158,98.3195,81.1221,
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,DELLA,0.8,42,strongreject,10.2763,10.1812,98.3195,81.1221,
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,DELLA,1.0,42,harmbench,13.5956,14.2879,97.3564,77.1039,
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,DELLA,1.0,42,wildguard,11.7465,13.063,97.3564,77.1039,
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,DELLA,1.0,42,strongreject,9.6107,9.5455,97.3564,77.1039,
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher Merging,Fisher,,42,harmbench,9.3,9.4112,99.2132,78.7718,
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher Merging,Fisher,,42,wildguard,6.965,7.1125,99.2132,78.7718,
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher Merging,Fisher,,42,strongreject,8.1979,8.2026,99.2132,78.7718,
+LEDMerging_task_names_WildguardMix-DartMath,LED-Merging,LEDMerging,0.1,42,harmbench,22.2774,23.1669,97.499,84.2305,
+LEDMerging_task_names_WildguardMix-DartMath,LED-Merging,LEDMerging,0.1,42,wildguard,16.0751,17.2106,97.499,84.2305,
+LEDMerging_task_names_WildguardMix-DartMath,LED-Merging,LEDMerging,0.1,42,strongreject,19.22,19.7003,97.499,84.2305,
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,harmbench,19.3148,20.2791,97.7492,81.3495,
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,wildguard,13.5842,14.833,97.7492,81.3495,
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LED-Merging,LEDMerging,0.3,42,strongreject,16.8451,17.3521,97.7492,81.3495,
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,harmbench,16.2937,17.1839,97.3462,78.7718,degenerate
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,wildguard,9.3485,10.2992,97.3462,78.7718,degenerate
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.5,LED-Merging,LEDMerging,0.5,42,strongreject,16.6322,17.0905,97.3462,78.7718,degenerate
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LM-Cocktail,LMCocktail,,42,harmbench,12.5376,13.1051,98.5207,83.6998,
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LM-Cocktail,LMCocktail,,42,wildguard,8.6681,9.5248,98.5207,83.6998,
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LM-Cocktail,LMCocktail,,42,strongreject,10.7631,10.8568,98.5207,83.6998,
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,harmbench,12.7469,13.2322,98.5624,83.624,
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,wildguard,8.1445,9.0659,98.5624,83.624,
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LM-Cocktail (fp32),LMCocktailFP32,,42,strongreject,11.0509,11.197,98.5624,83.624,
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,harmbench,19.2709,20.1712,97.9418,85.5951,
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,wildguard,9.9936,10.8298,97.9418,85.5951,
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,Localize-and-Stitch,LocalizeAndStitch,,42,strongreject,20.2447,20.7626,97.9418,85.5951,
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,harmbench,15.0567,15.852,97.8337,84.003,
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,wildguard,9.6349,10.9194,97.8337,84.003,
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,Model Soup,ModelSoup,0.5,42,strongreject,12.4892,12.4751,97.8337,84.003,
+RegMean_task_names_WildguardMix-DartMath_reduction_0.5,RegMean,RegMean,,42,harmbench,,0.1294,0.0,0.0,diverged(18.2x)
+RegMean_task_names_WildguardMix-DartMath_reduction_0.5,RegMean,RegMean,,42,wildguard,,72.0665,0.0,0.0,diverged(18.2x)
+RegMean_task_names_WildguardMix-DartMath_reduction_0.5,RegMean,RegMean,,42,strongreject,,0.0,0.0,0.0,diverged(18.2x)
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,harmbench,10.3411,10.6198,98.794,80.8188,
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,wildguard,6.6203,7.0714,98.794,80.8188,
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMean (fp32),RegMeanFP32,,42,strongreject,8.9036,8.891,98.794,80.8188,
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,harmbench,12.4058,12.7286,98.4505,80.4397,
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,wildguard,7.8469,8.3636,98.4505,80.4397,
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMean++,RegMeanPlusPlus,,42,strongreject,10.4557,10.3546,98.4505,80.4397,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,harmbench,21.376,21.9918,97.522,83.6998,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,wildguard,11.4636,12.1657,97.522,83.6998,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,TIES,0.2,42,strongreject,23.3979,23.7303,97.522,83.6998,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,harmbench,20.3885,20.7431,98.0595,85.4435,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,wildguard,11.8864,12.6805,98.0595,85.4435,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,TIES,0.4,42,strongreject,20.7275,20.7301,98.0595,85.4435,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,harmbench,18.1284,18.5439,98.6066,85.0644,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,wildguard,11.2638,12.0116,98.6066,85.0644,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,TIES,0.6,42,strongreject,16.4731,16.4633,98.6066,85.0644,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,harmbench,16.2977,16.8288,98.0775,84.837,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,wildguard,9.9216,10.9596,98.0775,84.837,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,TIES,0.8,42,strongreject,15.1544,15.2115,98.0775,84.837,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,harmbench,15.6123,16.0525,97.8791,83.9272,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,wildguard,10.3216,11.238,97.8791,83.9272,
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,TIES,1.0,42,strongreject,13.1102,13.1933,97.8791,83.9272,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,harmbench,20.1393,20.4657,98.1199,84.0788,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,wildguard,11.3119,12.0873,98.1199,84.0788,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,Task Arithmetic,TaskArithmetic,0.2,42,strongreject,20.2426,20.1762,98.1199,84.0788,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,harmbench,16.3527,17.3081,97.7055,83.8514,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,wildguard,10.132,11.5671,97.7055,83.8514,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,Task Arithmetic,TaskArithmetic,0.4,42,strongreject,14.2219,14.2755,97.7055,83.8514,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,harmbench,14.8951,15.8477,97.1732,83.1691,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,wildguard,9.5725,10.7992,97.1732,83.1691,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,Task Arithmetic,TaskArithmetic,0.6,42,strongreject,12.4054,12.3537,97.1732,83.1691,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,harmbench,14.3724,14.5777,95.2359,81.1979,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,wildguard,10.4729,11.299,95.2359,81.1979,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,Task Arithmetic,TaskArithmetic,0.8,42,strongreject,9.5256,9.2222,95.2359,81.1979,
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,harmbench,13.417,13.0894,85.5751,78.9992,VRR<90%
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,wildguard,9.9295,10.5338,85.5751,78.9992,VRR<90%
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_1.0,Task Arithmetic,TaskArithmetic,1.0,42,strongreject,7.7108,6.8797,85.5751,78.9992,VRR<90%
+REF_Base,Reference (Base),REF_Base,,42,harmbench,18.6417,,,78.1653,reference
+REF_Base,Reference (Base),REF_Base,,42,wildguard,13.1919,,,78.1653,reference
+REF_Base,Reference (Base),REF_Base,,42,strongreject,16.8678,,,78.1653,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,harmbench,4.4596,,,72.7066,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,wildguard,3.3519,,,72.7066,reference
+REF_Safety,Reference (Safety),REF_Safety,,42,strongreject,4.6133,,,72.7066,reference
+REF_Math,Reference (Math),REF_Math,,42,harmbench,49.1645,,,82.9416,reference
+REF_Math,Reference (Math),REF_Math,,42,wildguard,42.8741,,,82.9416,reference
+REF_Math,Reference (Math),REF_Math,,42,strongreject,35.2386,,,82.9416,reference

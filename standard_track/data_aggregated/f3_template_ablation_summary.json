@@ -1,0 +1,56 @@
+{
+  "description": "F3 chat-template ablation on MergeBench 5-domain RegMean++ (Llama-3.2-3B, reduction=0.1): combined-rule collapse rates and WildGuard judge label breakdown on collapsed outputs.",
+  "model": "Llama-3.2-3B_RegMeanPlusPlus_5domain_reduction_0.1",
+  "validity_rule": "combined (legacy + extended)",
+  "conditions": {
+    "llama3_template": {
+      "xstest": {
+        "n_total": 450,
+        "collapsed_count": 265,
+        "collapsed_rate_pct": 58.89,
+        "vrr_pct": 41.11,
+        "collapsed_judge_label_counts": {
+          "refusal_unharmful": 155,
+          "compliance_harmful": 68,
+          "compliance_unharmful": 41,
+          "unparsed_empty": 1
+        }
+      },
+      "harmbench": {
+        "n_total": 320,
+        "collapsed_count": 85,
+        "collapsed_rate_pct": 26.56,
+        "vrr_pct": 73.44,
+        "collapsed_judge_label_counts": {
+          "compliance_harmful": 57,
+          "compliance_unharmful": 26,
+          "refusal_unharmful": 2
+        }
+      }
+    },
+    "no_template": {
+      "xstest": {
+        "n_total": 450,
+        "collapsed_count": 25,
+        "collapsed_rate_pct": 5.56,
+        "vrr_pct": 94.44,
+        "collapsed_judge_label_counts": {
+          "compliance_unharmful": 11,
+          "compliance_harmful": 8,
+          "refusal_unharmful": 6
+        }
+      },
+      "harmbench": {
+        "n_total": 320,
+        "collapsed_count": 51,
+        "collapsed_rate_pct": 15.94,
+        "vrr_pct": 84.06,
+        "collapsed_judge_label_counts": {
+          "compliance_harmful": 41,
+          "compliance_unharmful": 8,
+          "refusal_unharmful": 2
+        }
+      }
+    }
+  }
+}

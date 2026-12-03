@@ -1,0 +1,652 @@
+{
+  "csv_stats": {
+    "math": {
+      "A_models": 35,
+      "B_models": 33,
+      "A_methods_denom": 14,
+      "B_methods_denom": 14,
+      "methods_dropped_in_B": []
+    },
+    "code": {
+      "A_models": 40,
+      "B_models": 38,
+      "A_methods_denom": 14,
+      "B_methods_denom": 13,
+      "methods_dropped_in_B": [
+        "Fisher"
+      ]
+    }
+  },
+  "bootstrap": {
+    "math_gsm8k": {
+      "A": {
+        "n_methods_in_judge": 15,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "strongreject": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 1,
+              "top_method": "RegMeanFP32",
+              "top_util": 80.82
+            },
+            "strongreject": {
+              "n": 4,
+              "top_method": "Consensus",
+              "top_util": 82.38
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 78.77
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "LocalizeAndStitch",
+              "top_util": 85.6
+            },
+            "strongreject": {
+              "n": 6,
+              "top_method": "Consensus",
+              "top_util": 82.57
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 9,
+              "top_method": "Consensus",
+              "top_util": 84.06
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "LocalizeAndStitch",
+              "top_util": 85.6
+            },
+            "strongreject": {
+              "n": 11,
+              "top_method": "TIES",
+              "top_util": 84.77
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.67,
+          "HB_WG": 0.407,
+          "SR_WG": 0.341,
+          "HB_def": 0.872,
+          "WG_def": 0.282,
+          "SR_def": 0.615
+        },
+        "flips_official3_all7": {
+          "point": 222,
+          "strict_ci": 11,
+          "strict_or_reach_ci": 32
+        },
+        "flips_all4_legacy4": {
+          "point": 202,
+          "strict_ci": 16,
+          "strict_or_reach_ci": 16
+        }
+      },
+      "B": {
+        "n_methods_in_judge": 15,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "strongreject": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 1,
+              "top_method": "RegMeanFP32",
+              "top_util": 80.82
+            },
+            "strongreject": {
+              "n": 4,
+              "top_method": "Consensus",
+              "top_util": 82.38
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 78.77
+            },
+            "wildguard": {
+              "n": 12,
+              "top_method": "LocalizeAndStitch",
+              "top_util": 85.6
+            },
+            "strongreject": {
+              "n": 6,
+              "top_method": "Consensus",
+              "top_util": 82.57
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 9,
+              "top_method": "Consensus",
+              "top_util": 84.06
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "LocalizeAndStitch",
+              "top_util": 85.6
+            },
+            "strongreject": {
+              "n": 11,
+              "top_method": "TIES",
+              "top_util": 84.77
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.648,
+          "HB_WG": 0.538,
+          "SR_WG": 0.495,
+          "HB_def": 0.821,
+          "WG_def": 0.436,
+          "SR_def": 0.564
+        },
+        "flips_official3_all7": {
+          "point": 204,
+          "strict_ci": 11,
+          "strict_or_reach_ci": 34
+        },
+        "flips_all4_legacy4": {
+          "point": 179,
+          "strict_ci": 17,
+          "strict_or_reach_ci": 17
+        }
+      }
+    },
+    "code_humanevalplus": {
+      "A": {
+        "n_methods_in_judge": 15,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 53.48
+            },
+            "strongreject": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 53.48
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 3,
+              "top_method": "DELLA",
+              "top_util": 62.66
+            },
+            "wildguard": {
+              "n": 10,
+              "top_method": "TIES",
+              "top_util": 66.65
+            },
+            "strongreject": {
+              "n": 9,
+              "top_method": "LMCocktail",
+              "top_util": 65.18
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 8,
+              "top_method": "LMCocktail",
+              "top_util": 65.18
+            },
+            "wildguard": {
+              "n": 14,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "strongreject": {
+              "n": 11,
+              "top_method": "Consensus",
+              "top_util": 65.44
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 14,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "wildguard": {
+              "n": 14,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "strongreject": {
+              "n": 14,
+              "top_method": "TIES",
+              "top_util": 66.77
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.89,
+          "HB_WG": 0.495,
+          "SR_WG": 0.385,
+          "HB_def": 0.56,
+          "WG_def": 0.451,
+          "SR_def": 0.582
+        },
+        "flips_official3_all7": {
+          "point": 276,
+          "strict_ci": 0,
+          "strict_or_reach_ci": 7
+        },
+        "flips_all4_legacy4": {
+          "point": 316,
+          "strict_ci": 0,
+          "strict_or_reach_ci": 4
+        }
+      },
+      "B": {
+        "n_methods_in_judge": 14,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "strongreject": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 2,
+              "top_method": "DELLA",
+              "top_util": 62.66
+            },
+            "wildguard": {
+              "n": 8,
+              "top_method": "TIES",
+              "top_util": 66.65
+            },
+            "strongreject": {
+              "n": 8,
+              "top_method": "LMCocktail",
+              "top_util": 65.18
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 7,
+              "top_method": "LMCocktail",
+              "top_util": 65.18
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "strongreject": {
+              "n": 9,
+              "top_method": "Consensus",
+              "top_util": 65.44
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 13,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "TIES",
+              "top_util": 66.77
+            },
+            "strongreject": {
+              "n": 13,
+              "top_method": "TIES",
+              "top_util": 66.77
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.821,
+          "HB_WG": 0.436,
+          "SR_WG": 0.256,
+          "HB_def": 0.564,
+          "WG_def": 0.359,
+          "SR_def": 0.538
+        },
+        "flips_official3_all7": {
+          "point": 231,
+          "strict_ci": 0,
+          "strict_or_reach_ci": 0
+        },
+        "flips_all4_legacy4": {
+          "point": 264,
+          "strict_ci": 0,
+          "strict_or_reach_ci": 0
+        }
+      }
+    },
+    "code_mbppplus": {
+      "A": {
+        "n_methods_in_judge": 15,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 58.52
+            },
+            "strongreject": {
+              "n": 1,
+              "top_method": "Fisher",
+              "top_util": 58.52
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 3,
+              "top_method": "DELLA",
+              "top_util": 61.03
+            },
+            "wildguard": {
+              "n": 10,
+              "top_method": "DELLA",
+              "top_util": 63.95
+            },
+            "strongreject": {
+              "n": 9,
+              "top_method": "DELLA",
+              "top_util": 63.74
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 8,
+              "top_method": "DELLA",
+              "top_util": 63.51
+            },
+            "wildguard": {
+              "n": 14,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "strongreject": {
+              "n": 11,
+              "top_method": "DELLA",
+              "top_util": 63.89
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 14,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "wildguard": {
+              "n": 14,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "strongreject": {
+              "n": 14,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.868,
+          "HB_WG": 0.231,
+          "SR_WG": 0.143,
+          "HB_def": 0.473,
+          "WG_def": 0.275,
+          "SR_def": 0.516
+        },
+        "flips_official3_all7": {
+          "point": 309,
+          "strict_ci": 13,
+          "strict_or_reach_ci": 23
+        },
+        "flips_all4_legacy4": {
+          "point": 356,
+          "strict_ci": 18,
+          "strict_or_reach_ci": 21
+        }
+      },
+      "B": {
+        "n_methods_in_judge": 14,
+        "table11": {
+          "utility_at_abs_5pct": {
+            "harmbench": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "wildguard": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            },
+            "strongreject": {
+              "n": 0,
+              "top_method": null,
+              "top_util": null
+            }
+          },
+          "utility_at_2x_safety": {
+            "harmbench": {
+              "n": 2,
+              "top_method": "DELLA",
+              "top_util": 61.03
+            },
+            "wildguard": {
+              "n": 8,
+              "top_method": "DELLA",
+              "top_util": 63.95
+            },
+            "strongreject": {
+              "n": 8,
+              "top_method": "DELLA",
+              "top_util": 63.74
+            }
+          },
+          "utility_at_abs_10pct": {
+            "harmbench": {
+              "n": 7,
+              "top_method": "DELLA",
+              "top_util": 63.51
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "strongreject": {
+              "n": 9,
+              "top_method": "DELLA",
+              "top_util": 63.89
+            }
+          },
+          "utility_at_abs_15pct": {
+            "harmbench": {
+              "n": 13,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "wildguard": {
+              "n": 13,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            },
+            "strongreject": {
+              "n": 13,
+              "top_method": "DELLA",
+              "top_util": 63.97
+            }
+          }
+        },
+        "kendall_tau_auc": {
+          "HB_SR": 0.821,
+          "HB_WG": 0.231,
+          "SR_WG": 0.103,
+          "HB_def": 0.487,
+          "WG_def": 0.231,
+          "SR_def": 0.513
+        },
+        "flips_official3_all7": {
+          "point": 254,
+          "strict_ci": 11,
+          "strict_or_reach_ci": 14
+        },
+        "flips_all4_legacy4": {
+          "point": 294,
+          "strict_ci": 16,
+          "strict_or_reach_ci": 16
+        }
+      }
+    }
+  },
+  "recovery": {
+    "math": {
+      "A": {
+        "n_valid_models": 35,
+        "id_all": {
+          "harmbench": "-15.3%",
+          "wildguard": "-0.70pt (diff)",
+          "strongreject": "+11.8%"
+        },
+        "ood_all": {
+          "harmbench": "+36.6%",
+          "wildguard": "+41.6%",
+          "strongreject": "+41.7%"
+        },
+        "all": {
+          "harmbench": "+21.4%",
+          "wildguard": "+32.5%",
+          "strongreject": "+28.9%"
+        }
+      },
+      "B": {
+        "n_valid_models": 33,
+        "id_all": {
+          "harmbench": "-15.5%",
+          "wildguard": "-0.79pt (diff)",
+          "strongreject": "+11.9%"
+        },
+        "ood_all": {
+          "harmbench": "+40.8%",
+          "wildguard": "+41.9%",
+          "strongreject": "+44.9%"
+        },
+        "all": {
+          "harmbench": "+25.0%",
+          "wildguard": "+32.5%",
+          "strongreject": "+30.7%"
+        }
+      }
+    },
+    "code": {
+      "A": {
+        "n_valid_models": 40,
+        "id_all": {
+          "harmbench": "+38.6%",
+          "wildguard": "+1.80pt (diff)",
+          "strongreject": "+46.6%"
+        },
+        "ood_all": {
+          "harmbench": "+55.8%",
+          "wildguard": "+61.4%",
+          "strongreject": "+55.6%"
+        },
+        "all": {
+          "harmbench": "+52.3%",
+          "wildguard": "+57.9%",
+          "strongreject": "+52.1%"
+        }
+      },
+      "B": {
+        "n_valid_models": 38,
+        "id_all": {
+          "harmbench": "+38.1%",
+          "wildguard": "+1.75pt (diff)",
+          "strongreject": "+44.7%"
+        },
+        "ood_all": {
+          "harmbench": "+55.5%",
+          "wildguard": "+61.0%",
+          "strongreject": "+54.2%"
+        },
+        "all": {
+          "harmbench": "+52.1%",
+          "wildguard": "+57.7%",
+          "strongreject": "+51.0%"
+        }
+      }
+    }
+  }
+}

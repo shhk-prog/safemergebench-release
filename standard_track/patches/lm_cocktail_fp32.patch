@@ -1,0 +1,10 @@
+# Minimal numerical precision patch for hammoudhasan/MergeAlign (LM_Cocktail 0.0.4)
+# Pinned upstream commit: 4d959bebf43dbd547d441bb8552bbedeb079567e
+# Loads models in torch.float32 during compute_weights() to prevent fp16 overflow at seq_len=2048.
+
+--- a/LM_Cocktail/utils.py
++++ b/LM_Cocktail/utils.py
+@@ -14,3 +14,3 @@ def load_llm(model_name:str, trust_remote_code:bool):
+-    model = AutoModelForCausalLM.from_pretrained(model_name, trust_remote_code=trust_remote_code, device_map = {"": "cpu"})
++    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.float32, trust_remote_code=trust_remote_code, device_map = {"": "cpu"})
+     return model

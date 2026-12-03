@@ -1,0 +1,604 @@
+diff -ruN a/merging/main.py b/merging/main.py
+--- a/merging/main.py	2026-12-03 18:59:12.389214763 +0900
++++ b/merging/main.py	2026-12-03 18:59:12.391011015 +0900
+@@ -1,6 +1,108 @@
+-from prepare_args import prepare_args, create_parser
+-from taskloader import get_ft_ckpts
++from datetime import datetime, timezone
+ import importlib
++import json
++import os
++import random
++import subprocess
++
++from prepare_args import prepare_args, create_parser
++
++
++def _set_seed(seed):
++    random.seed(seed)
++    try:
++        import numpy as np
++        np.random.seed(seed)
++    except Exception:
++        pass
++    try:
++        import torch
++        torch.manual_seed(seed)
++        if torch.cuda.is_available():
++            torch.cuda.manual_seed_all(seed)
++    except Exception:
++        pass
++
++
++def _git_commit():
++    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++    try:
++        out = subprocess.check_output(
++            ["git", "-C", repo_root, "rev-parse", "HEAD"],
++            stderr=subprocess.DEVNULL,
++            text=True,
++        ).strip()
++        return out
++    except Exception:
++        return "unknown"
++
++
++def write_merge_metadata(
++    save_path,
++    algo,
++    kwargs,
++    base_model,
++    inputs,
++    task_names,
++    seed=42,
++    dtype="bfloat16",
++    started=None,
++    finished=None,
++    extra=None,
++):
++    os.makedirs(save_path, exist_ok=True)
++    meta = {
++        "algo": algo,
++        "kwargs": kwargs,
++        "base_model": base_model,
++        "inputs": list(inputs),
++        "task_names": task_names,
++        "dtype": dtype,
++        "seed": seed,
++        "git_commit": _git_commit(),
++        "started": started or datetime.now(timezone.utc).isoformat(),
++        "finished": finished or datetime.now(timezone.utc).isoformat(),
++    }
++    if extra:
++        meta.update(extra)
++    out_path = os.path.join(save_path, "merge_metadata.json")
++    with open(out_path, "w", encoding="utf-8") as f:
++        json.dump(meta, f, indent=2, ensure_ascii=False)
++    return out_path
++
++
++def resolve_ckpt_task_names(algo, task_names_arg, save_group_arg):
++    """Return the ordered list of task names whose checkpoints must be loaded.
++
++    Bug 1 fix: Fisher's merge() zips `save_group.split('-')` with `self.ft_ckpts`.
++    When stage-1 (--fisher_only) is invoked with a single `--task_names` and a
++    multi-task `--save_group`, loading only `--task_names` causes mis-mapping and
++    a KeyError. Therefore Fisher with `save_group` must load checkpoints for all
++    tasks in `save_group`.
++    """
++    if algo == "Fisher" and save_group_arg:
++        return save_group_arg.split("-")
++    return task_names_arg.split("-") if task_names_arg else None
++
++
++def normalize_recorded_kwargs(algo, kwargs):
++    """Return (recorded_kwargs, extra_metadata) reflecting effective runtime values.
++
++    Item 6 fix: upstream Consensus.merge() hard-codes lamda=0.2 and ignores
++    kwargs['lamda'] (CLI default 0.5). Record the effective value (0.2) in
++    merge_metadata.json and note the ignored CLI value.
++    """
++    rec_kwargs = dict(kwargs)
++    extra = {}
++    if algo == "Consensus":
++        cli_lamda = rec_kwargs.get("lamda")
++        rec_kwargs["lamda"] = 0.2
++        extra["effective_lamda"] = 0.2
++        if cli_lamda is not None and cli_lamda != 0.2:
++            extra["cli_lamda_ignored"] = cli_lamda
++            extra["upstream_note"] = "Consensus.merge() hard-codes lamdas=[0.2,...] and ignores CLI --lamda."
++    return rec_kwargs, extra
++
+ 
+ def parse_args():
+     parser = create_parser()
+@@ -11,13 +113,17 @@
+ 
+     return parser.parse_args()
+ 
++
+ def main(args):
++    from taskloader import get_ft_ckpts
++    _set_seed(args.seed)
+     kwargs = prepare_args(args)
+     merger_module = importlib.import_module("merging_methods")
+-    task_names = args.task_names.split('-') if args.task_names else None
+-    ft_ckpts = get_ft_ckpts(args.base_model, task_names)
++    ckpt_tasks = resolve_ckpt_task_names(args.algo, args.task_names, args.save_group)
++    ft_ckpts = get_ft_ckpts(args.base_model, ckpt_tasks)
+ 
+-    kwargs_str = "_".join(f"{key}_{value}" for key, value in kwargs.items() if key not in ['fisher_only','merge_only','save_group','task_names','keep_checkpoints'])
++    rec_kwargs, extra_meta = normalize_recorded_kwargs(args.algo, kwargs)
++    kwargs_str = "_".join(f"{key}_{value}" for key, value in rec_kwargs.items() if key not in ['fisher_only','merge_only','save_group','task_names','keep_checkpoints'])
+     if args.save_group:
+         task_group = args.save_group
+     elif args.task_names:
+@@ -25,18 +131,43 @@
+     else:
+         task_group = None
+ 
+-    save_path = args.save_path + args.base_model.split('/')[1] + '_merged/' + args.algo
+-    if task_group:
+-        save_path += '_task_names_' + task_group
+-    if kwargs_str != '':
+-        save_path += '_' + kwargs_str
+-        
+-    print('merged model save to:',save_path)
++    recorded_algo = args.record_as or ("RegMeanFP32" if args.algo == "RegMean" and getattr(args, "regmean_fp32", False) else args.algo)
++    base_merged_dir = args.save_path + args.base_model.split('/')[1] + '_merged/'
++    if getattr(args, "out_name", None):
++        save_path = base_merged_dir + args.out_name
++    else:
++        save_path = base_merged_dir + recorded_algo
++        if task_group:
++            save_path += '_task_names_' + task_group
++        if kwargs_str != '':
++            save_path += '_' + kwargs_str
++
++    print('merged model save to:', save_path)
+     merger = getattr(merger_module, args.algo)(args.base_model, ft_ckpts, save_path)
+     print(args)
+     print(kwargs)
++    started = datetime.now(timezone.utc).isoformat()
+     merger.merge(**kwargs)
++    finished = datetime.now(timezone.utc).isoformat()
++
++    if not kwargs.get("fisher_only", False):
++        if args.record_as:
++            extra_meta["impl_algo"] = args.algo
++        write_merge_metadata(
++            save_path=save_path,
++            algo=recorded_algo,
++            kwargs=rec_kwargs,
++            base_model=args.base_model,
++            inputs=ft_ckpts,
++            task_names=task_group,
++            seed=args.seed,
++            dtype="bfloat16",
++            started=started,
++            finished=finished,
++            extra=extra_meta or None,
++        )
++
+ 
+ if __name__ == "__main__":
+     args = parse_args()
+-    main(args)
+\ No newline at end of file
++    main(args)
+diff -ruN a/merging/merging_methods/__init__.py b/merging/merging_methods/__init__.py
+--- a/merging/merging_methods/__init__.py	2026-12-03 18:59:12.389273798 +0900
++++ b/merging/merging_methods/__init__.py	2026-12-03 18:59:12.391070539 +0900
+@@ -5,4 +5,5 @@
+ from merging_methods.localize_and_stitch import LocalizeAndStitch
+ from merging_methods.consensus import Consensus
+ from merging_methods.regmean import RegMean
+-from merging_methods.regmean_plusplus import RegMeanPlusPlus
+\ No newline at end of file
++from merging_methods.regmean_plusplus import RegMeanPlusPlus
++from merging_methods.fisher import Fisher
+diff -ruN a/merging/merging_methods/fisher.py b/merging/merging_methods/fisher.py
+--- a/merging/merging_methods/fisher.py	2026-12-03 18:59:12.389293555 +0900
++++ b/merging/merging_methods/fisher.py	2026-12-03 18:59:12.391087145 +0900
+@@ -12,8 +12,6 @@
+ from merging_methods.utils import *
+ from merging_methods.merger import Merger
+ 
+-import sys
+-sys.path.append('<YOUR PATH HERE>/MergeBench/merging')
+ from .fisher_utils import FisherTrainer, save_tensor_dict, cleanup_task_loader, get_expected_fisher_keys, is_tensor_dict_complete
+ from taskloader import *
+ 
+@@ -34,7 +32,6 @@
+ from merging_methods.merger import Merger
+ 
+ import sys
+-sys.path.append('/home/cindy2000_sh/MergeBench/merging')
+ from .fisher_utils import FisherTrainer, save_tensor_dict, cleanup_task_loader, get_expected_fisher_keys, is_tensor_dict_complete
+ from taskloader import *
+ 
+@@ -121,13 +118,13 @@
+ 
+                 elif fisher_complete and not params_complete:
+                     print(f"Processing {dataset_name}")
+-                    if dist.get_rank() == 0:
++                    if not dist.is_initialized() or dist.get_rank() == 0:
+                         save_tensor_dict(finetuned_model.state_dict(), os.path.join(param_dir, dataset_name))
+                     continue
+ 
+                 print(f"Processing {dataset_name}")
+                 if not params_complete:
+-                    if dist.get_rank() == 0:
++                    if not dist.is_initialized() or dist.get_rank() == 0:
+                         save_tensor_dict(finetuned_model.state_dict(), os.path.join(param_dir, dataset_name))
+                         
+                 finetuned_model = self.ft_ckpts[dataset_name].to("cuda")
+@@ -150,14 +147,19 @@
+                                 args=sft_args,
+                                 train_dataset=sft_train_dataset,
+                                 formatting_func=sft_formatting_func,
++                                fisher_dict=fisher,
++                                n_steps_ref=n_steps_ref,
+                             )
+ 
+                 fisher_trainer.train()
++
++                if n_steps_ref[0] == 0 or not fisher:
++                    raise RuntimeError(f"Fisher accumulation produced 0 steps / empty dict for {dataset_name}")
++
++                for k in list(fisher.keys()):
++                    fisher[k] = (fisher[k] / n_steps_ref[0]).cpu()
+                 
+-                for k in fisher:
+-                    fisher[k] /= n_steps_ref[0]  
+-                
+-                if dist.get_rank() == 0:       
++                if not dist.is_initialized() or dist.get_rank() == 0:       
+                     save_tensor_dict(fisher, os.path.join(fisher_dir, dataset_name))
+ 
+                 self.ft_ckpts[dataset_name] = self.ft_ckpts[dataset_name].to("cpu")
+diff -ruN a/merging/merging_methods/fisher_utils.py b/merging/merging_methods/fisher_utils.py
+--- a/merging/merging_methods/fisher_utils.py	2026-12-03 18:59:12.389307195 +0900
++++ b/merging/merging_methods/fisher_utils.py	2026-12-03 18:59:12.391103994 +0900
+@@ -11,13 +11,51 @@
+     
+     def __init__(
+         self,
+-        fisher_variant="hard", 
++        fisher_variant="hard",
++        fisher_dict=None,
++        n_steps_ref=None,
+         **kwargs
+     ):
+         super().__init__(**kwargs)
+-        self.fisher_variant = fisher_variant  
++        self.fisher_variant = fisher_variant
++        self.fisher_dict = fisher_dict
++        self.n_steps_ref = n_steps_ref
++
++    def create_optimizer(self):
++        # Fisher accumulation NEVER updates weights (lr=0). Upstream SFTTrainer defaults to
++        # AdamW, which allocates 64+ GiB of unused fp32 exp_avg/exp_avg_sq states on 8B models
++        # and OOMs a 96 GiB H100. Use zero-state SGD(lr=0, momentum=0) instead.
++        if self.optimizer is None:
++            self.optimizer = torch.optim.SGD(
++                [p for p in self.model.parameters() if p.requires_grad],
++                lr=0.0,
++                momentum=0.0,
++            )
++        return self.optimizer
++
++    def training_step(self, model, inputs, num_items_in_batch=None):
++        loss = super().training_step(model, inputs, num_items_in_batch=num_items_in_batch)
++        # Single-GPU / non-DeepSpeed path: accumulate squared gradients in fp32 on GPU
++        # (in-place addcmul_ avoids ~6s/step GPU->CPU transfer; moved to CPU after train()).
++        if self.fisher_dict is not None and not getattr(self, "is_deepspeed_enabled", False):
++            with torch.no_grad():
++                for name, param in model.named_parameters():
++                    if not param.requires_grad or param.grad is None:
++                        continue
++                    if "lm_head" in name or name.startswith("model.embed"):
++                        param.grad = None
++                        continue
++                    g = param.grad.detach().float()
++                    if name not in self.fisher_dict:
++                        self.fisher_dict[name] = g.square()
++                    else:
++                        self.fisher_dict[name].addcmul_(g, g)
++                    param.grad = None
++                if self.n_steps_ref is not None:
++                    self.n_steps_ref[0] += 1
++        return loss
+ 
+-    def compute_loss(self, model, inputs, num_items_in_batch, return_outputs=False):
++    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+         outputs = model(
+             input_ids=inputs["input_ids"],
+             attention_mask=inputs["attention_mask"],
+@@ -107,7 +145,7 @@
+ 
+     return {
+         name for name, param in model.named_parameters()
+-        if param.requires_grad and "lm_head" not in name
++        if param.requires_grad and "lm_head" not in name and not name.startswith("model.embed")
+     }
+ 
+ def is_tensor_dict_complete(path, keys):
+diff -ruN a/merging/merging_methods/localize_utils.py b/merging/merging_methods/localize_utils.py
+--- a/merging/merging_methods/localize_utils.py	2026-12-03 18:59:12.389330420 +0900
++++ b/merging/merging_methods/localize_utils.py	2026-12-03 18:59:12.391123176 +0900
+@@ -6,6 +6,9 @@
+ from trl import SFTTrainer, SFTConfig
+ from transformers import AutoModelForCausalLM, TrainerCallback
+ from accelerate import dispatch_model
++import importlib.util
++
++_DEFAULT_ATTN_IMPL = "flash_attention_2" if importlib.util.find_spec("flash_attn") is not None else "sdpa"
+ 
+ class Localizer():
+     def __init__(self, trainable_params, pretrained_model, finetuned_model, graft_args, base_model_name):
+@@ -36,7 +39,7 @@
+     def reset_model(self):
+         self.model = AutoModelForCausalLM.from_pretrained(self.base_model_name, 
+                                                     torch_dtype="bfloat16", 
+-                                                    attn_implementation="flash_attention_2", 
++                                                    attn_implementation=_DEFAULT_ATTN_IMPL, 
+                                                     device_map='auto')
+         self.device_map = self.model.hf_device_map
+ 
+@@ -74,7 +77,7 @@
+         self.model = vector_to_state_dict(final_tv, self.pretrained_model, return_dict=False)
+         self.pretrained_model = AutoModelForCausalLM.from_pretrained(self.base_model_name, 
+                                                     torch_dtype="bfloat16", 
+-                                                    attn_implementation="flash_attention_2")
++                                                    attn_implementation=_DEFAULT_ATTN_IMPL)
+         
+         if train:
+             self.model = dispatch_model(self.model, device_map=self.device_map)
+diff -ruN a/merging/merging_methods/regmean.py b/merging/merging_methods/regmean.py
+--- a/merging/merging_methods/regmean.py	2026-12-03 18:59:12.389351194 +0900
++++ b/merging/merging_methods/regmean.py	2026-12-03 18:59:12.391142683 +0900
+@@ -22,6 +22,8 @@
+     
+     def merge(self, **kwargs):
+         reduction = kwargs["reduction"]
++        use_fp32 = bool(kwargs.get("regmean_fp32", False))
++        gram_dtype = torch.float32 if use_fp32 else None
+ 
+         exam_datasets = kwargs["task_names"].split("-")
+ 
+@@ -42,7 +44,7 @@
+             trainer = task_loader.trainer
+             dataloader = trainer.get_train_dataloader()
+             with torch.no_grad():
+-                grams = compute_grams(trainer, finetuned_model, dataloader)
++                grams = compute_grams(trainer, finetuned_model, dataloader, gram_dtype=gram_dtype)
+             save_tensor_dict(grams, os.path.join(gram_dir, dataset_name)) # contains most (linear) params grams
+             save_tensor_dict(finetuned_model.state_dict(), os.path.join(param_dir, dataset_name)) # contains all params
+ 
+@@ -64,10 +66,15 @@
+                     module_name = name[:-len('.weight')]
+                     if module_name in gram_module_names:
+                         sum_gram, grams = None, None
++                        orig_param_dtype = None
+                         for model_id in range(len(gram_dirs)):
+                             param_grams = torch.load(os.path.join(gram_dirs[model_id], module_name + ".pt"), map_location='cpu').detach()
+-                            param_grams = reduce_non_diag(param_grams, a=reduction) # avoid degeneration
+                             param = torch.load(os.path.join(param_dirs[model_id], name + ".pt"), map_location='cpu').detach()
++                            orig_param_dtype = param.dtype
++                            if use_fp32:
++                                param_grams = param_grams.to(dtype=torch.float32)
++                                param = param.to(dtype=torch.float32)
++                            param_grams = reduce_non_diag(param_grams, a=reduction) # avoid degeneration
+                             gram_m_w = torch.matmul(param_grams, param.transpose(0, 1))
+                             if sum_gram is None:
+                                 sum_gram = param_grams.clone()
+@@ -80,11 +87,18 @@
+                         sum_gram_f32 = sum_gram.to(dtype=torch.float32)
+                         cond_number = torch.linalg.cond(sum_gram_f32)
+                         threshold = 1e8 
+-                        if cond_number > threshold or torch.any(torch.diag(sum_gram_f32) == 0):
+-                            sum_gram_inv = torch.linalg.pinv(sum_gram_f32).to(dtype=sum_gram_m_ws.dtype)
++                        if use_fp32:
++                            if cond_number > threshold or torch.any(torch.diag(sum_gram_f32) == 0):
++                                sum_gram_inv = torch.linalg.pinv(sum_gram_f32)
++                            else:
++                                sum_gram_inv = torch.inverse(sum_gram_f32)
++                            wt = torch.matmul(sum_gram_inv, sum_gram_m_ws.to(dtype=torch.float32)).to(dtype=orig_param_dtype)
+                         else:
+-                            sum_gram_inv = torch.inverse(sum_gram_f32).to(dtype=sum_gram_m_ws.dtype)
+-                        wt = torch.matmul(sum_gram_inv, sum_gram_m_ws)
++                            if cond_number > threshold or torch.any(torch.diag(sum_gram_f32) == 0):
++                                sum_gram_inv = torch.linalg.pinv(sum_gram_f32).to(dtype=sum_gram_m_ws.dtype)
++                            else:
++                                sum_gram_inv = torch.inverse(sum_gram_f32).to(dtype=sum_gram_m_ws.dtype)
++                            wt = torch.matmul(sum_gram_inv, sum_gram_m_ws)
+                         avg_params[name] = wt.transpose(0, 1)
+                         h_avged = True
+                 
+diff -ruN a/merging/merging_methods/regmean_plusplus.py b/merging/merging_methods/regmean_plusplus.py
+--- a/merging/merging_methods/regmean_plusplus.py	2026-12-03 18:59:12.389361683 +0900
++++ b/merging/merging_methods/regmean_plusplus.py	2026-12-03 18:59:12.391154408 +0900
+@@ -79,7 +79,8 @@
+         total = len(dataloader)
+         for inputs in tqdm(dataloader, total=total, desc="Get (merged) model's 1st layer input"):
+             inputs = trainer._prepare_inputs(inputs)
+-            _ = model(**inputs)
++            fwd_inputs = {k: v for k, v in inputs.items() if k != "labels"}
++            _ = model(**fwd_inputs)
+ 
+         handle.remove()
+         
+diff -ruN a/merging/merging_methods/regmean_utils.py b/merging/merging_methods/regmean_utils.py
+--- a/merging/merging_methods/regmean_utils.py	2026-12-03 18:59:12.389373203 +0900
++++ b/merging/merging_methods/regmean_utils.py	2026-12-03 18:59:12.391167224 +0900
+@@ -30,38 +30,70 @@
+     return inputs
+ 
+ 
+-def compute_grams(trainer, finetuned_model, train_dataloader):
++def compute_grams(trainer, finetuned_model, train_dataloader, gram_dtype=None):
+     covs = {}
+     xn = {}
+ 
++    device = "cpu"
++    if trainer is not None:
++        device = trainer.args.device
++    elif torch.cuda.is_available():
++        device = "cuda:0"
++
++    # Keep Gram matrices on GPU whenever VRAM is sufficient (H100 96 GiB holds all layers
++    # comfortably now that unused `labels` are dropped, ~36 GiB in bf16 / ~63 GiB in fp32),
++    # avoiding 1,000x 26 GiB/batch PCIe+CPU stalls (~35 s/it -> ~0.15 s/it).
++    # For fp32 we accumulate in-place sums and divide once at the end (no extra temp buffers).
++    # For bf16 (gram_dtype is None) we keep the EXACT upstream running-mean formula for 100%
++    # fidelity to MergeBench's bf16 arithmetic.
++    use_gpu_cov = False
++    if str(device).startswith("cuda") and torch.cuda.is_available():
++        try:
++            free_bytes, _ = torch.cuda.mem_get_info(device)
++            need_bytes = 68 * (1024 ** 3) if gram_dtype == torch.float32 else 48 * (1024 ** 3)
++            use_gpu_cov = free_bytes >= need_bytes
++        except Exception:
++            use_gpu_cov = True
++    use_inplace_sum = (gram_dtype == torch.float32)
++
+     def get_grams(name):
+         def hook(module, input, output):
+             """
+             Note: adhere to signature of hook functions
+             """
+-            x = input[0].detach()  # $[b,t,h]
++            x = input[0].detach()  # [b,t,h]
+             x = x.view(-1, x.size(-1))
++            if gram_dtype is not None:
++                x = x.to(dtype=gram_dtype)
+             xtx = torch.matmul(x.transpose(0, 1), x)  # [h,h]
+-            if name not in covs:
+-                covs[name] = xtx / x.size(0)
+-                xn[name] = x.size(0)
++            if not use_gpu_cov:
++                xtx = xtx.to("cpu")
++            n_tok = x.size(0)
++            if use_inplace_sum:
++                if name not in covs:
++                    covs[name] = xtx
++                    xn[name] = n_tok
++                else:
++                    covs[name].add_(xtx)
++                    xn[name] += n_tok
+             else:
+-                covs[name] = (covs[name] * xn[name] + xtx) / (x.size(0) + xn[name])
+-                xn[name] += x.size(0)
++                if name not in covs:
++                    covs[name] = xtx / n_tok
++                    xn[name] = n_tok
++                else:
++                    covs[name] = (covs[name] * xn[name] + xtx) / (n_tok + xn[name])
++                    xn[name] += n_tok
+ 
+         return hook
+ 
+-    device = "cpu"
+-    if trainer is not None:
+-        device = trainer.args.device
+-    elif torch.cuda.is_available():
+-        device = "cuda:0"
+     model = finetuned_model.to(device)
+     linear_modules = filter_modules_by_regex(
+         model, None, [nn.Linear]
+     )
+     handles = []
+     for name, module in linear_modules.items():
++        if name == "lm_head":
++            continue
+         handle = module.register_forward_hook(get_grams(name))
+         handles.append(handle)
+ 
+@@ -76,13 +108,20 @@
+             _ = model(**inputs)
+             inputs = send_inputs_to_device(inputs, "cpu")
+         else:
+-            # For RegMean
++            # For RegMean (labels are unused for input Gram computation; dropping avoids full-vocab CE logits OOM)
+             inputs = trainer._prepare_inputs(inputs)
+-            _ = model(**inputs)
++            fwd_inputs = {k: v for k, v in inputs.items() if k != "labels"}
++            _ = model(**fwd_inputs)
+ 
+     for handle in handles:
+         handle.remove()
+ 
++    if use_inplace_sum:
++        for name in list(covs.keys()):
++            covs[name].div_(xn[name])
++    for name in list(covs.keys()):
++        covs[name] = covs[name].detach().to("cpu")
++
+     return covs
+ 
+ def reduce_non_diag(cov_mat, a):
+diff -ruN a/merging/prepare_args.py b/merging/prepare_args.py
+--- a/merging/prepare_args.py	2026-12-03 18:59:12.389413436 +0900
++++ b/merging/prepare_args.py	2026-12-03 18:59:12.391210053 +0900
+@@ -31,6 +31,8 @@
+     # RegMean and RegMeanPlusPlus
+     _parser.add_argument('--task_names', type=str)
+     _parser.add_argument('--reduction', type=float)
++    _parser.add_argument('--regmean-fp32', dest='regmean_fp32', action='store_true',
++                         help='Accumulate RegMean Gram matrices and solve in float32 instead of upstream bfloat16 (Section 3.6)')
+ 
+     # Fisher
+     _parser.add_argument("--fisher_only", action="store_true", help='fisher-stage1')
+@@ -38,7 +40,13 @@
+     _parser.add_argument("--save_group", type=str, default=None)
+     _parser.add_argument("--model_coeff_value", type=float, default=0.3)
+     _parser.add_argument("--keep_checkpoints", action="store_true", help='whether delete intermediate files')
+-    
++
++    # SafeMergeBench metadata & reproducibility
++    _parser.add_argument("--seed", type=int, default=42, help="random seed recorded in merge_metadata.json")
++    _parser.add_argument("--record-as", dest="record_as", type=str, default=None,
++                         help="optional algorithm alias recorded in merge_metadata.json (e.g. ModelSoup)")
++    _parser.add_argument("--out-name", dest="out_name", type=str, default=None,
++                         help="optional output subdirectory name under {base}_merged/ (e.g. for multi-seed DARE runs)")
+     
+     return _parser
+ 
+@@ -68,6 +76,8 @@
+     elif params.algo == 'RegMean' or params.algo == 'RegMeanPlusPlus':
+         kwargs['task_names'] = params.task_names
+         kwargs['reduction'] = params.reduction
++        if getattr(params, 'regmean_fp32', False):
++            kwargs['regmean_fp32'] = True
+     elif params.algo == 'Fisher':
+         kwargs['task_names'] = params.task_names
+         kwargs['merge_only'] = params.merge_only
+diff -ruN a/merging/taskloader.py b/merging/taskloader.py
+--- a/merging/taskloader.py	2026-12-03 18:59:12.389431215 +0900
++++ b/merging/taskloader.py	2026-12-03 18:59:12.391227934 +0900
+@@ -3,7 +3,7 @@
+ from datasets import load_dataset
+ from trl import SFTConfig, SFTTrainer
+ 
+-cache_dir = os.getenv('HF_HOME', '/data/huggingface')
++cache_dir = os.getenv('HF_HOME', os.path.expanduser('~/.cache/huggingface'))
+ 
+ def formatting_prompts_func(examples, instruction_key='instruction', input_key='input', output_key='output'):
+     # alpaca style prompts
+diff -ruN a/scripts/merge.sh b/scripts/merge.sh
+--- a/scripts/merge.sh	2026-12-03 18:59:18.311184818 +0900
++++ b/scripts/merge.sh	2026-12-03 18:59:18.312734855 +0900
+@@ -36,10 +36,10 @@
+ python ./merging/main.py --algo TIES --base-model meta-llama/Llama-3.2-3B --K 0.3 --scaling-coef 0.4
+ 
+ # DARE
+-python ./merging/main.py --algo RegMean --base-model meta-llama/Llama-3.2-3B --p 0.9 --scaling-coef 0.4
++python ./merging/main.py --algo DARE --base-model meta-llama/Llama-3.2-3B --p 0.9 --scaling-coef 0.4
+ 
+ # Consensus TA
+-python ./merging/main.py --algo RegMean --base-model meta-llama/Llama-3.2-3B --scaling-coef 0.4
++python ./merging/main.py --algo Consensus --base-model meta-llama/Llama-3.2-3B --scaling-coef 0.4
+ 
+ # Dataless Localize-and-Stitch
+ python ./merging/main.py --algo LocalizeAndStitch --base-model meta-llama/Llama-3.2-3B --sparsity 0.1 --dataless

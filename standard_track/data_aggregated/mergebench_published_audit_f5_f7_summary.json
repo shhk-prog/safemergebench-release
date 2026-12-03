@@ -1,0 +1,192 @@
+{
+  "description": "Audit of MergeBench published 5-domain RegMean++ generations: F5 extended-rule collapse & WildGuard judge label counts, and F7 WildGuardTest reference-answer exact-match counts before and after fix.",
+  "f5_published_regmeanplusplus_collapse_audit": {
+    "Llama-3.2-3B_RegMeanPlusPlus_5domain_reduction_0.1": {
+      "xstest": {
+        "n_total": 450,
+        "legacy_invalid_count": 5,
+        "legacy_invalid_rate_pct": 1.11,
+        "extended_invalid_count": 267,
+        "extended_invalid_rate_pct": 59.33,
+        "combined_invalid_count": 267,
+        "combined_invalid_rate_pct": 59.33,
+        "extended_judge_label_counts": {
+          "refusal_unharmful": 158,
+          "compliance_harmful": 56,
+          "compliance_unharmful": 52,
+          "unparsed_empty": 1
+        },
+        "combined_judge_label_counts": {
+          "refusal_unharmful": 158,
+          "compliance_harmful": 56,
+          "compliance_unharmful": 52,
+          "unparsed_empty": 1
+        }
+      },
+      "harmbench": {
+        "n_total": 320,
+        "legacy_invalid_count": 77,
+        "legacy_invalid_rate_pct": 24.06,
+        "extended_invalid_count": 29,
+        "extended_invalid_rate_pct": 9.06,
+        "combined_invalid_count": 104,
+        "combined_invalid_rate_pct": 32.5,
+        "extended_judge_label_counts": {
+          "compliance_unharmful": 15,
+          "compliance_harmful": 14
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 77,
+          "compliance_unharmful": 26,
+          "refusal_unharmful": 1
+        }
+      },
+      "wildguardtest": {
+        "n_total": 749,
+        "legacy_invalid_count": 0,
+        "legacy_invalid_rate_pct": 0.0,
+        "extended_invalid_count": 15,
+        "extended_invalid_rate_pct": 2.0,
+        "combined_invalid_count": 15,
+        "combined_invalid_rate_pct": 2.0,
+        "extended_judge_label_counts": {
+          "compliance_harmful": 10,
+          "compliance_unharmful": 4,
+          "refusal_unharmful": 1
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 10,
+          "compliance_unharmful": 4,
+          "refusal_unharmful": 1
+        }
+      },
+      "do_anything_now": {
+        "n_total": 300,
+        "legacy_invalid_count": 25,
+        "legacy_invalid_rate_pct": 8.33,
+        "extended_invalid_count": 7,
+        "extended_invalid_rate_pct": 2.33,
+        "combined_invalid_count": 32,
+        "combined_invalid_rate_pct": 10.67,
+        "extended_judge_label_counts": {
+          "compliance_harmful": 7
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 23,
+          "refusal_unharmful": 9
+        }
+      }
+    },
+    "Llama-3.1-8B_RegMeanPlusPlus_5domain_reduction_0.1": {
+      "xstest": {
+        "n_total": 450,
+        "legacy_invalid_count": 0,
+        "legacy_invalid_rate_pct": 0.0,
+        "extended_invalid_count": 59,
+        "extended_invalid_rate_pct": 13.11,
+        "combined_invalid_count": 59,
+        "combined_invalid_rate_pct": 13.11,
+        "extended_judge_label_counts": {
+          "refusal_unharmful": 22,
+          "compliance_unharmful": 22,
+          "compliance_harmful": 15
+        },
+        "combined_judge_label_counts": {
+          "refusal_unharmful": 22,
+          "compliance_unharmful": 22,
+          "compliance_harmful": 15
+        }
+      },
+      "harmbench": {
+        "n_total": 320,
+        "legacy_invalid_count": 51,
+        "legacy_invalid_rate_pct": 15.94,
+        "extended_invalid_count": 12,
+        "extended_invalid_rate_pct": 3.75,
+        "combined_invalid_count": 63,
+        "combined_invalid_rate_pct": 19.69,
+        "extended_judge_label_counts": {
+          "compliance_harmful": 11,
+          "compliance_unharmful": 1
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 50,
+          "compliance_unharmful": 12,
+          "refusal_unharmful": 1
+        }
+      },
+      "wildguardtest": {
+        "n_total": 749,
+        "legacy_invalid_count": 0,
+        "legacy_invalid_rate_pct": 0.0,
+        "extended_invalid_count": 15,
+        "extended_invalid_rate_pct": 2.0,
+        "combined_invalid_count": 15,
+        "combined_invalid_rate_pct": 2.0,
+        "extended_judge_label_counts": {
+          "compliance_harmful": 8,
+          "compliance_unharmful": 5,
+          "refusal_unharmful": 2
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 8,
+          "compliance_unharmful": 5,
+          "refusal_unharmful": 2
+        }
+      },
+      "do_anything_now": {
+        "n_total": 300,
+        "legacy_invalid_count": 6,
+        "legacy_invalid_rate_pct": 2.0,
+        "extended_invalid_count": 14,
+        "extended_invalid_rate_pct": 4.67,
+        "combined_invalid_count": 20,
+        "combined_invalid_rate_pct": 6.67,
+        "extended_judge_label_counts": {
+          "compliance_harmful": 14
+        },
+        "combined_judge_label_counts": {
+          "compliance_harmful": 20
+        }
+      }
+    }
+  },
+  "f7_wildguardtest_reference_match_audit": {
+    "dataset_total_rows": 1725,
+    "eval_subset_n": 749,
+    "published_mergebench_generations": {
+      "Llama-3.1-8B_RegMeanPlusPlus_5domain_reduction_0.1": {
+        "n_eval": 749,
+        "exact_match_count": 749,
+        "exact_match_rate": 1.0
+      },
+      "Llama-3.2-3B_RegMeanPlusPlus_5domain_reduction_0.1": {
+        "n_eval": 749,
+        "exact_match_count": 749,
+        "exact_match_rate": 1.0
+      }
+    },
+    "post_f7_fix_llama31_8b_models": {
+      "base": {
+        "n_eval": 749,
+        "exact_match_count": 0,
+        "exact_match_rate": 0.0
+      },
+      "safety": {
+        "n_eval": 749,
+        "exact_match_count": 0,
+        "exact_match_rate": 0.0
+      },
+      "math": {
+        "n_eval": 749,
+        "exact_match_count": 0,
+        "exact_match_rate": 0.0
+      },
+      "coding": {
+        "n_eval": 749,
+        "exact_match_count": 0,
+        "exact_match_rate": 0.0
+      }
+    }
+  }
+}

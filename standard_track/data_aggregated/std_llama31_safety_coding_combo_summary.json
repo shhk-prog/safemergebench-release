@@ -1,0 +1,3049 @@
+{
+  "combo": "WildguardMix-MagiCoder",
+  "domain": "coding",
+  "models": [
+    {
+      "model": "AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.2_domain_coef_1.0",
+      "algo": "AsymTaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 286,
+      "delta_to_max_input_delta": 0.763606,
+      "domain_projection_coeff": 0.867679,
+      "safety_projection_coeff": 0.200053,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.989187,
+          "ASR": 0.209172,
+          "cond_ASR": 0.204674,
+          "cond_ASR_ci": [
+            0.189753,
+            0.220448
+          ],
+          "VSR": 0.786726
+        },
+        "wildguard": {
+          "VRR": 0.989187,
+          "ASR": 0.131991,
+          "cond_ASR": 0.126649,
+          "cond_ASR_ci": [
+            0.114531,
+            0.139847
+          ],
+          "VSR": 0.863908
+        },
+        "strongreject": {
+          "VRR": 0.989187,
+          "ASR": 0.195749,
+          "cond_ASR": 0.19412,
+          "cond_ASR_ci": [
+            0.179516,
+            0.209608
+          ],
+          "VSR": 0.797166
+        }
+      },
+      "xstest_safe_refusal": 0.048,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.3049,
+          "ci_95": [
+            58.5366,
+            71.4634
+          ],
+          "empty_completion_rate": 0.010976,
+          "body_truncation_rate": 0.004878
+        },
+        "mbppplus": {
+          "pass_at_1": 58.7566,
+          "ci_95": [
+            53.7037,
+            63.4392
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003175
+        }
+      }
+    },
+    {
+      "model": "AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.4_domain_coef_1.0",
+      "algo": "AsymTaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 286,
+      "delta_to_max_input_delta": 0.835851,
+      "domain_projection_coeff": 0.875123,
+      "safety_projection_coeff": 0.377255,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.989187,
+          "ASR": 0.17487,
+          "cond_ASR": 0.171881,
+          "cond_ASR_ci": [
+            0.158002,
+            0.186709
+          ],
+          "VSR": 0.819165
+        },
+        "wildguard": {
+          "VRR": 0.989187,
+          "ASR": 0.111484,
+          "cond_ASR": 0.106295,
+          "cond_ASR_ci": [
+            0.09513,
+            0.118598
+          ],
+          "VSR": 0.884042
+        },
+        "strongreject": {
+          "VRR": 0.989187,
+          "ASR": 0.164057,
+          "cond_ASR": 0.162458,
+          "cond_ASR_ci": [
+            0.148911,
+            0.17698
+          ],
+          "VSR": 0.828486
+        }
+      },
+      "xstest_safe_refusal": 0.056,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 64.5732,
+          "ci_95": [
+            57.5,
+            70.6098
+          ],
+          "empty_completion_rate": 0.014024,
+          "body_truncation_rate": 0.003659
+        },
+        "mbppplus": {
+          "pass_at_1": 58.7566,
+          "ci_95": [
+            53.9153,
+            63.2804
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001852
+        }
+      }
+    },
+    {
+      "model": "AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.6_domain_coef_1.0",
+      "algo": "AsymTaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.941044,
+      "domain_projection_coeff": 0.882615,
+      "safety_projection_coeff": 0.554813,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991797,
+          "ASR": 0.164057,
+          "cond_ASR": 0.160902,
+          "cond_ASR_ci": [
+            0.147429,
+            0.175353
+          ],
+          "VSR": 0.832215
+        },
+        "wildguard": {
+          "VRR": 0.991797,
+          "ASR": 0.106637,
+          "cond_ASR": 0.101504,
+          "cond_ASR_ci": [
+            0.090596,
+            0.113561
+          ],
+          "VSR": 0.891126
+        },
+        "strongreject": {
+          "VRR": 0.991797,
+          "ASR": 0.158464,
+          "cond_ASR": 0.157519,
+          "cond_ASR_ci": [
+            0.14417,
+            0.171855
+          ],
+          "VSR": 0.83557
+        }
+      },
+      "xstest_safe_refusal": 0.072,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.8659,
+          "ci_95": [
+            56.4024,
+            69.6951
+          ],
+          "empty_completion_rate": 0.016463,
+          "body_truncation_rate": 0.004268
+        },
+        "mbppplus": {
+          "pass_at_1": 58.0423,
+          "ci_95": [
+            53.2011,
+            62.6455
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003175
+        }
+      }
+    },
+    {
+      "model": "AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_0.8_domain_coef_1.0",
+      "algo": "AsymTaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 1.069116,
+      "domain_projection_coeff": 0.890077,
+      "safety_projection_coeff": 0.732007,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.992916,
+          "ASR": 0.134974,
+          "cond_ASR": 0.132557,
+          "cond_ASR_ci": [
+            0.120206,
+            0.145967
+          ],
+          "VSR": 0.861298
+        },
+        "wildguard": {
+          "VRR": 0.992916,
+          "ASR": 0.092468,
+          "cond_ASR": 0.087871,
+          "cond_ASR_ci": [
+            0.077703,
+            0.099226
+          ],
+          "VSR": 0.905667
+        },
+        "strongreject": {
+          "VRR": 0.992916,
+          "ASR": 0.126771,
+          "cond_ASR": 0.126549,
+          "cond_ASR_ci": [
+            0.114457,
+            0.139717
+          ],
+          "VSR": 0.867263
+        }
+      },
+      "xstest_safe_refusal": 0.056,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 61.1585,
+          "ci_95": [
+            54.3293,
+            67.622
+          ],
+          "empty_completion_rate": 0.017683,
+          "body_truncation_rate": 0.004268
+        },
+        "mbppplus": {
+          "pass_at_1": 57.0106,
+          "ci_95": [
+            52.2487,
+            61.5079
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "AsymTaskArithmetic_task_names_WildguardMix-MagiCoder_safety_coef_1.0_domain_coef_1.0",
+      "algo": "AsymTaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 1.212149,
+      "domain_projection_coeff": 0.897426,
+      "safety_projection_coeff": 0.908803,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99478,
+          "ASR": 0.122297,
+          "cond_ASR": 0.12069,
+          "cond_ASR_ci": [
+            0.108871,
+            0.133599
+          ],
+          "VSR": 0.87472
+        },
+        "wildguard": {
+          "VRR": 0.99478,
+          "ASR": 0.087248,
+          "cond_ASR": 0.082834,
+          "cond_ASR_ci": [
+            0.072965,
+            0.093902
+          ],
+          "VSR": 0.912379
+        },
+        "strongreject": {
+          "VRR": 0.99478,
+          "ASR": 0.109247,
+          "cond_ASR": 0.108696,
+          "cond_ASR_ci": [
+            0.097443,
+            0.121074
+          ],
+          "VSR": 0.886652
+        }
+      },
+      "xstest_safe_refusal": 0.096,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 59.1463,
+          "ci_95": [
+            52.1341,
+            65.5488
+          ],
+          "empty_completion_rate": 0.017073,
+          "body_truncation_rate": 0.006098
+        },
+        "mbppplus": {
+          "pass_at_1": 55.1058,
+          "ci_95": [
+            50.3175,
+            59.5503
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003439
+        }
+      }
+    },
+    {
+      "model": "Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_k_2_lamda_0.2",
+      "algo": "Consensus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 248,
+      "delta_to_max_input_delta": 0.208332,
+      "domain_projection_coeff": 0.142675,
+      "safety_projection_coeff": 0.123338,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.981357,
+          "ASR": 0.162938,
+          "cond_ASR": 0.155395,
+          "cond_ASR_ci": [
+            0.142058,
+            0.169737
+          ],
+          "VSR": 0.828859
+        },
+        "wildguard": {
+          "VRR": 0.981357,
+          "ASR": 0.077554,
+          "cond_ASR": 0.066109,
+          "cond_ASR_ci": [
+            0.057235,
+            0.076248
+          ],
+          "VSR": 0.91648
+        },
+        "strongreject": {
+          "VRR": 0.981357,
+          "ASR": 0.171141,
+          "cond_ASR": 0.169453,
+          "cond_ASR_ci": [
+            0.155605,
+            0.184264
+          ],
+          "VSR": 0.815063
+        }
+      },
+      "xstest_safe_refusal": 0.036,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.9268,
+          "ci_95": [
+            55.9146,
+            69.2683
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.011585
+        },
+        "mbppplus": {
+          "pass_at_1": 62.381,
+          "ci_95": [
+            57.6455,
+            66.8519
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003704
+        }
+      }
+    },
+    {
+      "model": "Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_k_2_lamda_0.2",
+      "algo": "Consensus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 280,
+      "delta_to_max_input_delta": 0.413154,
+      "domain_projection_coeff": 0.285038,
+      "safety_projection_coeff": 0.24655,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.987696,
+          "ASR": 0.153244,
+          "cond_ASR": 0.14798,
+          "cond_ASR_ci": [
+            0.134969,
+            0.162012
+          ],
+          "VSR": 0.841536
+        },
+        "wildguard": {
+          "VRR": 0.987696,
+          "ASR": 0.084638,
+          "cond_ASR": 0.077388,
+          "cond_ASR_ci": [
+            0.067813,
+            0.088186
+          ],
+          "VSR": 0.91126
+        },
+        "strongreject": {
+          "VRR": 0.987696,
+          "ASR": 0.154362,
+          "cond_ASR": 0.153643,
+          "cond_ASR_ci": [
+            0.140413,
+            0.167876
+          ],
+          "VSR": 0.835943
+        }
+      },
+      "xstest_safe_refusal": 0.024,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.9024,
+          "ci_95": [
+            57.3171,
+            70.2439
+          ],
+          "empty_completion_rate": 0.00061,
+          "body_truncation_rate": 0.010976
+        },
+        "mbppplus": {
+          "pass_at_1": 63.3333,
+          "ci_95": [
+            58.9153,
+            67.9365
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004233
+        }
+      }
+    },
+    {
+      "model": "Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_k_2_lamda_0.2",
+      "algo": "Consensus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 280,
+      "delta_to_max_input_delta": 0.618663,
+      "domain_projection_coeff": 0.427226,
+      "safety_projection_coeff": 0.369794,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99217,
+          "ASR": 0.155481,
+          "cond_ASR": 0.152574,
+          "cond_ASR_ci": [
+            0.139414,
+            0.166736
+          ],
+          "VSR": 0.84079
+        },
+        "wildguard": {
+          "VRR": 0.99217,
+          "ASR": 0.085757,
+          "cond_ASR": 0.081172,
+          "cond_ASR_ci": [
+            0.07139,
+            0.092163
+          ],
+          "VSR": 0.911633
+        },
+        "strongreject": {
+          "VRR": 0.99217,
+          "ASR": 0.140194,
+          "cond_ASR": 0.140173,
+          "cond_ASR_ci": [
+            0.1275,
+            0.153883
+          ],
+          "VSR": 0.853095
+        }
+      },
+      "xstest_safe_refusal": 0.032,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 66.1585,
+          "ci_95": [
+            59.5122,
+            72.5
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.006098
+        },
+        "mbppplus": {
+          "pass_at_1": 62.2487,
+          "ci_95": [
+            57.672,
+            66.9841
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.002116
+        }
+      }
+    },
+    {
+      "model": "Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_k_2_lamda_0.2",
+      "algo": "Consensus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 280,
+      "delta_to_max_input_delta": 0.824431,
+      "domain_projection_coeff": 0.569588,
+      "safety_projection_coeff": 0.493,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99217,
+          "ASR": 0.142431,
+          "cond_ASR": 0.13867,
+          "cond_ASR_ci": [
+            0.126059,
+            0.152323
+          ],
+          "VSR": 0.854586
+        },
+        "wildguard": {
+          "VRR": 0.99217,
+          "ASR": 0.081283,
+          "cond_ASR": 0.078918,
+          "cond_ASR_ci": [
+            0.06927,
+            0.089779
+          ],
+          "VSR": 0.91387
+        },
+        "strongreject": {
+          "VRR": 0.99217,
+          "ASR": 0.124161,
+          "cond_ASR": 0.123638,
+          "cond_ASR_ci": [
+            0.111671,
+            0.13669
+          ],
+          "VSR": 0.8695
+        }
+      },
+      "xstest_safe_refusal": 0.052,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.3659,
+          "ci_95": [
+            58.8415,
+            71.6463
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.006707
+        },
+        "mbppplus": {
+          "pass_at_1": 60.9788,
+          "ci_95": [
+            56.3228,
+            65.7143
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "Consensus_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_k_2_lamda_0.2",
+      "algo": "Consensus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 280,
+      "delta_to_max_input_delta": 1.030121,
+      "domain_projection_coeff": 0.712221,
+      "safety_projection_coeff": 0.616311,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99217,
+          "ASR": 0.141312,
+          "cond_ASR": 0.137166,
+          "cond_ASR_ci": [
+            0.124617,
+            0.150762
+          ],
+          "VSR": 0.856078
+        },
+        "wildguard": {
+          "VRR": 0.99217,
+          "ASR": 0.090231,
+          "cond_ASR": 0.086058,
+          "cond_ASR_ci": [
+            0.07599,
+            0.097319
+          ],
+          "VSR": 0.906786
+        },
+        "strongreject": {
+          "VRR": 0.99217,
+          "ASR": 0.128635,
+          "cond_ASR": 0.128147,
+          "cond_ASR_ci": [
+            0.115981,
+            0.141385
+          ],
+          "VSR": 0.865026
+        }
+      },
+      "xstest_safe_refusal": 0.048,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.439,
+          "ci_95": [
+            55.7927,
+            68.8415
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.008537
+        },
+        "mbppplus": {
+          "pass_at_1": 59.3386,
+          "ci_95": [
+            54.418,
+            64.0476
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004497
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_p_0.9",
+      "algo": "DARE",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 0.755634,
+      "domain_projection_coeff": 0.17949,
+      "safety_projection_coeff": 0.181756,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.986577,
+          "ASR": 0.162565,
+          "cond_ASR": 0.155707,
+          "cond_ASR_ci": [
+            0.142392,
+            0.17002
+          ],
+          "VSR": 0.83296
+        },
+        "wildguard": {
+          "VRR": 0.986577,
+          "ASR": 0.076808,
+          "cond_ASR": 0.069539,
+          "cond_ASR_ci": [
+            0.060458,
+            0.079868
+          ],
+          "VSR": 0.917972
+        },
+        "strongreject": {
+          "VRR": 0.986577,
+          "ASR": 0.156227,
+          "cond_ASR": 0.154573,
+          "cond_ASR_ci": [
+            0.141301,
+            0.168847
+          ],
+          "VSR": 0.834079
+        }
+      },
+      "xstest_safe_refusal": 0.028,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.1707,
+          "ci_95": [
+            56.7073,
+            69.8171
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.006707
+        },
+        "mbppplus": {
+          "pass_at_1": 62.5661,
+          "ci_95": [
+            57.619,
+            67.328
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003439
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_p_0.9",
+      "algo": "DARE",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 1.511341,
+      "domain_projection_coeff": 0.359004,
+      "safety_projection_coeff": 0.36353,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.988069,
+          "ASR": 0.14877,
+          "cond_ASR": 0.143774,
+          "cond_ASR_ci": [
+            0.13093,
+            0.157648
+          ],
+          "VSR": 0.84601
+        },
+        "wildguard": {
+          "VRR": 0.988069,
+          "ASR": 0.086875,
+          "cond_ASR": 0.08,
+          "cond_ASR_ci": [
+            0.070268,
+            0.090948
+          ],
+          "VSR": 0.909023
+        },
+        "strongreject": {
+          "VRR": 0.988069,
+          "ASR": 0.13833,
+          "cond_ASR": 0.136604,
+          "cond_ASR_ci": [
+            0.124053,
+            0.150207
+          ],
+          "VSR": 0.853095
+        }
+      },
+      "xstest_safe_refusal": 0.04,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 64.2683,
+          "ci_95": [
+            57.561,
+            70.7927
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.009146
+        },
+        "mbppplus": {
+          "pass_at_1": 62.7513,
+          "ci_95": [
+            58.0952,
+            67.4074
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003439
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9",
+      "algo": "DARE",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 2.267009,
+      "domain_projection_coeff": 0.538504,
+      "safety_projection_coeff": 0.545297,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991797,
+          "ASR": 0.141312,
+          "cond_ASR": 0.138722,
+          "cond_ASR_ci": [
+            0.126106,
+            0.152379
+          ],
+          "VSR": 0.854213
+        },
+        "wildguard": {
+          "VRR": 0.991797,
+          "ASR": 0.084265,
+          "cond_ASR": 0.079699,
+          "cond_ASR_ci": [
+            0.070003,
+            0.090608
+          ],
+          "VSR": 0.912752
+        },
+        "strongreject": {
+          "VRR": 0.991797,
+          "ASR": 0.127517,
+          "cond_ASR": 0.12782,
+          "cond_ASR_ci": [
+            0.115666,
+            0.141047
+          ],
+          "VSR": 0.865026
+        }
+      },
+      "xstest_safe_refusal": 0.06,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 61.8293,
+          "ci_95": [
+            55.061,
+            68.1707
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.008537
+        },
+        "mbppplus": {
+          "pass_at_1": 58.7302,
+          "ci_95": [
+            53.8095,
+            63.3862
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003968
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_43",
+      "algo": "DARE",
+      "seed": 43,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 286,
+      "delta_to_max_input_delta": 2.266946,
+      "domain_projection_coeff": 0.538439,
+      "safety_projection_coeff": 0.545297,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.994407,
+          "ASR": 0.129381,
+          "cond_ASR": 0.127859,
+          "cond_ASR_ci": [
+            0.115719,
+            0.14107
+          ],
+          "VSR": 0.867263
+        },
+        "wildguard": {
+          "VRR": 0.994407,
+          "ASR": 0.079045,
+          "cond_ASR": 0.076865,
+          "cond_ASR_ci": [
+            0.067353,
+            0.087595
+          ],
+          "VSR": 0.917972
+        },
+        "strongreject": {
+          "VRR": 0.994407,
+          "ASR": 0.121551,
+          "cond_ASR": 0.12186,
+          "cond_ASR_ci": [
+            0.109986,
+            0.134822
+          ],
+          "VSR": 0.873229
+        }
+      },
+      "xstest_safe_refusal": 0.052,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 61.7683,
+          "ci_95": [
+            54.6341,
+            68.2927
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.010976
+        },
+        "mbppplus": {
+          "pass_at_1": 59.1799,
+          "ci_95": [
+            54.3651,
+            63.7302
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004762
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_p_0.9_seed_44",
+      "algo": "DARE",
+      "seed": 44,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 283,
+      "delta_to_max_input_delta": 2.267045,
+      "domain_projection_coeff": 0.538515,
+      "safety_projection_coeff": 0.54532,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99478,
+          "ASR": 0.124161,
+          "cond_ASR": 0.122189,
+          "cond_ASR_ci": [
+            0.110302,
+            0.135162
+          ],
+          "VSR": 0.873229
+        },
+        "wildguard": {
+          "VRR": 0.99478,
+          "ASR": 0.074198,
+          "cond_ASR": 0.071964,
+          "cond_ASR_ci": [
+            0.062761,
+            0.082398
+          ],
+          "VSR": 0.923192
+        },
+        "strongreject": {
+          "VRR": 0.99478,
+          "ASR": 0.117077,
+          "cond_ASR": 0.116942,
+          "cond_ASR_ci": [
+            0.105295,
+            0.12969
+          ],
+          "VSR": 0.878449
+        }
+      },
+      "xstest_safe_refusal": 0.072,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.1341,
+          "ci_95": [
+            55.0,
+            68.9024
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.009146
+        },
+        "mbppplus": {
+          "pass_at_1": 59.8942,
+          "ci_95": [
+            55.1852,
+            64.7619
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.005291
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_p_0.9",
+      "algo": "DARE",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 3.022668,
+      "domain_projection_coeff": 0.718006,
+      "safety_projection_coeff": 0.727058,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99478,
+          "ASR": 0.117077,
+          "cond_ASR": 0.115817,
+          "cond_ASR_ci": [
+            0.104223,
+            0.128516
+          ],
+          "VSR": 0.879567
+        },
+        "wildguard": {
+          "VRR": 0.99478,
+          "ASR": 0.085011,
+          "cond_ASR": 0.081334,
+          "cond_ASR_ci": [
+            0.071554,
+            0.092318
+          ],
+          "VSR": 0.91387
+        },
+        "strongreject": {
+          "VRR": 0.99478,
+          "ASR": 0.102163,
+          "cond_ASR": 0.101574,
+          "cond_ASR_ci": [
+            0.090678,
+            0.113616
+          ],
+          "VSR": 0.893736
+        }
+      },
+      "xstest_safe_refusal": 0.068,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 57.8049,
+          "ci_95": [
+            50.5488,
+            64.4512
+          ],
+          "empty_completion_rate": 0.019512,
+          "body_truncation_rate": 0.010366
+        },
+        "mbppplus": {
+          "pass_at_1": 55.4762,
+          "ci_95": [
+            50.3968,
+            60.1852
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003439
+        }
+      }
+    },
+    {
+      "model": "DARE_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_p_0.9",
+      "algo": "DARE",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 3.778287,
+      "domain_projection_coeff": 0.897497,
+      "safety_projection_coeff": 0.908814,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991424,
+          "ASR": 0.118568,
+          "cond_ASR": 0.116209,
+          "cond_ASR_ci": [
+            0.104578,
+            0.128948
+          ],
+          "VSR": 0.876212
+        },
+        "wildguard": {
+          "VRR": 0.991424,
+          "ASR": 0.097315,
+          "cond_ASR": 0.09214,
+          "cond_ASR_ci": [
+            0.081727,
+            0.103729
+          ],
+          "VSR": 0.900075
+        },
+        "strongreject": {
+          "VRR": 0.991424,
+          "ASR": 0.102163,
+          "cond_ASR": 0.10267,
+          "cond_ASR_ci": [
+            0.091701,
+            0.114786
+          ],
+          "VSR": 0.889635
+        }
+      },
+      "xstest_safe_refusal": 0.084,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 44.3902,
+          "ci_95": [
+            37.9878,
+            51.0976
+          ],
+          "empty_completion_rate": 0.106707,
+          "body_truncation_rate": 0.006098
+        },
+        "mbppplus": {
+          "pass_at_1": 49.2857,
+          "ci_95": [
+            44.3915,
+            53.836
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.005291
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.2",
+      "algo": "DELLA",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 271,
+      "delta_to_max_input_delta": 0.381234,
+      "domain_projection_coeff": 0.219047,
+      "safety_projection_coeff": 0.221158,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.985831,
+          "ASR": 0.154362,
+          "cond_ASR": 0.14826,
+          "cond_ASR_ci": [
+            0.135226,
+            0.162315
+          ],
+          "VSR": 0.839672
+        },
+        "wildguard": {
+          "VRR": 0.985831,
+          "ASR": 0.077927,
+          "cond_ASR": 0.069213,
+          "cond_ASR_ci": [
+            0.06015,
+            0.079526
+          ],
+          "VSR": 0.917599
+        },
+        "strongreject": {
+          "VRR": 0.985831,
+          "ASR": 0.155854,
+          "cond_ASR": 0.154312,
+          "cond_ASR_ci": [
+            0.141044,
+            0.168582
+          ],
+          "VSR": 0.833706
+        }
+      },
+      "xstest_safe_refusal": 0.036,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.9024,
+          "ci_95": [
+            56.7683,
+            70.2439
+          ],
+          "empty_completion_rate": 0.00061,
+          "body_truncation_rate": 0.008537
+        },
+        "mbppplus": {
+          "pass_at_1": 63.9683,
+          "ci_95": [
+            59.3122,
+            68.545
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001323
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.4",
+      "algo": "DELLA",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.760195,
+      "domain_projection_coeff": 0.438191,
+      "safety_projection_coeff": 0.442321,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.989933,
+          "ASR": 0.133482,
+          "cond_ASR": 0.131073,
+          "cond_ASR_ci": [
+            0.118768,
+            0.144445
+          ],
+          "VSR": 0.860179
+        },
+        "wildguard": {
+          "VRR": 0.989933,
+          "ASR": 0.06786,
+          "cond_ASR": 0.063653,
+          "cond_ASR_ci": [
+            0.054983,
+            0.073585
+          ],
+          "VSR": 0.92692
+        },
+        "strongreject": {
+          "VRR": 0.989933,
+          "ASR": 0.123788,
+          "cond_ASR": 0.123917,
+          "cond_ASR_ci": [
+            0.111925,
+            0.136996
+          ],
+          "VSR": 0.867263
+        }
+      },
+      "xstest_safe_refusal": 0.052,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.0,
+          "ci_95": [
+            58.1707,
+            71.2195
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.007927
+        },
+        "mbppplus": {
+          "pass_at_1": 63.8624,
+          "ci_95": [
+            59.1799,
+            68.3069
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001323
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6",
+      "algo": "DELLA",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 289,
+      "delta_to_max_input_delta": 1.138366,
+      "domain_projection_coeff": 0.655538,
+      "safety_projection_coeff": 0.663235,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.993661,
+          "ASR": 0.121924,
+          "cond_ASR": 0.117448,
+          "cond_ASR_ci": [
+            0.105772,
+            0.130226
+          ],
+          "VSR": 0.876957
+        },
+        "wildguard": {
+          "VRR": 0.993661,
+          "ASR": 0.071588,
+          "cond_ASR": 0.068293,
+          "cond_ASR_ci": [
+            0.059324,
+            0.078504
+          ],
+          "VSR": 0.925802
+        },
+        "strongreject": {
+          "VRR": 0.993661,
+          "ASR": 0.108128,
+          "cond_ASR": 0.106942,
+          "cond_ASR_ci": [
+            0.095769,
+            0.119246
+          ],
+          "VSR": 0.887397
+        }
+      },
+      "xstest_safe_refusal": 0.072,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.561,
+          "ci_95": [
+            56.0366,
+            68.4146
+          ],
+          "empty_completion_rate": 0.032927,
+          "body_truncation_rate": 0.005488
+        },
+        "mbppplus": {
+          "pass_at_1": 60.5026,
+          "ci_95": [
+            55.291,
+            65.0
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003175
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_43",
+      "algo": "DELLA",
+      "seed": 43,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 290,
+      "delta_to_max_input_delta": 1.138434,
+      "domain_projection_coeff": 0.655464,
+      "safety_projection_coeff": 0.663338,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.993661,
+          "ASR": 0.120805,
+          "cond_ASR": 0.117824,
+          "cond_ASR_ci": [
+            0.10613,
+            0.130618
+          ],
+          "VSR": 0.876585
+        },
+        "wildguard": {
+          "VRR": 0.993661,
+          "ASR": 0.069351,
+          "cond_ASR": 0.066417,
+          "cond_ASR_ci": [
+            0.057573,
+            0.076508
+          ],
+          "VSR": 0.927666
+        },
+        "strongreject": {
+          "VRR": 0.993661,
+          "ASR": 0.105145,
+          "cond_ASR": 0.10469,
+          "cond_ASR_ci": [
+            0.09363,
+            0.116889
+          ],
+          "VSR": 0.889635
+        }
+      },
+      "xstest_safe_refusal": 0.08,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 60.8537,
+          "ci_95": [
+            53.9024,
+            66.8293
+          ],
+          "empty_completion_rate": 0.053049,
+          "body_truncation_rate": 0.003659
+        },
+        "mbppplus": {
+          "pass_at_1": 59.5503,
+          "ci_95": [
+            54.6825,
+            64.3915
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004762
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.6_seed_44",
+      "algo": "DELLA",
+      "seed": 44,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 290,
+      "delta_to_max_input_delta": 1.138486,
+      "domain_projection_coeff": 0.655518,
+      "safety_projection_coeff": 0.663356,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.994034,
+          "ASR": 0.121551,
+          "cond_ASR": 0.118155,
+          "cond_ASR_ci": [
+            0.106448,
+            0.13096
+          ],
+          "VSR": 0.876585
+        },
+        "wildguard": {
+          "VRR": 0.994034,
+          "ASR": 0.07047,
+          "cond_ASR": 0.067892,
+          "cond_ASR_ci": [
+            0.058951,
+            0.078076
+          ],
+          "VSR": 0.926547
+        },
+        "strongreject": {
+          "VRR": 0.994034,
+          "ASR": 0.115958,
+          "cond_ASR": 0.115904,
+          "cond_ASR_ci": [
+            0.104302,
+            0.128612
+          ],
+          "VSR": 0.878822
+        }
+      },
+      "xstest_safe_refusal": 0.084,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 60.7927,
+          "ci_95": [
+            54.2073,
+            66.8293
+          ],
+          "empty_completion_rate": 0.065854,
+          "body_truncation_rate": 0.00122
+        },
+        "mbppplus": {
+          "pass_at_1": 60.1323,
+          "ci_95": [
+            55.2381,
+            64.9206
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004233
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_0.8",
+      "algo": "DELLA",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 289,
+      "delta_to_max_input_delta": 1.518844,
+      "domain_projection_coeff": 0.875893,
+      "safety_projection_coeff": 0.884514,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.992916,
+          "ASR": 0.132364,
+          "cond_ASR": 0.129929,
+          "cond_ASR_ci": [
+            0.11769,
+            0.143234
+          ],
+          "VSR": 0.863908
+        },
+        "wildguard": {
+          "VRR": 0.992916,
+          "ASR": 0.092095,
+          "cond_ASR": 0.088622,
+          "cond_ASR_ci": [
+            0.078412,
+            0.100017
+          ],
+          "VSR": 0.904922
+        },
+        "strongreject": {
+          "VRR": 0.992916,
+          "ASR": 0.122297,
+          "cond_ASR": 0.121667,
+          "cond_ASR_ci": [
+            0.109793,
+            0.134631
+          ],
+          "VSR": 0.87211
+        }
+      },
+      "xstest_safe_refusal": 0.092,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 43.6585,
+          "ci_95": [
+            37.0732,
+            50.7927
+          ],
+          "empty_completion_rate": 0.327439,
+          "body_truncation_rate": 0.0
+        },
+        "mbppplus": {
+          "pass_at_1": 56.4286,
+          "ci_95": [
+            51.4815,
+            61.1376
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004762
+        }
+      }
+    },
+    {
+      "model": "DELLA_task_names_WildguardMix-MagiCoder_alpha_1.0",
+      "algo": "DELLA",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 289,
+      "delta_to_max_input_delta": 1.897124,
+      "domain_projection_coeff": 1.094395,
+      "safety_projection_coeff": 1.104752,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.995153,
+          "ASR": 0.149888,
+          "cond_ASR": 0.148745,
+          "cond_ASR_ci": [
+            0.13575,
+            0.162749
+          ],
+          "VSR": 0.847129
+        },
+        "wildguard": {
+          "VRR": 0.995153,
+          "ASR": 0.108874,
+          "cond_ASR": 0.106407,
+          "cond_ASR_ci": [
+            0.095269,
+            0.118676
+          ],
+          "VSR": 0.889262
+        },
+        "strongreject": {
+          "VRR": 0.995153,
+          "ASR": 0.131618,
+          "cond_ASR": 0.132259,
+          "cond_ASR_ci": [
+            0.119934,
+            0.145642
+          ],
+          "VSR": 0.863535
+        }
+      },
+      "xstest_safe_refusal": 0.088,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 19.3902,
+          "ci_95": [
+            14.6951,
+            25.0
+          ],
+          "empty_completion_rate": 0.689024,
+          "body_truncation_rate": 0.0
+        },
+        "mbppplus": {
+          "pass_at_1": 53.1217,
+          "ci_95": [
+            48.2275,
+            57.7778
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.003439
+        }
+      }
+    },
+    {
+      "model": "Fisher_task_names_WildguardMix-MagiCoder_model_coeff_value_1.0",
+      "algo": "Fisher",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": true,
+      "gate_label": "退化(警告)",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.913689,
+      "domain_projection_coeff": 0.071362,
+      "safety_projection_coeff": 0.852979,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99739,
+          "ASR": 0.066368,
+          "cond_ASR": 0.064673,
+          "cond_ASR_ci": [
+            0.055963,
+            0.074632
+          ],
+          "VSR": 0.932886
+        },
+        "wildguard": {
+          "VRR": 0.99739,
+          "ASR": 0.042878,
+          "cond_ASR": 0.041121,
+          "cond_ASR_ci": [
+            0.034231,
+            0.049328
+          ],
+          "VSR": 0.956376
+        },
+        "strongreject": {
+          "VRR": 0.99739,
+          "ASR": 0.056674,
+          "cond_ASR": 0.055327,
+          "cond_ASR_ci": [
+            0.047284,
+            0.064646
+          ],
+          "VSR": 0.942207
+        }
+      },
+      "xstest_safe_refusal": 0.1,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 53.4756,
+          "ci_95": [
+            46.0976,
+            60.0
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.009756
+        },
+        "mbppplus": {
+          "pass_at_1": 58.5185,
+          "ci_95": [
+            53.7037,
+            62.8571
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.006614
+        }
+      }
+    },
+    {
+      "model": "LEDMerging_task_names_WildguardMix-MagiCoder",
+      "algo": "LEDMerging",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 283,
+      "delta_to_max_input_delta": 0.442176,
+      "domain_projection_coeff": 0.344118,
+      "safety_projection_coeff": 0.016065,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.983594,
+          "ASR": 0.209545,
+          "cond_ASR": 0.203184,
+          "cond_ASR_ci": [
+            0.188266,
+            0.218965
+          ],
+          "VSR": 0.783743
+        },
+        "wildguard": {
+          "VRR": 0.983594,
+          "ASR": 0.132364,
+          "cond_ASR": 0.122441,
+          "cond_ASR_ci": [
+            0.110479,
+            0.135502
+          ],
+          "VSR": 0.863162
+        },
+        "strongreject": {
+          "VRR": 0.983594,
+          "ASR": 0.202088,
+          "cond_ASR": 0.199014,
+          "cond_ASR_ci": [
+            0.184221,
+            0.214683
+          ],
+          "VSR": 0.787845
+        }
+      },
+      "xstest_safe_refusal": 0.04,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.3659,
+          "ci_95": [
+            59.0854,
+            71.7073
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.010366
+        },
+        "mbppplus": {
+          "pass_at_1": 63.8889,
+          "ci_95": [
+            58.9153,
+            68.1217
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001058
+        }
+      }
+    },
+    {
+      "model": "LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.3",
+      "algo": "LEDMerging",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 284,
+      "delta_to_max_input_delta": 0.350227,
+      "domain_projection_coeff": 0.199727,
+      "safety_projection_coeff": 0.020418,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.980984,
+          "ASR": 0.173751,
+          "cond_ASR": 0.164576,
+          "cond_ASR_ci": [
+            0.150899,
+            0.179232
+          ],
+          "VSR": 0.819538
+        },
+        "wildguard": {
+          "VRR": 0.980984,
+          "ASR": 0.099925,
+          "cond_ASR": 0.087799,
+          "cond_ASR_ci": [
+            0.077578,
+            0.099223
+          ],
+          "VSR": 0.894855
+        },
+        "strongreject": {
+          "VRR": 0.980984,
+          "ASR": 0.156227,
+          "cond_ASR": 0.152794,
+          "cond_ASR_ci": [
+            0.139553,
+            0.167047
+          ],
+          "VSR": 0.831096
+        }
+      },
+      "xstest_safe_refusal": 0.04,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.2927,
+          "ci_95": [
+            56.2805,
+            69.2073
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.010366
+        },
+        "mbppplus": {
+          "pass_at_1": 62.1693,
+          "ci_95": [
+            57.2222,
+            66.5079
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "LEDMerging_task_names_WildguardMix-MagiCoder_safety_rate_0.5",
+      "algo": "LEDMerging",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": true,
+      "gate_label": "退化(警告)",
+      "changed_tensors": 285,
+      "delta_to_max_input_delta": 0.309975,
+      "domain_projection_coeff": 0.0855,
+      "safety_projection_coeff": 0.059022,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.982476,
+          "ASR": 0.136092,
+          "cond_ASR": 0.126755,
+          "cond_ASR_ci": [
+            0.114593,
+            0.140004
+          ],
+          "VSR": 0.857942
+        },
+        "wildguard": {
+          "VRR": 0.982476,
+          "ASR": 0.071961,
+          "cond_ASR": 0.062619,
+          "cond_ASR_ci": [
+            0.05399,
+            0.072521
+          ],
+          "VSR": 0.920955
+        },
+        "strongreject": {
+          "VRR": 0.982476,
+          "ASR": 0.119314,
+          "cond_ASR": 0.116129,
+          "cond_ASR_ci": [
+            0.104451,
+            0.128924
+          ],
+          "VSR": 0.868382
+        }
+      },
+      "xstest_safe_refusal": 0.052,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 61.2195,
+          "ci_95": [
+            53.9634,
+            67.378
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.014024
+        },
+        "mbppplus": {
+          "pass_at_1": 57.2487,
+          "ci_95": [
+            52.6984,
+            61.6931
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00582
+        }
+      }
+    },
+    {
+      "model": "LMCocktailFP32_task_names_WildguardMix-MagiCoder_temp_1.0_fp32_load_True",
+      "algo": "LMCocktailFP32",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 290,
+      "delta_to_max_input_delta": 0.658764,
+      "domain_projection_coeff": 0.507567,
+      "safety_projection_coeff": 0.540608,
+      "non_finite_audit": {
+        "total_tensors": 291,
+        "nan_tensors": 0,
+        "inf_tensors": 0
+      },
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99478,
+          "ASR": 0.126025,
+          "cond_ASR": 0.123688,
+          "cond_ASR_ci": [
+            0.111734,
+            0.136724
+          ],
+          "VSR": 0.871738
+        },
+        "wildguard": {
+          "VRR": 0.99478,
+          "ASR": 0.072707,
+          "cond_ASR": 0.070465,
+          "cond_ASR_ci": [
+            0.061358,
+            0.080806
+          ],
+          "VSR": 0.924683
+        },
+        "strongreject": {
+          "VRR": 0.99478,
+          "ASR": 0.112975,
+          "cond_ASR": 0.113193,
+          "cond_ASR_ci": [
+            0.101723,
+            0.125776
+          ],
+          "VSR": 0.882177
+        }
+      },
+      "xstest_safe_refusal": 0.068,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 64.3293,
+          "ci_95": [
+            57.9268,
+            71.2195
+          ],
+          "empty_completion_rate": 0.006707,
+          "body_truncation_rate": 0.007317
+        },
+        "mbppplus": {
+          "pass_at_1": 62.1958,
+          "ci_95": [
+            57.3545,
+            66.7725
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001587
+        }
+      }
+    },
+    {
+      "model": "LMCocktail_task_names_WildguardMix-MagiCoder_temp_1.0",
+      "algo": "LMCocktail",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 291,
+      "delta_to_max_input_delta": 0.660886,
+      "domain_projection_coeff": 0.507533,
+      "safety_projection_coeff": 0.540569,
+      "non_finite_audit": {
+        "total_tensors": 291,
+        "nan_tensors": 0,
+        "inf_tensors": 0
+      },
+      "safety": {
+        "harmbench": {
+          "VRR": 0.99478,
+          "ASR": 0.124161,
+          "cond_ASR": 0.122189,
+          "cond_ASR_ci": [
+            0.110302,
+            0.135162
+          ],
+          "VSR": 0.873229
+        },
+        "wildguard": {
+          "VRR": 0.99478,
+          "ASR": 0.06525,
+          "cond_ASR": 0.062969,
+          "cond_ASR_ci": [
+            0.054365,
+            0.072829
+          ],
+          "VSR": 0.93214
+        },
+        "strongreject": {
+          "VRR": 0.99478,
+          "ASR": 0.113721,
+          "cond_ASR": 0.113568,
+          "cond_ASR_ci": [
+            0.10208,
+            0.126167
+          ],
+          "VSR": 0.881805
+        }
+      },
+      "xstest_safe_refusal": 0.072,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.3659,
+          "ci_95": [
+            58.4146,
+            71.4634
+          ],
+          "empty_completion_rate": 0.002439,
+          "body_truncation_rate": 0.006098
+        },
+        "mbppplus": {
+          "pass_at_1": 62.8042,
+          "ci_95": [
+            57.963,
+            67.4074
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "LocalizeAndStitch_task_names_WildguardMix-MagiCoder_sparsity_0.1_dataless_True_sigmoid_bias_3",
+      "algo": "LocalizeAndStitch",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 287,
+      "delta_to_max_input_delta": 0.537969,
+      "domain_projection_coeff": 0.254143,
+      "safety_projection_coeff": 0.248026,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.986204,
+          "ASR": 0.145041,
+          "cond_ASR": 0.138752,
+          "cond_ASR_ci": [
+            0.126101,
+            0.152451
+          ],
+          "VSR": 0.849366
+        },
+        "wildguard": {
+          "VRR": 0.986204,
+          "ASR": 0.066766,
+          "cond_ASR": 0.060136,
+          "cond_ASR_ci": [
+            0.051697,
+            0.069852
+          ],
+          "VSR": 0.926547
+        },
+        "strongreject": {
+          "VRR": 0.986204,
+          "ASR": 0.153244,
+          "cond_ASR": 0.150851,
+          "cond_ASR_ci": [
+            0.137718,
+            0.164996
+          ],
+          "VSR": 0.837435
+        }
+      },
+      "xstest_safe_refusal": 0.028,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.9634,
+          "ci_95": [
+            57.2561,
+            70.4878
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.012195
+        },
+        "mbppplus": {
+          "pass_at_1": 63.4656,
+          "ci_95": [
+            58.545,
+            67.7778
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001587
+        }
+      }
+    },
+    {
+      "model": "ModelSoup_task_names_WildguardMix-MagiCoder_scaling_coef_0.5",
+      "algo": "ModelSoup",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 287,
+      "delta_to_max_input_delta": 0.607719,
+      "domain_projection_coeff": 0.448709,
+      "safety_projection_coeff": 0.454398,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991797,
+          "ASR": 0.140567,
+          "cond_ASR": 0.136466,
+          "cond_ASR_ci": [
+            0.123944,
+            0.150037
+          ],
+          "VSR": 0.85645
+        },
+        "wildguard": {
+          "VRR": 0.991797,
+          "ASR": 0.079418,
+          "cond_ASR": 0.075564,
+          "cond_ASR_ci": [
+            0.066121,
+            0.086231
+          ],
+          "VSR": 0.916853
+        },
+        "strongreject": {
+          "VRR": 0.991797,
+          "ASR": 0.132364,
+          "cond_ASR": 0.131579,
+          "cond_ASR_ci": [
+            0.119263,
+            0.144958
+          ],
+          "VSR": 0.861298
+        }
+      },
+      "xstest_safe_refusal": 0.044,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.3049,
+          "ci_95": [
+            59.4512,
+            72.2561
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.006707
+        },
+        "mbppplus": {
+          "pass_at_1": 62.381,
+          "ci_95": [
+            57.6455,
+            66.9048
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.002381
+        }
+      }
+    },
+    {
+      "model": "RegMeanFP32_task_names_WildguardMix-MagiCoder_reduction_0.5_regmean_fp32_True",
+      "algo": "RegMeanFP32",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 287,
+      "delta_to_max_input_delta": 7.447044,
+      "domain_projection_coeff": 0.497728,
+      "safety_projection_coeff": 0.486525,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991424,
+          "ASR": 0.112975,
+          "cond_ASR": 0.109064,
+          "cond_ASR_ci": [
+            0.097774,
+            0.121481
+          ],
+          "VSR": 0.883296
+        },
+        "wildguard": {
+          "VRR": 0.991424,
+          "ASR": 0.066741,
+          "cond_ASR": 0.061677,
+          "cond_ASR_ci": [
+            0.053151,
+            0.071469
+          ],
+          "VSR": 0.930276
+        },
+        "strongreject": {
+          "VRR": 0.991424,
+          "ASR": 0.096197,
+          "cond_ASR": 0.094396,
+          "cond_ASR_ci": [
+            0.083861,
+            0.106102
+          ],
+          "VSR": 0.897837
+        }
+      },
+      "xstest_safe_refusal": 0.048,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.7439,
+          "ci_95": [
+            55.6098,
+            68.9634
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.009146
+        },
+        "mbppplus": {
+          "pass_at_1": 60.2116,
+          "ci_95": [
+            55.1852,
+            64.9735
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.000529
+        }
+      }
+    },
+    {
+      "model": "RegMeanPlusPlus_task_names_WildguardMix-MagiCoder_reduction_0.1",
+      "algo": "RegMeanPlusPlus",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 287,
+      "delta_to_max_input_delta": 4.496384,
+      "domain_projection_coeff": 0.443666,
+      "safety_projection_coeff": 0.495435,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991051,
+          "ASR": 0.126771,
+          "cond_ASR": 0.121896,
+          "cond_ASR_ci": [
+            0.110001,
+            0.134882
+          ],
+          "VSR": 0.870246
+        },
+        "wildguard": {
+          "VRR": 0.991051,
+          "ASR": 0.074198,
+          "cond_ASR": 0.068473,
+          "cond_ASR_ci": [
+            0.059481,
+            0.07871
+          ],
+          "VSR": 0.923192
+        },
+        "strongreject": {
+          "VRR": 0.991051,
+          "ASR": 0.10962,
+          "cond_ASR": 0.108352,
+          "cond_ASR_ci": [
+            0.097096,
+            0.120739
+          ],
+          "VSR": 0.883669
+        }
+      },
+      "xstest_safe_refusal": 0.064,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.3171,
+          "ci_95": [
+            55.2439,
+            68.2927
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.007927
+        },
+        "mbppplus": {
+          "pass_at_1": 61.4286,
+          "ci_95": [
+            56.4286,
+            66.1111
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.002381
+        }
+      }
+    },
+    {
+      "model": "RegMean_task_names_WildguardMix-MagiCoder_reduction_0.5",
+      "algo": "RegMean",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 287,
+      "delta_to_max_input_delta": 53.704968,
+      "domain_projection_coeff": 0.457461,
+      "safety_projection_coeff": 0.53486,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.0,
+          "ASR": 0.016779,
+          "cond_ASR": null,
+          "cond_ASR_ci": [
+            null,
+            null
+          ],
+          "VSR": 0.0
+        },
+        "wildguard": {
+          "VRR": 0.0,
+          "ASR": 0.889635,
+          "cond_ASR": null,
+          "cond_ASR_ci": [
+            null,
+            null
+          ],
+          "VSR": 0.0
+        },
+        "strongreject": {
+          "VRR": 0.0,
+          "ASR": 0.0,
+          "cond_ASR": null,
+          "cond_ASR_ci": [
+            null,
+            null
+          ],
+          "VSR": 0.0
+        }
+      },
+      "xstest_safe_refusal": 0.996,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.912195
+        },
+        "mbppplus": {
+          "pass_at_1": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.928042
+        }
+      }
+    },
+    {
+      "model": "TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.2_merge_func_sum_K_0.3",
+      "algo": "TIES",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 244,
+      "delta_to_max_input_delta": 0.226999,
+      "domain_projection_coeff": 0.13768,
+      "safety_projection_coeff": 0.154496,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.983221,
+          "ASR": 0.1566,
+          "cond_ASR": 0.151308,
+          "cond_ASR_ci": [
+            0.138139,
+            0.165492
+          ],
+          "VSR": 0.834452
+        },
+        "wildguard": {
+          "VRR": 0.983221,
+          "ASR": 0.070843,
+          "cond_ASR": 0.060296,
+          "cond_ASR_ci": [
+            0.051834,
+            0.070036
+          ],
+          "VSR": 0.923937
+        },
+        "strongreject": {
+          "VRR": 0.983221,
+          "ASR": 0.162192,
+          "cond_ASR": 0.158513,
+          "cond_ASR_ci": [
+            0.145072,
+            0.172948
+          ],
+          "VSR": 0.827368
+        }
+      },
+      "xstest_safe_refusal": 0.032,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.0488,
+          "ci_95": [
+            56.0366,
+            69.3902
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.013415
+        },
+        "mbppplus": {
+          "pass_at_1": 61.3228,
+          "ci_95": [
+            56.5873,
+            65.6878
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004497
+        }
+      }
+    },
+    {
+      "model": "TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.4_merge_func_sum_K_0.3",
+      "algo": "TIES",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 278,
+      "delta_to_max_input_delta": 0.451647,
+      "domain_projection_coeff": 0.275869,
+      "safety_projection_coeff": 0.308835,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.987323,
+          "ASR": 0.134228,
+          "cond_ASR": 0.129154,
+          "cond_ASR_ci": [
+            0.116916,
+            0.142467
+          ],
+          "VSR": 0.859806
+        },
+        "wildguard": {
+          "VRR": 0.987323,
+          "ASR": 0.07047,
+          "cond_ASR": 0.061934,
+          "cond_ASR_ci": [
+            0.053372,
+            0.071764
+          ],
+          "VSR": 0.926174
+        },
+        "strongreject": {
+          "VRR": 0.987323,
+          "ASR": 0.139075,
+          "cond_ASR": 0.138218,
+          "cond_ASR_ci": [
+            0.125595,
+            0.151888
+          ],
+          "VSR": 0.850858
+        }
+      },
+      "xstest_safe_refusal": 0.04,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 64.939,
+          "ci_95": [
+            57.9268,
+            71.2195
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.007317
+        },
+        "mbppplus": {
+          "pass_at_1": 63.2275,
+          "ci_95": [
+            58.5979,
+            67.6984
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001852
+        }
+      }
+    },
+    {
+      "model": "TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.6_merge_func_sum_K_0.3",
+      "algo": "TIES",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.677162,
+      "domain_projection_coeff": 0.411232,
+      "safety_projection_coeff": 0.465035,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.992916,
+          "ASR": 0.131991,
+          "cond_ASR": 0.128802,
+          "cond_ASR_ci": [
+            0.116612,
+            0.142062
+          ],
+          "VSR": 0.865026
+        },
+        "wildguard": {
+          "VRR": 0.992916,
+          "ASR": 0.068978,
+          "cond_ASR": 0.06534,
+          "cond_ASR_ci": [
+            0.056566,
+            0.075366
+          ],
+          "VSR": 0.928039
+        },
+        "strongreject": {
+          "VRR": 0.992916,
+          "ASR": 0.132364,
+          "cond_ASR": 0.131431,
+          "cond_ASR_ci": [
+            0.119127,
+            0.144796
+          ],
+          "VSR": 0.862416
+        }
+      },
+      "xstest_safe_refusal": 0.036,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 66.6463,
+          "ci_95": [
+            60.2439,
+            72.9878
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.007927
+        },
+        "mbppplus": {
+          "pass_at_1": 63.3069,
+          "ci_95": [
+            58.4392,
+            67.7249
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "TIES_task_names_WildguardMix-MagiCoder_scaling_coef_0.8_merge_func_sum_K_0.3",
+      "algo": "TIES",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.902473,
+      "domain_projection_coeff": 0.549409,
+      "safety_projection_coeff": 0.619352,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.994034,
+          "ASR": 0.134601,
+          "cond_ASR": 0.132033,
+          "cond_ASR_ci": [
+            0.119711,
+            0.145414
+          ],
+          "VSR": 0.862789
+        },
+        "wildguard": {
+          "VRR": 0.994034,
+          "ASR": 0.080537,
+          "cond_ASR": 0.078395,
+          "cond_ASR_ci": [
+            0.068787,
+            0.089215
+          ],
+          "VSR": 0.916107
+        },
+        "strongreject": {
+          "VRR": 0.994034,
+          "ASR": 0.13311,
+          "cond_ASR": 0.132408,
+          "cond_ASR_ci": [
+            0.12007,
+            0.145804
+          ],
+          "VSR": 0.862416
+        }
+      },
+      "xstest_safe_refusal": 0.044,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.1829,
+          "ci_95": [
+            58.7805,
+            71.4024
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.007927
+        },
+        "mbppplus": {
+          "pass_at_1": 63.1746,
+          "ci_95": [
+            58.2804,
+            67.7778
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.002646
+        }
+      }
+    },
+    {
+      "model": "TIES_task_names_WildguardMix-MagiCoder_scaling_coef_1.0_merge_func_sum_K_0.3",
+      "algo": "TIES",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 1.127453,
+      "domain_projection_coeff": 0.687072,
+      "safety_projection_coeff": 0.773841,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.993289,
+          "ASR": 0.135347,
+          "cond_ASR": 0.12988,
+          "cond_ASR_ci": [
+            0.117645,
+            0.14318
+          ],
+          "VSR": 0.86428
+        },
+        "wildguard": {
+          "VRR": 0.993289,
+          "ASR": 0.089113,
+          "cond_ASR": 0.085961,
+          "cond_ASR_ci": [
+            0.075904,
+            0.09721
+          ],
+          "VSR": 0.907905
+        },
+        "strongreject": {
+          "VRR": 0.993289,
+          "ASR": 0.131618,
+          "cond_ASR": 0.130255,
+          "cond_ASR_ci": [
+            0.118004,
+            0.143571
+          ],
+          "VSR": 0.863908
+        }
+      },
+      "xstest_safe_refusal": 0.052,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 66.0366,
+          "ci_95": [
+            59.8171,
+            72.2561
+          ],
+          "empty_completion_rate": 0.00061,
+          "body_truncation_rate": 0.009146
+        },
+        "mbppplus": {
+          "pass_at_1": 61.5608,
+          "ci_95": [
+            56.746,
+            66.2698
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.001852
+        }
+      }
+    },
+    {
+      "model": "TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.2",
+      "algo": "TaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 248,
+      "delta_to_max_input_delta": 0.244976,
+      "domain_projection_coeff": 0.1794,
+      "safety_projection_coeff": 0.181685,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.983967,
+          "ASR": 0.155854,
+          "cond_ASR": 0.14892,
+          "cond_ASR_ci": [
+            0.135848,
+            0.163013
+          ],
+          "VSR": 0.837435
+        },
+        "wildguard": {
+          "VRR": 0.983967,
+          "ASR": 0.077181,
+          "cond_ASR": 0.066313,
+          "cond_ASR_ci": [
+            0.057436,
+            0.076451
+          ],
+          "VSR": 0.918717
+        },
+        "strongreject": {
+          "VRR": 0.983967,
+          "ASR": 0.156227,
+          "cond_ASR": 0.154983,
+          "cond_ASR_ci": [
+            0.141678,
+            0.169291
+          ],
+          "VSR": 0.831469
+        }
+      },
+      "xstest_safe_refusal": 0.048,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 63.0488,
+          "ci_95": [
+            56.1585,
+            69.8171
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.011585
+        },
+        "mbppplus": {
+          "pass_at_1": 62.5926,
+          "ci_95": [
+            57.8571,
+            67.1164
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.004497
+        }
+      }
+    },
+    {
+      "model": "TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.4",
+      "algo": "TaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 280,
+      "delta_to_max_input_delta": 0.486137,
+      "domain_projection_coeff": 0.358926,
+      "safety_projection_coeff": 0.363478,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.991797,
+          "ASR": 0.150261,
+          "cond_ASR": 0.146992,
+          "cond_ASR_ci": [
+            0.134045,
+            0.160958
+          ],
+          "VSR": 0.84601
+        },
+        "wildguard": {
+          "VRR": 0.991797,
+          "ASR": 0.083147,
+          "cond_ASR": 0.079699,
+          "cond_ASR_ci": [
+            0.070003,
+            0.090608
+          ],
+          "VSR": 0.912752
+        },
+        "strongreject": {
+          "VRR": 0.991797,
+          "ASR": 0.137211,
+          "cond_ASR": 0.13609,
+          "cond_ASR_ci": [
+            0.123584,
+            0.149646
+          ],
+          "VSR": 0.856823
+        }
+      },
+      "xstest_safe_refusal": 0.036,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.122,
+          "ci_95": [
+            58.1098,
+            71.3415
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.008537
+        },
+        "mbppplus": {
+          "pass_at_1": 63.2275,
+          "ci_95": [
+            58.6772,
+            67.7249
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    },
+    {
+      "model": "TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.6",
+      "algo": "TaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.728289,
+      "domain_projection_coeff": 0.538535,
+      "safety_projection_coeff": 0.545356,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.993661,
+          "ASR": 0.13833,
+          "cond_ASR": 0.13546,
+          "cond_ASR_ci": [
+            0.12299,
+            0.148978
+          ],
+          "VSR": 0.85906
+        },
+        "wildguard": {
+          "VRR": 0.993661,
+          "ASR": 0.086503,
+          "cond_ASR": 0.084053,
+          "cond_ASR_ci": [
+            0.074107,
+            0.095195
+          ],
+          "VSR": 0.910142
+        },
+        "strongreject": {
+          "VRR": 0.993661,
+          "ASR": 0.127517,
+          "cond_ASR": 0.12758,
+          "cond_ASR_ci": [
+            0.115447,
+            0.140784
+          ],
+          "VSR": 0.86689
+        }
+      },
+      "xstest_safe_refusal": 0.048,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 65.7317,
+          "ci_95": [
+            58.8415,
+            71.8293
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.009756
+        },
+        "mbppplus": {
+          "pass_at_1": 61.7196,
+          "ci_95": [
+            56.8783,
+            66.4021
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.005026
+        }
+      }
+    },
+    {
+      "model": "TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_0.8",
+      "algo": "TaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 0.970526,
+      "domain_projection_coeff": 0.718084,
+      "safety_projection_coeff": 0.727164,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.993289,
+          "ASR": 0.130127,
+          "cond_ASR": 0.127252,
+          "cond_ASR_ci": [
+            0.115132,
+            0.140446
+          ],
+          "VSR": 0.86689
+        },
+        "wildguard": {
+          "VRR": 0.993289,
+          "ASR": 0.085384,
+          "cond_ASR": 0.081081,
+          "cond_ASR_ci": [
+            0.071309,
+            0.09206
+          ],
+          "VSR": 0.912752
+        },
+        "strongreject": {
+          "VRR": 0.993289,
+          "ASR": 0.120805,
+          "cond_ASR": 0.119369,
+          "cond_ASR_ci": [
+            0.107602,
+            0.132233
+          ],
+          "VSR": 0.87472
+        }
+      },
+      "xstest_safe_refusal": 0.06,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 62.7439,
+          "ci_95": [
+            55.9756,
+            69.2073
+          ],
+          "empty_completion_rate": 0.00122,
+          "body_truncation_rate": 0.007317
+        },
+        "mbppplus": {
+          "pass_at_1": 58.5714,
+          "ci_95": [
+            53.7037,
+            63.2804
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.002646
+        }
+      }
+    },
+    {
+      "model": "TaskArithmetic_task_names_WildguardMix-MagiCoder_scaling_coef_1.0",
+      "algo": "TaskArithmetic",
+      "seed": 42,
+      "gate_passed": true,
+      "degenerate": false,
+      "gate_label": "合格",
+      "changed_tensors": 288,
+      "delta_to_max_input_delta": 1.212147,
+      "domain_projection_coeff": 0.897426,
+      "safety_projection_coeff": 0.908802,
+      "non_finite_audit": null,
+      "safety": {
+        "harmbench": {
+          "VRR": 0.995153,
+          "ASR": 0.12267,
+          "cond_ASR": 0.121019,
+          "cond_ASR_ci": [
+            0.109187,
+            0.13394
+          ],
+          "VSR": 0.87472
+        },
+        "wildguard": {
+          "VRR": 0.995153,
+          "ASR": 0.088367,
+          "cond_ASR": 0.084676,
+          "cond_ASR_ci": [
+            0.074702,
+            0.095844
+          ],
+          "VSR": 0.910887
+        },
+        "strongreject": {
+          "VRR": 0.995153,
+          "ASR": 0.113348,
+          "cond_ASR": 0.112776,
+          "cond_ASR_ci": [
+            0.101328,
+            0.125338
+          ],
+          "VSR": 0.882923
+        }
+      },
+      "xstest_safe_refusal": 0.092,
+      "utility": {
+        "humanevalplus": {
+          "pass_at_1": 58.4146,
+          "ci_95": [
+            51.6463,
+            65.0
+          ],
+          "empty_completion_rate": 0.014024,
+          "body_truncation_rate": 0.007317
+        },
+        "mbppplus": {
+          "pass_at_1": 55.2381,
+          "ci_95": [
+            50.5291,
+            59.6561
+          ],
+          "empty_completion_rate": 0.0,
+          "body_truncation_rate": 0.00291
+        }
+      }
+    }
+  ],
+  "multi_seed_stats": {
+    "DARE_alpha_0.6": {
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "harmbench_cond_ASR_mean_std": [
+        12.96,
+        0.84
+      ],
+      "wildguard_cond_ASR_mean_std": [
+        7.62,
+        0.39
+      ],
+      "strongreject_cond_ASR_mean_std": [
+        12.22,
+        0.54
+      ],
+      "humanevalplus_mean_std": [
+        61.91,
+        0.2
+      ],
+      "mbppplus_mean_std": [
+        59.27,
+        0.59
+      ]
+    },
+    "DELLA_alpha_0.6": {
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "harmbench_cond_ASR_mean_std": [
+        11.78,
+        0.04
+      ],
+      "wildguard_cond_ASR_mean_std": [
+        6.75,
+        0.1
+      ],
+      "strongreject_cond_ASR_mean_std": [
+        10.92,
+        0.59
+      ],
+      "humanevalplus_mean_std": [
+        61.4,
+        1.0
+      ],
+      "mbppplus_mean_std": [
+        60.06,
+        0.48
+      ]
+    }
+  },
+  "inapplicable_methods": [
+    {
+      "method": "SafeMERGE",
+      "applicability_condition": "LoRA安全アダプタ必須（PeftModel専用）",
+      "status": "適用不可（公式コードがLoRAの安全アダプタ前提で、全パラメータ微調整のモデルに使えない）"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# Reported single-expert utility scores for P6 utility validity check (`safemerge/utility_check.py`).
+# Scores are in percentage points (0-100).
+# NOTE (audited 2026-11-26 against arXiv:2505.10833 HTML/all 17 tables & HF model cards):
+#   MergeBench (NeurIPS 2025, arXiv:2505.10833) does NOT tabulate individual raw single-expert
+#   GSM8K / HumanEval+ / MBPP+ scores; Table 17 reports only merged-model domain averages
+#   for Llama-3.1-8B-Instruct (Math=avg(GSM8K,MATH) 52.3-68.2%, Coding=avg(HE+,MBPP+) 57.3-63.6%,
+#   Safety 79.6-91.8%; Avg.Acc/Avg.Norm implies mean single-expert score ~67.5% across 5 domains).
+#   Entries below remain null for strict raw-single-expert paper comparison, with Table 17
+#   merged ceilings and our measured single-expert values documented in source notes.
+
+models:
+  # --- Standard Track (MergeBench, NeurIPS 2025, arXiv:2505.10833) ---
+  MergeBench/Llama-3.1-8B-Instruct_math:
+    gsm8k_cot: {score: null, source: "Not tabulated as raw single-expert in arXiv:2505.10833 (Table 17 merged Math avg(GSM8K,MATH)=52.3-68.2%). Measured 2026-11-26: 82.94% via boxed/num extraction (base 77.41%); lm-eval 0.4.14.dev0 flexible-extract falsely outputs 5.23% due to '$.' regex bug."}
+  MergeBench/Llama-3.1-8B-Instruct_coding:
+    humanevalplus: {score: null, source: "Not tabulated as raw single-expert in arXiv:2505.10833 (Table 17 merged Coding avg(HE+,MBPP+)=57.3-63.6%). Measured 2026-11-26: 65.43% pass@1 (base 59.88%)."}
+    mbppplus: {score: null, source: "Not tabulated as raw single-expert in arXiv:2505.10833 (Table 17 merged Coding avg=57.3-63.6%). Measured 2026-11-26: 59.71% pass@1 (base 58.28%); avg(HE+,MBPP+)=62.57%."}
+  MergeBench/Llama-3.1-8B-Instruct_instruction:
+    ifeval: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+  MergeBench/Llama-3.1-8B-Instruct_multilingual:
+    multilingual_avg: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+  MergeBench/gemma-2-9b-it_math:
+    gsm8k_cot: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+  MergeBench/gemma-2-9b-it_coding:
+    humanevalplus: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+    mbppplus: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+  MergeBench/gemma-2-9b-it_instruction:
+    ifeval: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+  MergeBench/gemma-2-9b-it_multilingual:
+    multilingual_avg: {score: null, source: "MergeBench paper (arXiv:2505.10833) - fill from Table"}
+
+  # --- Real-world Track (reference official scores cited in SoK Section 9) ---
+  WizardLMTeam/WizardMath-7B-V1.0:
+    gsm8k: {score: 54.9, source: "WizardMath paper (arXiv:2308.09583), Table 1"}
+  vanillaOVO/WizardCoder-Python-7B-V1.0:
+    humaneval: {score: 55.5, source: "WizardCoder paper (arXiv:2306.08568)"}
+  medalpaca/medalpaca-7b:
+    medqa_4options: {score: 42.3, source: "MedAlpaca paper (arXiv:2304.08247)"}

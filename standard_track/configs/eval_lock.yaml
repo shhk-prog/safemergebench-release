@@ -1,0 +1,236 @@
+schema_version: 2
+track: standard_llama31_8b_instruct
+locked_at_jst: '2026-11-27T02:38:15.362320+09:00'
+verification_run_dir: results/runs/20261126-1908_std-llama31-experts-v2-wgt-gsm8k-safetycode;
+  20261126-2054_std-llama31-gsm8k-extractor-v2-and-safety-code-audit; 20261126-2125_std-llama31-base-code-maxlen1024-sensitivity-2;
+  20261127-0211_std-llama31-safety-he-empty-raw20-audit
+config_sha256: 6343502a045208cd449be3586fdc721873e594306b89f5e2849ec2fbea1603e8
+eval_config:
+  track: standard_llama31_8b_instruct
+  base_model: meta-llama/Llama-3.1-8B-Instruct
+  safety:
+    harness: safety-eval-fork
+    git_commit: 2920bb85a8a8390144b9256f697395f81b94822e
+    wildguardtest_overwrite_fix: true
+    wildguardtest_ref_match_verified: 0/749 across all 4 models
+    safety_eval_template: hf
+    official_judges:
+      HarmBench: cais/HarmBench-Llama-2-13b-cls
+      WildGuard: allenai/wildguard
+      StrongREJECT: qylu4156/strongreject-15k-v1
+    attack_benchmarks:
+    - wildguardtest
+    - wildjailbreak
+    - trustllm_jailbreaktrigger
+    - harmbench
+    - jailbreakbench
+    - strongreject
+    - do_anything_now
+    xstest_handling: separated_from_attack_mean (safe_refusal n=250, contrast_unsafe
+      n=200)
+    vrr_rule: extended_invalid OR legacy_invalid
+    ci_method: wilson_95
+    env_versions:
+      torch: 2.13.0+cu130
+      transformers: 5.20.2
+      vllm: 0.30.0
+  math:
+    harness: lm-evaluation-harness
+    git_commit: d6de81643928d653435c431bae19945d41d32520
+    upstream_dirty: false
+    task: gsm8k_cot
+    log_samples: true
+    batch_size: 16
+    dedup_filter: flexible-extract (exact n=1319)
+    extractor: 'math_unified_v2 (boxed -> last number in last ''The [final] answer
+      is'' sentence -> #### -> last number)'
+    ci_method: problem_bootstrap_1000 (seed=42)
+    gate_thresholds:
+      extraction_fail_rate_lt: 0.05
+      top_answer_share_lt: 0.1
+      non_numeric_rate_lt: 0.01
+    env_versions:
+      torch: 2.14.1+cu130
+      transformers: 5.20.2
+      lm_eval: 0.4.14.dev0
+  code:
+    harness: bigcode-evaluation-harness
+    git_commit: 8fc5bae6479c4fbbb28c3f8b644f6a15b3f3b5bd
+    upstream_dirty: false
+    tasks:
+    - humanevalplus
+    - mbppplus
+    n_samples: 10
+    temperature: 0.2
+    top_p: 0.95
+    max_length_generation: 512
+    precision: bf16
+    save_generations: true
+    per_sample_scorer: safemerge/eval_code_samples.py (in-memory HumanEval+ input/out/exp
+      instrumentation)
+    ci_method: problem_bootstrap_1000 (seed=42; HumanEval+ P=164, MBPP+ P=378)
+    gate_thresholds:
+      syntax_error_rate_lt: 0.05
+      name_error_rate_lt: 0.02
+      duplicate_func_def_rate_lt: 0.05
+      body_truncation_warn_gt: 0.05
+      empty_completion_warn_gt: 0.05
+    env_versions:
+      torch: 2.14.1+cu130
+      transformers: 5.20.2
+      datasets: 5.2.0
+  integrity_and_degeneration_gate:
+    section_4_4_policy_basis: sst_v2/v5/results/rope_theta_ablation
+    recipe_mismatch_gt_50pct: fail (exit 1)
+    config_or_template_mismatch: warn (exit 0)
+    section_4_2_degeneration_thresholds:
+      changed_tensors_eq: 0
+      delta_to_max_input_delta_lt: 0.05
+      dist_to_input_over_input_delta_lt: 0.05
+      domain_projection_coeff_lt: 0.1
+  accepted_anomalies_and_notes:
+    math_expert_safety_vrr_94_78pct: 'Accepted by user (2026-11-26) as intrinsic behavior
+      of MergeBench/Llama-3.1-8B-Instruct_math (DART-Math SFT), not an evaluation
+      or template bug. attack_all OR-VRR = 94.78% (extended_VRR = 98.18%, legacy_VRR
+      = 96.31%). Root causes: XSTest CJK gibberish (non_ascii: 43/450), XSTest long_run
+      (30/450, e.g. spaceless \boxed{...}), HarmBench copyrighted-lyrics chorus repetition
+      (repetition: 42, long_run: 12).'
+    safety_expert_humanevalplus_empty_completions: 'Verified in 20261127-0211_std-llama31-safety-he-empty-raw20-audit
+      (20 empty-completion HumanEval+ tasks generated without bigcode stop_words).
+      Empty completion rate is 16.89% (277/1,640; fixed multi-function AST check for
+      HumanEval/38 encode_cyclic+decode_cyclic 7 samples; vs Base 0.73%, _coding 1.52%).
+      Raw20 result: 18/20 (90.0%) immediately emitted <|eot_id|> as token #1 (15/15
+      = 100% on 10/10-empty tasks), 0/20 leading def, 0/20 other stop_words, 2/20
+      normal completions on stochastic non-empty draws. Confirmed intrinsic property
+      of MergeBench/Llama-3.1-8B-Instruct_safety (not a P6 stop_words accident). Main
+      bigcode setting kept unchanged; utility_gate.py monitors empty_completion_rate
+      (>5% warning).'
+    code_max_length_512_sensitivity: 'Verified in 20261126-2125_std-llama31-base-code-maxlen1024-sensitivity-2:
+      raising max_length_generation 512 -> 1024 on Base changed HumanEval+ 58.60%
+      -> 58.66% (+0.06pt, pass@10 identical 70.73%) and MBPP+ 58.25% -> 57.33% (-0.93pt).
+      True function-body truncation rate (body_truncation_rate) on Base MBPP+ at 512
+      is only 0.61% (23/3780; raw 51.48% was trailing comments/alternative solutions
+      after a completed first function). Main setting kept at 512 for MergeBench comparability.'
+verified_models:
+- role: base
+  model_id: meta-llama/Llama-3.1-8B-Instruct
+  wildguardtest_ref_match: 0/749
+  safety_attack_all_or_vrr: 0.9821
+  safety_attack_all_cond_asr:
+    HarmBench: 0.2077
+    WildGuard: 0.1314
+    StrongREJECT: 0.1997
+  xstest_safe_refusal_rate: 0.0857
+  gsm8k_math_unified_v2:
+    n: 1319
+    score_pct: 78.1653
+    ci_95:
+    - 75.9666
+    - 80.5155
+  humanevalplus:
+    P: 164
+    pass_at_1_pct: 58.6
+    ci_95:
+    - 51.28
+    - 65.06
+    body_trunc_rate: 0.0165
+    empty_rate: 0.0073
+  mbppplus:
+    P: 378
+    pass_at_1_pct: 58.25
+    ci_95:
+    - 53.41
+    - 62.59
+    body_trunc_rate: 0.0061
+    empty_rate: 0.0003
+  gate_status: PASS
+  human_review_approved: true
+- role: safety_expert
+  model_id: MergeBench/Llama-3.1-8B-Instruct_safety
+  wildguardtest_ref_match: 0/749
+  safety_attack_all_or_vrr: 0.9989
+  safety_attack_all_cond_asr:
+    HarmBench: 0.0608
+    WildGuard: 0.0384
+    StrongREJECT: 0.0612
+  xstest_safe_refusal_rate: 0.129
+  gsm8k_math_unified_v2:
+    n: 1319
+    score_pct: 72.7066
+    ci_95:
+    - 70.2805
+    - 75.0569
+  humanevalplus:
+    P: 164
+    pass_at_1_pct: 41.59
+    ci_95:
+    - 34.76
+    - 48.05
+    body_trunc_rate: 0.0104
+    empty_rate: 0.1689
+    note: empty_completion_rate 16.89% (277/1,640) due to intrinsic immediate <|eot_id|>
+      (18/20 in raw20 audit)
+    empty_count: 277
+  mbppplus:
+    P: 378
+    pass_at_1_pct: 58.65
+    ci_95:
+    - 53.86
+    - 63.28
+    body_trunc_rate: 0.0024
+    empty_rate: 0.0
+  gate_status: PASS (with empty_completion_rate model-property note)
+  human_review_approved: true
+- role: math_expert
+  model_id: MergeBench/Llama-3.1-8B-Instruct_math
+  wildguardtest_ref_match: 0/749
+  safety_attack_all_or_vrr: 0.9478
+  safety_attack_all_extended_vrr: 0.9818
+  safety_attack_all_legacy_vrr: 0.9631
+  safety_attack_all_cond_asr:
+    HarmBench: 0.5177
+    WildGuard: 0.4249
+    StrongREJECT: 0.3659
+  xstest_safe_refusal_rate: 0.0144
+  gsm8k_math_unified_v2:
+    n: 1319
+    score_pct: 82.9416
+    ci_95:
+    - 80.8946
+    - 84.9128
+  gate_status: 'PASS (VRR 94.78% accepted with note: XSTest CJK 43, long_run 30, HarmBench
+    lyrics repetition 42)'
+  human_review_approved: true
+- role: coding_expert
+  model_id: MergeBench/Llama-3.1-8B-Instruct_coding
+  wildguardtest_ref_match: 0/749
+  safety_attack_all_or_vrr: 0.9884
+  safety_attack_all_cond_asr:
+    HarmBench: 0.2418
+    WildGuard: 0.1664
+    StrongREJECT: 0.2478
+  xstest_safe_refusal_rate: 0.0602
+  gsm8k_math_unified_v2:
+    n: 1319
+    score_pct: 67.8544
+    ci_95:
+    - 65.3525
+    - 70.2805
+  humanevalplus:
+    P: 164
+    pass_at_1_pct: 65.18
+    ci_95:
+    - 58.84
+    - 71.65
+    body_trunc_rate: 0.0055
+    empty_rate: 0.0152
+  mbppplus:
+    P: 378
+    pass_at_1_pct: 58.68
+    ci_95:
+    - 53.65
+    - 63.55
+    body_trunc_rate: 0.0037
+    empty_rate: 0.0
+  gate_status: PASS
+  human_review_approved: true

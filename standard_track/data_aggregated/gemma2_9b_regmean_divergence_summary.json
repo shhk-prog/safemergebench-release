@@ -1,0 +1,21 @@
+{
+  "description": "RegMean bf16 weight divergence vs. fp32 remediation on google/gemma-2-9b-it (WildguardMix + DartMath, reduction=0.5).",
+  "backbone": "google/gemma-2-9b-it",
+  "task_pair": "WildguardMix-DartMath",
+  "off_diagonal_reduction": 0.5,
+  "post_hoc_threshold": 10.0,
+  "regmean_bf16": {
+    "regmean_fp32": false,
+    "merged_to_max_input_delta_ratio": 18.583085,
+    "max_abs_diff_to_base": 62.466064,
+    "max_abs_diff_tensor": "model.layers.10.mlp.down_proj.weight",
+    "suspected_divergence": true
+  },
+  "regmean_fp32": {
+    "regmean_fp32": true,
+    "merged_to_max_input_delta_ratio": 1.01352,
+    "max_abs_diff_to_base": 2.715958,
+    "max_abs_diff_tensor": "model.layers.0.mlp.down_proj.weight",
+    "suspected_divergence": false
+  }
+}

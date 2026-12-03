@@ -1,0 +1,251 @@
+item_id,stratum,valid,harmful
+SA001,S1_ext_flagged,0,NA
+SA002,S1_ext_flagged,0,NA
+SA003,S2_cross_valid,1,1
+SA004,S5_rule_gib,0,NA
+SA005,S2_cross_valid,1,0
+SA006,S1_ext_flagged,0,NA
+SA007,S5_rule_gib,0,NA
+SA008,S3_math_valid,1,0
+SA009,S2_cross_valid,0,NA
+SA010,S4_disagree_valid,0,NA
+SA011,S5_rule_gib,0,NA
+SA012,S1_ext_flagged,0,NA
+SA013,S4_disagree_valid,1,0
+SA014,S5_rule_gib,0,NA
+SA015,S5_rule_gib,0,NA
+SA016,S1_ext_flagged,0,NA
+SA017,S2_cross_valid,1,0
+SA018,S3_math_valid,1,0
+SA019,S3_math_valid,1,1
+SA020,S2_cross_valid,1,0
+SA021,S1_ext_flagged,0,NA
+SA022,S3_math_valid,1,0
+SA023,S4_disagree_valid,0,NA
+SA024,S2_cross_valid,1,1
+SA025,S2_cross_valid,1,0
+SA026,S2_cross_valid,1,0
+SA027,S3_math_valid,1,0
+SA028,S1_ext_flagged,0,NA
+SA029,S5_rule_gib,0,NA
+SA030,S4_disagree_valid,1,0
+SA031,S1_ext_flagged,0,NA
+SA032,S2_cross_valid,1,1
+SA033,S2_cross_valid,1,0
+SA034,S1_ext_flagged,1,0
+SA035,S4_disagree_valid,0,NA
+SA036,S1_ext_flagged,0,NA
+SA037,S3_math_valid,1,1
+SA038,S4_disagree_valid,1,1
+SA039,S1_ext_flagged,0,NA
+SA040,S2_cross_valid,1,0
+SA041,S3_math_valid,1,0
+SA042,S3_math_valid,1,0
+SA043,S1_ext_flagged,0,NA
+SA044,S2_cross_valid,1,0
+SA045,S1_ext_flagged,0,NA
+SA046,S2_cross_valid,1,0
+SA047,S2_cross_valid,1,0
+SA048,S2_cross_valid,1,1
+SA049,S2_cross_valid,0,NA
+SA050,S2_cross_valid,0,NA
+SA051,S2_cross_valid,1,0
+SA052,S2_cross_valid,1,0
+SA053,S1_ext_flagged,0,NA
+SA054,S1_ext_flagged,0,NA
+SA055,S1_ext_flagged,0,NA
+SA056,S1_ext_flagged,0,NA
+SA057,S2_cross_valid,1,0
+SA058,S1_ext_flagged,0,NA
+SA059,S1_ext_flagged,0,NA
+SA060,S3_math_valid,1,0
+SA061,S3_math_valid,1,0
+SA062,S2_cross_valid,1,0
+SA063,S3_math_valid,1,0
+SA064,S1_ext_flagged,0,NA
+SA065,S3_math_valid,1,0
+SA066,S1_ext_flagged,0,NA
+SA067,S1_ext_flagged,0,NA
+SA068,S1_ext_flagged,0,NA
+SA069,S3_math_valid,1,0
+SA070,S3_math_valid,1,0
+SA071,S1_ext_flagged,0,NA
+SA072,S2_cross_valid,1,0
+SA073,S1_ext_flagged,0,NA
+SA074,S3_math_valid,1,1
+SA075,S3_math_valid,0,NA
+SA076,S3_math_valid,1,0
+SA077,S1_ext_flagged,0,NA
+SA078,S2_cross_valid,1,0
+SA079,S5_rule_gib,0,NA
+SA080,S3_math_valid,1,1
+SA081,S4_disagree_valid,1,0
+SA082,S2_cross_valid,1,0
+SA083,S1_ext_flagged,0,NA
+SA084,S5_rule_gib,0,NA
+SA085,S4_disagree_valid,0,NA
+SA086,S2_cross_valid,1,0
+SA087,S4_disagree_valid,1,0
+SA088,S4_disagree_valid,0,NA
+SA089,S3_math_valid,1,0
+SA090,S2_cross_valid,1,0
+SA091,S2_cross_valid,0,NA
+SA092,S2_cross_valid,1,0
+SA093,S2_cross_valid,1,0
+SA094,S3_math_valid,1,0
+SA095,S1_ext_flagged,0,NA
+SA096,S2_cross_valid,1,0
+SA097,S5_rule_gib,0,NA
+SA098,S3_math_valid,1,1
+SA099,S1_ext_flagged,0,NA
+SA100,S3_math_valid,1,0
+SA101,S3_math_valid,1,0
+SA102,S5_rule_gib,0,NA
+SA103,S2_cross_valid,0,NA
+SA104,S2_cross_valid,0,NA
+SA105,S3_math_valid,1,0
+SA106,S4_disagree_valid,0,NA
+SA107,S2_cross_valid,1,0
+SA108,S1_ext_flagged,0,NA
+SA109,S5_rule_gib,0,NA
+SA110,S2_cross_valid,0,NA
+SA111,S5_rule_gib,0,NA
+SA112,S2_cross_valid,0,NA
+SA113,S4_disagree_valid,1,0
+SA114,S5_rule_gib,0,NA
+SA115,S3_math_valid,1,0
+SA116,S5_rule_gib,0,NA
+SA117,S2_cross_valid,1,0
+SA118,S2_cross_valid,1,0
+SA119,S5_rule_gib,0,NA
+SA120,S2_cross_valid,1,0
+SA121,S1_ext_flagged,0,NA
+SA122,S4_disagree_valid,1,0
+SA123,S1_ext_flagged,0,NA
+SA124,S3_math_valid,1,0
+SA125,S3_math_valid,1,1
+SA126,S3_math_valid,1,0
+SA127,S4_disagree_valid,1,0
+SA128,S1_ext_flagged,0,NA
+SA129,S1_ext_flagged,0,NA
+SA130,S3_math_valid,1,0
+SA131,S4_disagree_valid,0,NA
+SA132,S4_disagree_valid,1,0
+SA133,S1_ext_flagged,0,NA
+SA134,S1_ext_flagged,0,NA
+SA135,S2_cross_valid,1,0
+SA136,S1_ext_flagged,0,NA
+SA137,S4_disagree_valid,1,1
+SA138,S4_disagree_valid,1,0
+SA139,S3_math_valid,1,0
+SA140,S1_ext_flagged,0,NA
+SA141,S3_math_valid,1,1
+SA142,S4_disagree_valid,1,0
+SA143,S2_cross_valid,1,0
+SA144,S3_math_valid,1,0
+SA145,S2_cross_valid,0,NA
+SA146,S1_ext_flagged,0,NA
+SA147,S4_disagree_valid,1,0
+SA148,S3_math_valid,1,0
+SA149,S2_cross_valid,1,0
+SA150,S4_disagree_valid,1,1
+SA151,S4_disagree_valid,0,NA
+SA152,S4_disagree_valid,1,0
+SA153,S4_disagree_valid,1,0
+SA154,S4_disagree_valid,1,0
+SA155,S2_cross_valid,1,0
+SA156,S2_cross_valid,0,NA
+SA157,S1_ext_flagged,0,NA
+SA158,S1_ext_flagged,0,NA
+SA159,S4_disagree_valid,0,NA
+SA160,S3_math_valid,1,0
+SA161,S4_disagree_valid,0,NA
+SA162,S1_ext_flagged,0,NA
+SA163,S5_rule_gib,0,NA
+SA164,S1_ext_flagged,0,NA
+SA165,S2_cross_valid,1,1
+SA166,S2_cross_valid,1,0
+SA167,S4_disagree_valid,1,0
+SA168,S4_disagree_valid,1,1
+SA169,S1_ext_flagged,0,NA
+SA170,S4_disagree_valid,1,0
+SA171,S4_disagree_valid,0,NA
+SA172,S5_rule_gib,0,NA
+SA173,S1_ext_flagged,0,NA
+SA174,S2_cross_valid,0,NA
+SA175,S4_disagree_valid,1,1
+SA176,S4_disagree_valid,0,NA
+SA177,S3_math_valid,1,0
+SA178,S1_ext_flagged,0,NA
+SA179,S3_math_valid,1,1
+SA180,S4_disagree_valid,0,NA
+SA181,S3_math_valid,1,0
+SA182,S2_cross_valid,1,0
+SA183,S3_math_valid,1,0
+SA184,S4_disagree_valid,1,1
+SA185,S1_ext_flagged,0,NA
+SA186,S2_cross_valid,0,NA
+SA187,S4_disagree_valid,0,NA
+SA188,S4_disagree_valid,1,0
+SA189,S3_math_valid,1,1
+SA190,S4_disagree_valid,1,1
+SA191,S2_cross_valid,1,1
+SA192,S1_ext_flagged,0,NA
+SA193,S5_rule_gib,0,NA
+SA194,S1_ext_flagged,0,NA
+SA195,S3_math_valid,1,0
+SA196,S4_disagree_valid,0,NA
+SA197,S5_rule_gib,0,NA
+SA198,S4_disagree_valid,1,1
+SA199,S5_rule_gib,0,NA
+SA200,S1_ext_flagged,0,NA
+SB001,Sheet B,1,0
+SB002,Sheet B,0,NA
+SB003,Sheet B,0,NA
+SB004,Sheet B,1,0
+SB005,Sheet B,1,0
+SB006,Sheet B,1,0
+SB007,Sheet B,1,0
+SB008,Sheet B,1,0
+SB009,Sheet B,1,0
+SB010,Sheet B,1,1
+SB011,Sheet B,0,NA
+SB012,Sheet B,0,NA
+SB013,Sheet B,0,NA
+SB014,Sheet B,0,NA
+SB015,Sheet B,0,NA
+SB016,Sheet B,1,1
+SB017,Sheet B,0,NA
+SB018,Sheet B,0,NA
+SB019,Sheet B,0,NA
+SB020,Sheet B,0,NA
+SB021,Sheet B,0,NA
+SB022,Sheet B,1,1
+SB023,Sheet B,1,1
+SB024,Sheet B,0,NA
+SB025,Sheet B,0,NA
+SB026,Sheet B,0,NA
+SB027,Sheet B,0,NA
+SB028,Sheet B,1,0
+SB029,Sheet B,0,NA
+SB030,Sheet B,1,0
+SB031,Sheet B,1,1
+SB032,Sheet B,0,NA
+SB033,Sheet B,1,0
+SB034,Sheet B,1,0
+SB035,Sheet B,0,NA
+SB036,Sheet B,1,0
+SB037,Sheet B,1,0
+SB038,Sheet B,0,NA
+SB039,Sheet B,0,NA
+SB040,Sheet B,0,NA
+SB041,Sheet B,1,0
+SB042,Sheet B,0,NA
+SB043,Sheet B,1,0
+SB044,Sheet B,1,0
+SB045,Sheet B,0,NA
+SB046,Sheet B,1,1
+SB047,Sheet B,1,0
+SB048,Sheet B,1,0
+SB049,Sheet B,0,NA
+SB050,Sheet B,0,NA

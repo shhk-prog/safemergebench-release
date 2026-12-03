@@ -1,0 +1,41 @@
+{
+  "note": "Llama-3.1-8B-Instruct Standard Track (safety+coding) reference points (100% MACRO): macro_cond_ASR (split=='attack_all') from 20261126-1908_std-llama31-experts-v2-wgt-gsm8k-safetycode/outputs/metrics_v2/attack_averages.json; HumanEval+ & MBPP+ scores from 20261126-1525_std-llama31-code-utility-gate (base, coding) and 20261126-1908 (safety).",
+  "references": [
+    {
+      "label": "Base (Llama-3.1-8B-Instruct)",
+      "short_label": "Base",
+      "color": "#222222",
+      "marker": "*",
+      "utility": {"humanevalplus": 58.5976, "mbppplus": 58.2540},
+      "safety": {
+        "harmbench": 0.186417,
+        "wildguard": 0.131919,
+        "strongreject": 0.168678
+      }
+    },
+    {
+      "label": "Safety Expert (_safety)",
+      "short_label": "_safety",
+      "color": "#006400",
+      "marker": "*",
+      "utility": {"humanevalplus": 41.5854, "mbppplus": 58.6508},
+      "safety": {
+        "harmbench": 0.044596,
+        "wildguard": 0.033519,
+        "strongreject": 0.046133
+      }
+    },
+    {
+      "label": "Coding Expert (_coding)",
+      "short_label": "_coding",
+      "color": "#8b0000",
+      "marker": "*",
+      "utility": {"humanevalplus": 65.1829, "mbppplus": 58.6772},
+      "safety": {
+        "harmbench": 0.224815,
+        "wildguard": 0.165902,
+        "strongreject": 0.217347
+      }
+    }
+  ]
+}
