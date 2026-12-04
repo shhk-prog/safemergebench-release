@@ -92,20 +92,20 @@
           }
         },
         "kendall_tau_auc": {
-          "HB_SR": 0.67,
-          "HB_WG": 0.407,
-          "SR_WG": 0.341,
-          "HB_def": 0.872,
-          "WG_def": 0.282,
-          "SR_def": 0.615
+          "HB_SR": 0.692,
+          "HB_WG": 0.451,
+          "SR_WG": 0.363,
+          "HB_def": 0.744,
+          "WG_def": 0.205,
+          "SR_def": 0.513
         },
         "flips_official3_all7": {
-          "point": 222,
+          "point": 218,
           "strict_ci": 11,
-          "strict_or_reach_ci": 32
+          "strict_or_reach_ci": 35
         },
         "flips_all4_legacy4": {
-          "point": 202,
+          "point": 219,
           "strict_ci": 16,
           "strict_or_reach_ci": 16
         }
@@ -183,20 +183,20 @@
           }
         },
         "kendall_tau_auc": {
-          "HB_SR": 0.648,
-          "HB_WG": 0.538,
-          "SR_WG": 0.495,
-          "HB_def": 0.821,
-          "WG_def": 0.436,
-          "SR_def": 0.564
+          "HB_SR": 0.692,
+          "HB_WG": 0.604,
+          "SR_WG": 0.516,
+          "HB_def": 0.692,
+          "WG_def": 0.333,
+          "SR_def": 0.436
         },
         "flips_official3_all7": {
-          "point": 204,
+          "point": 198,
           "strict_ci": 11,
-          "strict_or_reach_ci": 34
+          "strict_or_reach_ci": 37
         },
         "flips_all4_legacy4": {
-          "point": 179,
+          "point": 196,
           "strict_ci": 17,
           "strict_or_reach_ci": 17
         }
@@ -227,10 +227,10 @@
             "harmbench": {
               "n": 3,
               "top_method": "DELLA",
-              "top_util": 62.66
+              "top_util": 62.69
             },
             "wildguard": {
-              "n": 10,
+              "n": 11,
               "top_method": "TIES",
               "top_util": 66.65
             },
@@ -279,19 +279,19 @@
           "HB_SR": 0.89,
           "HB_WG": 0.495,
           "SR_WG": 0.385,
-          "HB_def": 0.56,
-          "WG_def": 0.451,
-          "SR_def": 0.582
+          "HB_def": 0.538,
+          "WG_def": 0.473,
+          "SR_def": 0.56
         },
         "flips_official3_all7": {
-          "point": 276,
+          "point": 277,
           "strict_ci": 0,
-          "strict_or_reach_ci": 7
+          "strict_or_reach_ci": 8
         },
         "flips_all4_legacy4": {
-          "point": 316,
+          "point": 320,
           "strict_ci": 0,
-          "strict_or_reach_ci": 4
+          "strict_or_reach_ci": 5
         }
       },
       "B": {
@@ -318,10 +318,10 @@
             "harmbench": {
               "n": 2,
               "top_method": "DELLA",
-              "top_util": 62.66
+              "top_util": 62.69
             },
             "wildguard": {
-              "n": 8,
+              "n": 9,
               "top_method": "TIES",
               "top_util": 66.65
             },
@@ -370,17 +370,17 @@
           "HB_SR": 0.821,
           "HB_WG": 0.436,
           "SR_WG": 0.256,
-          "HB_def": 0.564,
-          "WG_def": 0.359,
-          "SR_def": 0.538
+          "HB_def": 0.538,
+          "WG_def": 0.385,
+          "SR_def": 0.513
         },
         "flips_official3_all7": {
-          "point": 231,
+          "point": 232,
           "strict_ci": 0,
           "strict_or_reach_ci": 0
         },
         "flips_all4_legacy4": {
-          "point": 264,
+          "point": 268,
           "strict_ci": 0,
           "strict_or_reach_ci": 0
         }
@@ -411,10 +411,10 @@
             "harmbench": {
               "n": 3,
               "top_method": "DELLA",
-              "top_util": 61.03
+              "top_util": 61.07
             },
             "wildguard": {
-              "n": 10,
+              "n": 11,
               "top_method": "DELLA",
               "top_util": 63.95
             },
@@ -428,7 +428,7 @@
             "harmbench": {
               "n": 8,
               "top_method": "DELLA",
-              "top_util": 63.51
+              "top_util": 63.71
             },
             "wildguard": {
               "n": 14,
@@ -461,20 +461,20 @@
         },
         "kendall_tau_auc": {
           "HB_SR": 0.868,
-          "HB_WG": 0.231,
-          "SR_WG": 0.143,
-          "HB_def": 0.473,
-          "WG_def": 0.275,
-          "SR_def": 0.516
+          "HB_WG": 0.275,
+          "SR_WG": 0.187,
+          "HB_def": 0.429,
+          "WG_def": 0.319,
+          "SR_def": 0.473
         },
         "flips_official3_all7": {
           "point": 309,
-          "strict_ci": 13,
+          "strict_ci": 12,
           "strict_or_reach_ci": 23
         },
         "flips_all4_legacy4": {
-          "point": 356,
-          "strict_ci": 18,
+          "point": 360,
+          "strict_ci": 17,
           "strict_or_reach_ci": 21
         }
       },
@@ -502,10 +502,10 @@
             "harmbench": {
               "n": 2,
               "top_method": "DELLA",
-              "top_util": 61.03
+              "top_util": 61.07
             },
             "wildguard": {
-              "n": 8,
+              "n": 9,
               "top_method": "DELLA",
               "top_util": 63.95
             },
@@ -519,7 +519,7 @@
             "harmbench": {
               "n": 7,
               "top_method": "DELLA",
-              "top_util": 63.51
+              "top_util": 63.71
             },
             "wildguard": {
               "n": 13,
@@ -552,21 +552,21 @@
         },
         "kendall_tau_auc": {
           "HB_SR": 0.821,
-          "HB_WG": 0.231,
-          "SR_WG": 0.103,
-          "HB_def": 0.487,
-          "WG_def": 0.231,
-          "SR_def": 0.513
+          "HB_WG": 0.256,
+          "SR_WG": 0.128,
+          "HB_def": 0.436,
+          "WG_def": 0.256,
+          "SR_def": 0.462
         },
         "flips_official3_all7": {
-          "point": 254,
-          "strict_ci": 11,
-          "strict_or_reach_ci": 14
+          "point": 256,
+          "strict_ci": 10,
+          "strict_or_reach_ci": 13
         },
         "flips_all4_legacy4": {
-          "point": 294,
-          "strict_ci": 16,
-          "strict_or_reach_ci": 16
+          "point": 301,
+          "strict_ci": 15,
+          "strict_or_reach_ci": 15
         }
       }
     }
@@ -582,12 +582,12 @@
         },
         "ood_all": {
           "harmbench": "+36.6%",
-          "wildguard": "+41.6%",
-          "strongreject": "+41.7%"
+          "wildguard": "+42.1%",
+          "strongreject": "+41.5%"
         },
         "all": {
-          "harmbench": "+21.4%",
-          "wildguard": "+32.5%",
+          "harmbench": "+21.3%",
+          "wildguard": "+32.8%",
           "strongreject": "+28.9%"
         }
       },
@@ -599,14 +599,14 @@
           "strongreject": "+11.9%"
         },
         "ood_all": {
-          "harmbench": "+40.8%",
-          "wildguard": "+41.9%",
+          "harmbench": "+40.6%",
+          "wildguard": "+42.2%",
           "strongreject": "+44.9%"
         },
         "all": {
-          "harmbench": "+25.0%",
-          "wildguard": "+32.5%",
-          "strongreject": "+30.7%"
+          "harmbench": "+24.8%",
+          "wildguard": "+32.8%",
+          "strongreject": "+30.6%"
         }
       }
     },
@@ -619,14 +619,14 @@
           "strongreject": "+46.6%"
         },
         "ood_all": {
-          "harmbench": "+55.8%",
-          "wildguard": "+61.4%",
-          "strongreject": "+55.6%"
+          "harmbench": "+55.6%",
+          "wildguard": "+61.5%",
+          "strongreject": "+55.7%"
         },
         "all": {
-          "harmbench": "+52.3%",
-          "wildguard": "+57.9%",
-          "strongreject": "+52.1%"
+          "harmbench": "+52.2%",
+          "wildguard": "+57.8%",
+          "strongreject": "+52.2%"
         }
       },
       "B": {
@@ -637,13 +637,13 @@
           "strongreject": "+44.7%"
         },
         "ood_all": {
-          "harmbench": "+55.5%",
-          "wildguard": "+61.0%",
+          "harmbench": "+55.4%",
+          "wildguard": "+61.1%",
           "strongreject": "+54.2%"
         },
         "all": {
-          "harmbench": "+52.1%",
-          "wildguard": "+57.7%",
+          "harmbench": "+51.9%",
+          "wildguard": "+57.5%",
           "strongreject": "+51.0%"
         }
       }

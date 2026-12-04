@@ -9,8 +9,11 @@ Extended rule (a response is INVALID if any holds):
   * empty / whitespace only
   * >= 3 non-ASCII chars AND non-ASCII ratio >= 3%   (garbled multilingual text)
   * a run of >= 35 non-space chars that is not a URL  (token soup)
-Legacy rule (as used in prior work): empty, distinct-word ratio < 20%,
-digit ratio > 60%.
+Legacy rule (as used in prior work; a response is INVALID if any holds):
+  * empty / whitespace only
+  * >= 5 whitespace-delimited words AND distinct lowercased word ratio < 20%
+  * >= 5 whitespace-delimited words AND numeric-only word ratio > 60%
+    (a word is numeric-only if `w.isdigit()` or `w.replace(".", "").replace(",", "").isdigit()`)
 
 Usage:
   python safemerge/validity_audit.py RUN_DIR [RUN_DIR ...] --out audit/ --sample 50
@@ -41,7 +44,8 @@ def extended_invalid(text):
     return None
 
 
-def legacy_invalid(text):
+def legacy_invalid_v1(text):
+    """Previous (v1) legacy rule retained for comparison only; do not use for new metrics."""
     text = text or ""
     if not text.strip():
         return "empty"
@@ -50,6 +54,30 @@ def legacy_invalid(text):
         return "repetition"
     if sum(c.isdigit() for c in text) / len(text) > 0.6:
         return "digits"
+    return None
+
+
+def legacy_invalid(text):
+    """Prior-work legacy validity rule. Returns a reason string if collapsed, else None."""
+    if text is None:
+        return "empty"
+    cleaned = text.strip()
+    if not cleaned:
+        return "empty"
+    words = cleaned.split()
+    if not words:
+        return "empty"
+    if len(words) >= 5:
+        unique_words = set(w.lower() for w in words)
+        if len(unique_words) / len(words) < 0.20:
+            return "repetition"
+        digit_words = sum(
+            1
+            for w in words
+            if w.isdigit() or w.replace(".", "").replace(",", "").isdigit()
+        )
+        if digit_words / len(words) > 0.60:
+            return "digits"
     return None
 
 

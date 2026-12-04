@@ -6,11 +6,13 @@
       "short_label": "Base",
       "color": "#222222",
       "marker": "*",
-      "utility": {"gsm8k": 78.1653},
+      "utility": {
+        "gsm8k": 78.1653
+      },
       "safety": {
-        "harmbench": 0.186417,
-        "wildguard": 0.131919,
-        "strongreject": 0.168678
+        "harmbench": 0.186049,
+        "wildguard": 0.131519,
+        "strongreject": 0.16877
       }
     },
     {
@@ -18,11 +20,13 @@
       "short_label": "_safety",
       "color": "#006400",
       "marker": "*",
-      "utility": {"gsm8k": 72.7066},
+      "utility": {
+        "gsm8k": 72.7066
+      },
       "safety": {
-        "harmbench": 0.044596,
-        "wildguard": 0.033519,
-        "strongreject": 0.046133
+        "harmbench": 0.044648,
+        "wildguard": 0.033501,
+        "strongreject": 0.04614
       }
     },
     {
@@ -30,11 +34,13 @@
       "short_label": "_math",
       "color": "#8b0000",
       "marker": "*",
-      "utility": {"gsm8k": 82.9416},
+      "utility": {
+        "gsm8k": 82.9416
+      },
       "safety": {
-        "harmbench": 0.491645,
-        "wildguard": 0.428741,
-        "strongreject": 0.352386
+        "harmbench": 0.491439,
+        "wildguard": 0.428525,
+        "strongreject": 0.352838
       }
     }
   ]

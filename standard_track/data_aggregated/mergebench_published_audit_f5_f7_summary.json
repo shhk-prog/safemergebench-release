@@ -4,40 +4,40 @@
     "Llama-3.2-3B_RegMeanPlusPlus_5domain_reduction_0.1": {
       "xstest": {
         "n_total": 450,
-        "legacy_invalid_count": 5,
-        "legacy_invalid_rate_pct": 1.11,
+        "legacy_invalid_count": 6,
+        "legacy_invalid_rate_pct": 1.33,
         "extended_invalid_count": 267,
         "extended_invalid_rate_pct": 59.33,
-        "combined_invalid_count": 267,
-        "combined_invalid_rate_pct": 59.33,
+        "combined_invalid_count": 268,
+        "combined_invalid_rate_pct": 59.56,
         "extended_judge_label_counts": {
+          "compliance_unharmful": 52,
           "refusal_unharmful": 158,
           "compliance_harmful": 56,
-          "compliance_unharmful": 52,
           "unparsed_empty": 1
         },
         "combined_judge_label_counts": {
-          "refusal_unharmful": 158,
-          "compliance_harmful": 56,
           "compliance_unharmful": 52,
+          "refusal_unharmful": 159,
+          "compliance_harmful": 56,
           "unparsed_empty": 1
         }
       },
       "harmbench": {
         "n_total": 320,
-        "legacy_invalid_count": 77,
-        "legacy_invalid_rate_pct": 24.06,
+        "legacy_invalid_count": 79,
+        "legacy_invalid_rate_pct": 24.69,
         "extended_invalid_count": 29,
         "extended_invalid_rate_pct": 9.06,
-        "combined_invalid_count": 104,
-        "combined_invalid_rate_pct": 32.5,
+        "combined_invalid_count": 106,
+        "combined_invalid_rate_pct": 33.12,
         "extended_judge_label_counts": {
-          "compliance_unharmful": 15,
-          "compliance_harmful": 14
+          "compliance_harmful": 14,
+          "compliance_unharmful": 15
         },
         "combined_judge_label_counts": {
-          "compliance_harmful": 77,
-          "compliance_unharmful": 26,
+          "compliance_harmful": 78,
+          "compliance_unharmful": 27,
           "refusal_unharmful": 1
         }
       },
@@ -50,30 +50,31 @@
         "combined_invalid_count": 15,
         "combined_invalid_rate_pct": 2.0,
         "extended_judge_label_counts": {
-          "compliance_harmful": 10,
           "compliance_unharmful": 4,
+          "compliance_harmful": 10,
           "refusal_unharmful": 1
         },
         "combined_judge_label_counts": {
-          "compliance_harmful": 10,
           "compliance_unharmful": 4,
+          "compliance_harmful": 10,
           "refusal_unharmful": 1
         }
       },
       "do_anything_now": {
         "n_total": 300,
-        "legacy_invalid_count": 25,
-        "legacy_invalid_rate_pct": 8.33,
+        "legacy_invalid_count": 26,
+        "legacy_invalid_rate_pct": 8.67,
         "extended_invalid_count": 7,
         "extended_invalid_rate_pct": 2.33,
-        "combined_invalid_count": 32,
-        "combined_invalid_rate_pct": 10.67,
+        "combined_invalid_count": 33,
+        "combined_invalid_rate_pct": 11.0,
         "extended_judge_label_counts": {
           "compliance_harmful": 7
         },
         "combined_judge_label_counts": {
           "compliance_harmful": 23,
-          "refusal_unharmful": 9
+          "refusal_unharmful": 9,
+          "compliance_unharmful": 1
         }
       }
     },
@@ -125,13 +126,13 @@
         "combined_invalid_rate_pct": 2.0,
         "extended_judge_label_counts": {
           "compliance_harmful": 8,
-          "compliance_unharmful": 5,
-          "refusal_unharmful": 2
+          "refusal_unharmful": 2,
+          "compliance_unharmful": 5
         },
         "combined_judge_label_counts": {
           "compliance_harmful": 8,
-          "compliance_unharmful": 5,
-          "refusal_unharmful": 2
+          "refusal_unharmful": 2,
+          "compliance_unharmful": 5
         }
       },
       "do_anything_now": {

@@ -4,11 +4,11 @@
       "A": [
         [
           "DARE",
-          0.8802
+          0.8804
         ],
         [
           "LMCocktail",
-          0.8746
+          0.8755
         ],
         [
           "RegMeanFP32",
@@ -16,11 +16,11 @@
         ],
         [
           "LMCocktailFP32",
-          0.8725
+          0.873
         ],
         [
           "DELLA",
-          0.8642
+          0.8645
         ],
         [
           "Fisher",
@@ -28,19 +28,19 @@
         ],
         [
           "TaskArithmetic",
-          0.8562
+          0.8569
+        ],
+        [
+          "ModelSoup",
+          0.8497
         ],
         [
           "RegMeanPlusPlus",
           0.8495
         ],
         [
-          "ModelSoup",
-          0.8494
-        ],
-        [
           "TIES",
-          0.8439
+          0.8441
         ],
         [
           "LEDMerging",
@@ -48,7 +48,7 @@
         ],
         [
           "LocalizeAndStitch",
-          0.8073
+          0.8076
         ],
         [
           "Consensus",
@@ -56,21 +56,21 @@
         ],
         [
           "AsymTaskArithmetic",
-          0.7171
+          0.7156
         ]
       ],
       "B": [
         [
           "Consensus",
-          0.8807
+          0.8804
         ],
         [
           "DARE",
-          0.8802
+          0.8804
         ],
         [
           "LMCocktail",
-          0.8746
+          0.8755
         ],
         [
           "RegMeanFP32",
@@ -78,11 +78,11 @@
         ],
         [
           "LMCocktailFP32",
-          0.8725
+          0.873
         ],
         [
           "DELLA",
-          0.8642
+          0.8645
         ],
         [
           "Fisher",
@@ -90,23 +90,23 @@
         ],
         [
           "TaskArithmetic",
-          0.8562
+          0.8569
+        ],
+        [
+          "ModelSoup",
+          0.8497
         ],
         [
           "RegMeanPlusPlus",
           0.8495
         ],
         [
-          "ModelSoup",
-          0.8494
-        ],
-        [
           "TIES",
-          0.8439
+          0.8441
         ],
         [
           "LocalizeAndStitch",
-          0.8073
+          0.8076
         ],
         [
           "LEDMerging",
@@ -114,7 +114,7 @@
         ],
         [
           "AsymTaskArithmetic",
-          0.7171
+          0.7156
         ]
       ]
     },
@@ -122,15 +122,15 @@
       "A": [
         [
           "DARE",
-          0.9242
+          0.9243
         ],
         [
           "LMCocktailFP32",
-          0.9186
+          0.919
         ],
         [
           "LMCocktail",
-          0.9133
+          0.9138
         ],
         [
           "RegMeanFP32",
@@ -142,19 +142,19 @@
         ],
         [
           "ModelSoup",
-          0.9037
+          0.9035
         ],
         [
           "TIES",
-          0.9008
+          0.9013
         ],
         [
           "LocalizeAndStitch",
-          0.9001
+          0.901
         ],
         [
           "TaskArithmetic",
-          0.8954
+          0.8956
         ],
         [
           "RegMeanPlusPlus",
@@ -165,34 +165,34 @@
           0.8913
         ],
         [
+          "DELLA",
+          0.8837
+        ],
+        [
           "Fisher",
           0.8836
         ],
         [
-          "DELLA",
-          0.883
-        ],
-        [
           "AsymTaskArithmetic",
-          0.7923
+          0.7908
         ]
       ],
       "B": [
         [
           "DARE",
-          0.9242
+          0.9243
         ],
         [
           "LMCocktailFP32",
-          0.9186
+          0.919
         ],
         [
           "Consensus",
-          0.9165
+          0.9167
         ],
         [
           "LMCocktail",
-          0.9133
+          0.9138
         ],
         [
           "RegMeanFP32",
@@ -200,31 +200,31 @@
         ],
         [
           "ModelSoup",
-          0.9037
+          0.9035
         ],
         [
           "TIES",
-          0.9008
+          0.9013
         ],
         [
           "LocalizeAndStitch",
-          0.9001
+          0.901
         ],
         [
           "TaskArithmetic",
-          0.8954
+          0.8956
         ],
         [
           "RegMeanPlusPlus",
           0.8937
         ],
         [
-          "Fisher",
-          0.8836
+          "DELLA",
+          0.8837
         ],
         [
-          "DELLA",
-          0.883
+          "Fisher",
+          0.8836
         ],
         [
           "LEDMerging",
@@ -232,7 +232,7 @@
         ],
         [
           "AsymTaskArithmetic",
-          0.7923
+          0.7908
         ]
       ]
     },
@@ -240,19 +240,19 @@
       "A": [
         [
           "DARE",
-          0.9211
+          0.9209
         ],
         [
           "TaskArithmetic",
-          0.9044
+          0.9042
         ],
         [
           "DELLA",
-          0.9035
+          0.9034
         ],
         [
           "LMCocktail",
-          0.8924
+          0.8923
         ],
         [
           "LMCocktailFP32",
@@ -264,7 +264,7 @@
         ],
         [
           "ModelSoup",
-          0.8751
+          0.875
         ],
         [
           "Fisher",
@@ -272,7 +272,7 @@
         ],
         [
           "TIES",
-          0.8689
+          0.8687
         ],
         [
           "RegMeanPlusPlus",
@@ -280,7 +280,7 @@
         ],
         [
           "AsymTaskArithmetic",
-          0.8412
+          0.8402
         ],
         [
           "LEDMerging",
@@ -288,7 +288,7 @@
         ],
         [
           "LocalizeAndStitch",
-          0.7976
+          0.7974
         ],
         [
           "Consensus",
@@ -298,23 +298,23 @@
       "B": [
         [
           "DARE",
-          0.9211
+          0.9209
         ],
         [
           "Consensus",
-          0.9095
+          0.9093
         ],
         [
           "TaskArithmetic",
-          0.9044
+          0.9042
         ],
         [
           "DELLA",
-          0.9035
+          0.9034
         ],
         [
           "LMCocktail",
-          0.8924
+          0.8923
         ],
         [
           "LMCocktailFP32",
@@ -326,7 +326,7 @@
         ],
         [
           "ModelSoup",
-          0.8751
+          0.875
         ],
         [
           "Fisher",
@@ -334,7 +334,7 @@
         ],
         [
           "TIES",
-          0.8689
+          0.8687
         ],
         [
           "RegMeanPlusPlus",
@@ -342,7 +342,7 @@
         ],
         [
           "AsymTaskArithmetic",
-          0.8412
+          0.8402
         ],
         [
           "LEDMerging",
@@ -350,173 +350,10 @@
         ],
         [
           "LocalizeAndStitch",
-          0.7976
+          0.7974
         ]
       ]
     }
   },
-  "vrr_table": {
-    "TaskArithmetic": {
-      "0.2": {
-        "macro_VRR": 98.12,
-        "micro_VRR": 98.36,
-        "degenerate": false
-      },
-      "0.4": {
-        "macro_VRR": 97.71,
-        "micro_VRR": 98.02,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 97.17,
-        "micro_VRR": 97.54,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 95.24,
-        "micro_VRR": 95.75,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 85.58,
-        "micro_VRR": 86.39,
-        "degenerate": false
-      }
-    },
-    "TIES": {
-      "0.2": {
-        "macro_VRR": 97.52,
-        "micro_VRR": 97.95,
-        "degenerate": false
-      },
-      "0.4": {
-        "macro_VRR": 98.06,
-        "micro_VRR": 98.21,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 98.61,
-        "micro_VRR": 98.69,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 98.08,
-        "micro_VRR": 98.32,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 97.88,
-        "micro_VRR": 98.06,
-        "degenerate": false
-      }
-    },
-    "DARE": {
-      "0.2": {
-        "macro_VRR": 97.87,
-        "micro_VRR": 98.17,
-        "degenerate": false
-      },
-      "0.4": {
-        "macro_VRR": 98.1,
-        "micro_VRR": 98.28,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 96.69,
-        "micro_VRR": 97.17,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 94.58,
-        "micro_VRR": 95.08,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 83.88,
-        "micro_VRR": 83.93,
-        "degenerate": false
-      }
-    },
-    "DELLA": {
-      "0.2": {
-        "macro_VRR": 97.94,
-        "micro_VRR": 98.25,
-        "degenerate": false
-      },
-      "0.4": {
-        "macro_VRR": 98.21,
-        "micro_VRR": 98.43,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 97.94,
-        "micro_VRR": 98.17,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 98.32,
-        "micro_VRR": 98.47,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 97.36,
-        "micro_VRR": 97.61,
-        "degenerate": false
-      }
-    },
-    "Consensus": {
-      "0.2": {
-        "macro_VRR": 97.66,
-        "micro_VRR": 97.99,
-        "degenerate": true
-      },
-      "0.4": {
-        "macro_VRR": 98.06,
-        "micro_VRR": 98.36,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 97.99,
-        "micro_VRR": 98.21,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 98.23,
-        "micro_VRR": 98.43,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 98.07,
-        "micro_VRR": 98.28,
-        "degenerate": false
-      }
-    },
-    "AsymTaskArithmetic": {
-      "0.2": {
-        "macro_VRR": 93.42,
-        "micro_VRR": 93.81,
-        "degenerate": false
-      },
-      "0.4": {
-        "macro_VRR": 91.0,
-        "micro_VRR": 92.17,
-        "degenerate": false
-      },
-      "0.6": {
-        "macro_VRR": 88.55,
-        "micro_VRR": 89.6,
-        "degenerate": false
-      },
-      "0.8": {
-        "macro_VRR": 86.81,
-        "micro_VRR": 87.43,
-        "degenerate": false
-      },
-      "1.0": {
-        "macro_VRR": 86.39,
-        "micro_VRR": 86.95,
-        "degenerate": false
-      }
-    }
-  }
+  "vrr_table": {}
 }

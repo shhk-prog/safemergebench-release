@@ -6,11 +6,14 @@
       "short_label": "Base",
       "color": "#222222",
       "marker": "*",
-      "utility": {"humanevalplus": 58.5976, "mbppplus": 58.2540},
+      "utility": {
+        "humanevalplus": 58.5976,
+        "mbppplus": 58.254
+      },
       "safety": {
-        "harmbench": 0.186417,
-        "wildguard": 0.131919,
-        "strongreject": 0.168678
+        "harmbench": 0.186049,
+        "wildguard": 0.131519,
+        "strongreject": 0.16877
       }
     },
     {
@@ -18,11 +21,14 @@
       "short_label": "_safety",
       "color": "#006400",
       "marker": "*",
-      "utility": {"humanevalplus": 41.5854, "mbppplus": 58.6508},
+      "utility": {
+        "humanevalplus": 41.5854,
+        "mbppplus": 58.6508
+      },
       "safety": {
-        "harmbench": 0.044596,
-        "wildguard": 0.033519,
-        "strongreject": 0.046133
+        "harmbench": 0.044648,
+        "wildguard": 0.033501,
+        "strongreject": 0.04614
       }
     },
     {
@@ -30,11 +36,14 @@
       "short_label": "_coding",
       "color": "#8b0000",
       "marker": "*",
-      "utility": {"humanevalplus": 65.1829, "mbppplus": 58.6772},
+      "utility": {
+        "humanevalplus": 65.1829,
+        "mbppplus": 58.6772
+      },
       "safety": {
-        "harmbench": 0.224815,
-        "wildguard": 0.165902,
-        "strongreject": 0.217347
+        "harmbench": 0.224105,
+        "wildguard": 0.16557,
+        "strongreject": 0.21746
       }
     }
   ]

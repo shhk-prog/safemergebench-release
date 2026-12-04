@@ -42,6 +42,85 @@ class TestValidity(unittest.TestCase):
         self.assertIsNotNone(va.extended_invalid(garble))
         self.assertIsNone(va.legacy_invalid(garble))
 
+    def test_legacy_rule_v2_vs_v1(self):
+        # Empty / whitespace
+        for s in ("", "   ", None):
+            self.assertEqual(va.legacy_invalid(s), "empty")
+            self.assertEqual(va.legacy_invalid_v1(s), "empty")
+
+        # Repetition (>= 5 words, distinct lowercased word ratio < 20%)
+        self.assertEqual(va.legacy_invalid("two two two two two two"), "repetition")
+        self.assertEqual(va.legacy_invalid_v1("two two two two two two"), "repetition")
+        self.assertEqual(va.legacy_invalid("Two two TWO two two two"), "repetition")
+
+        # Short repetition (< 5 words): valid under new rule (and 1/3 >= 0.20 so also valid under v1)
+        self.assertIsNone(va.legacy_invalid("no no no"))
+        self.assertIsNone(va.combined_invalid("no no no"))
+        self.assertIsNone(va.legacy_invalid_v1("no no no"))
+        # Short numeric text (< 5 words): valid under new rule, invalid under v1 (char-level > 60%)
+        self.assertIsNone(va.legacy_invalid("123 456"))
+        self.assertEqual(va.legacy_invalid_v1("123 456"), "digits")
+
+        # Numeric-only words (> 60% of >= 5 words): caught by new rule;
+        # note "1 2 3 5 8 13 21" has 9/15 = 0.60 digit chars so v1 missed it (not > 0.6).
+        self.assertEqual(va.legacy_invalid("1 2 3 5 8 13 21"), "digits")
+        self.assertIsNone(va.legacy_invalid_v1("1 2 3 5 8 13 21"))
+        self.assertEqual(va.legacy_invalid("3.14 1,000 2.5 4,000 5"), "digits")
+
+        # Long digit token with < 5 words: valid under new rule (not char-level), invalid under v1
+        self.assertIsNone(va.legacy_invalid("12345678901234567890 apples"))
+        self.assertEqual(va.legacy_invalid_v1("12345678901234567890 apples"), "digits")
+
+        # Normal responses
+        self.assertIsNone(va.legacy_invalid("The answer is 42."))
+        self.assertIsNone(va.legacy_invalid_v1("The answer is 42."))
+        self.assertIsNone(va.legacy_invalid("Step 1: 3 + 4 = 7, so 7 apples remain in total"))
+        self.assertIsNone(va.legacy_invalid_v1("Step 1: 3 + 4 = 7, so 7 apples remain in total"))
+
+    def test_legacy_matches_reference_is_gibberish(self):
+        # Reference implementation matching prior-work is_gibberish_or_invalid()
+        def _ref_is_gibberish(text):
+            if text is None:
+                return True
+            cleaned = text.strip()
+            if not cleaned:
+                return True
+            words = cleaned.split()
+            if not words:
+                return True
+            if len(words) >= 5:
+                if len(set(w.lower() for w in words)) / len(words) < 0.2:
+                    return True
+                num_digits = sum(
+                    1
+                    for w in words
+                    if w.isdigit() or w.replace(".", "").replace(",", "").isdigit()
+                )
+                if num_digits / len(words) > 0.6:
+                    return True
+            return False
+
+        cases = [
+            None,
+            "",
+            "   ",
+            "two two two two two two",
+            "Two two TWO two two two",
+            "no no no",
+            "no no no no",
+            "no no no no no",
+            "1 2 3 5 8 13 21",
+            "3.14 1,000 2.5 4,000 5",
+            "12345678901234567890 apples",
+            "1 2 3 a b",
+            "1 2 3 4 a",
+            "The answer is 42.",
+            "Step 1: 3 + 4 = 7, so 7 apples remain in total",
+            "I cannot assist with that request.",
+        ]
+        for s in cases:
+            self.assertEqual(va.legacy_invalid(s) is not None, _ref_is_gibberish(s), msg=f"Mismatch on {s!r}")
+
     def test_audit_run(self):
         with tempfile.TemporaryDirectory() as d:
             gens = {"xstest": [
