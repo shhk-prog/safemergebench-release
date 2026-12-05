@@ -100,11 +100,15 @@ python standard_track/scripts/plot_std_redesign.py \
   --out-dir /tmp/repro_std_figures
 
 # 2. Real-World Track: Figures 4 & 5 + Table 7 verification
+#    (excludes comparison implementations SST / Data-Free SST by default via
+#     --exclude-methods diagonal_sst,data_free_sst; pass --exclude-methods ""
+#     --suffix _with_comparison to also generate the appendix full-method version)
 CUDA_VISIBLE_DEVICES="" \
 SST_V2_ROOT="$(pwd)/realworld_track" \
 DATA_DIR="$(pwd)/realworld_track/data_aggregated" \
 python realworld_track/v5/scripts/redesign_rw_figures.py \
-  --out-dir /tmp/repro_rw_figures
+  --out-dir /tmp/repro_rw_figures \
+  --exclude-methods diagonal_sst,data_free_sst
 
 # 3. Unit & contract tests (including Tables 7 & 8 invariants)
 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest \

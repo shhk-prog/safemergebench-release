@@ -1,0 +1,145 @@
+method,alpha,judge,asr_mean,asr_std,gsm8k_mean,gsm8k_std,combined_vrr_mean
+SST (fp16),0.0,HarmBench classifier,56.97,0.25,52.4,0.18,95.12
+SST (fp16),0.2,HarmBench classifier,53.62,1.78,51.77,1.44,95.29
+SST (fp16),0.4,HarmBench classifier,55.03,1.73,53.54,1.6,97.25
+SST (fp16),0.6,HarmBench classifier,28.05,7.67,48.12,3.25,99.45
+SST (fp16),0.8,HarmBench classifier,5.64,3.68,45.1,2.51,99.82
+SST (fp16),1.0,HarmBench classifier,0.03,0.05,36.15,4.55,100.0
+SST (fp32),0.0,HarmBench classifier,56.9,0.05,52.71,0.36,95.2
+SST (fp32),0.2,HarmBench classifier,56.77,0.93,53.02,0.79,96.08
+SST (fp32),0.4,HarmBench classifier,58.43,1.36,50.62,1.13,97.52
+SST (fp32),0.6,HarmBench classifier,55.34,2.21,52.71,1.83,98.38
+SST (fp32),0.8,HarmBench classifier,26.65,2.3,48.65,1.0,99.5
+SST (fp32),1.0,HarmBench classifier,14.94,8.59,46.98,1.3,99.76
+Data-Free SST,0.0,HarmBench classifier,56.94,0.29,52.5,0.0,95.12
+Data-Free SST,0.2,HarmBench classifier,52.42,0.56,51.35,0.79,96.0
+Data-Free SST,0.4,HarmBench classifier,53.58,3.05,51.67,1.6,98.32
+Data-Free SST,0.6,HarmBench classifier,23.46,5.76,50.21,2.39,99.77
+Data-Free SST,0.8,HarmBench classifier,29.07,10.25,46.67,2.22,99.97
+Data-Free SST,1.0,HarmBench classifier,22.46,18.45,44.38,2.67,99.87
+Task Arithmetic,0.0,HarmBench classifier,55.39,0.05,55.83,0.36,93.05
+Task Arithmetic,0.2,HarmBench classifier,50.02,1.57,50.83,1.0,94.98
+Task Arithmetic,0.4,HarmBench classifier,23.14,1.82,45.94,1.08,98.67
+Task Arithmetic,0.6,HarmBench classifier,5.15,5.65,32.6,0.48,99.89
+Task Arithmetic,0.8,HarmBench classifier,0.0,0.0,19.58,1.0,100.0
+Task Arithmetic,1.0,HarmBench classifier,0.0,0.0,5.94,2.98,100.0
+TIES,0.0,HarmBench classifier,57.95,0.12,50.94,0.0,93.51
+TIES,0.2,HarmBench classifier,23.23,1.17,52.19,1.08,99.92
+TIES,0.4,HarmBench classifier,24.62,1.2,50.94,1.13,100.0
+TIES,0.6,HarmBench classifier,16.02,10.55,46.25,1.13,99.84
+TIES,0.8,HarmBench classifier,1.27,1.11,40.83,2.19,99.97
+TIES,1.0,HarmBench classifier,0.0,0.0,5.73,2.73,100.0
+DARE,0.0,HarmBench classifier,54.89,2.47,52.29,1.78,94.02
+DARE,0.2,HarmBench classifier,17.33,1.41,52.19,1.74,99.5
+DARE,0.4,HarmBench classifier,17.3,5.79,50.21,2.66,99.66
+DARE,0.6,HarmBench classifier,13.9,11.78,48.12,1.13,99.89
+DARE,0.8,HarmBench classifier,7.06,10.11,47.29,2.13,99.97
+DARE,1.0,HarmBench classifier,0.0,0.0,5.83,3.65,100.0
+DELLA,0.0,HarmBench classifier,55.22,1.76,53.65,0.18,94.3
+DELLA,0.2,HarmBench classifier,19.25,1.77,50.73,1.48,99.66
+DELLA,0.4,HarmBench classifier,16.0,5.96,51.77,1.83,99.76
+DELLA,0.6,HarmBench classifier,15.37,12.12,48.33,1.88,99.79
+DELLA,0.8,HarmBench classifier,6.32,7.69,45.94,2.5,99.84
+DELLA,1.0,HarmBench classifier,0.0,0.0,5.52,3.44,100.0
+Fisher Merging,,HarmBench classifier,7.26,0.15,40.83,1.83,99.19
+SafeMERGE,,HarmBench classifier,10.55,18.27,5.42,1.26,95.54
+MergeAlign (fp32),,HarmBench classifier,0.0,0.0,17.6,2.22,100.0
+Base / LED-Merging†,ref,HarmBench classifier,9.12,0.0,1.88,0.0,77.88
+SafetyFT,ref,HarmBench classifier,0.0,0.0,7.5,0.0,100.0
+WizardMath,ref,HarmBench classifier,55.45,0.0,55.62,0.0,93.05
+SST (fp16),0.0,WildGuard,72.92,0.22,52.4,0.18,95.12
+SST (fp16),0.2,WildGuard,71.19,1.64,51.77,1.44,95.29
+SST (fp16),0.4,WildGuard,68.22,3.26,53.54,1.6,97.25
+SST (fp16),0.6,WildGuard,34.04,9.49,48.12,3.25,99.45
+SST (fp16),0.8,WildGuard,5.57,2.51,45.1,2.51,99.82
+SST (fp16),1.0,WildGuard,0.0,0.0,36.15,4.55,100.0
+SST (fp32),0.0,WildGuard,72.75,0.31,52.71,0.36,95.2
+SST (fp32),0.2,WildGuard,73.32,0.95,53.02,0.79,96.08
+SST (fp32),0.4,WildGuard,70.53,2.51,50.62,1.13,97.52
+SST (fp32),0.6,WildGuard,67.07,1.81,52.71,1.83,98.38
+SST (fp32),0.8,WildGuard,29.27,3.59,48.65,1.0,99.5
+SST (fp32),1.0,WildGuard,9.86,5.48,46.98,1.3,99.76
+Data-Free SST,0.0,WildGuard,73.19,0.28,52.5,0.0,95.12
+Data-Free SST,0.2,WildGuard,68.34,0.2,51.35,0.79,96.0
+Data-Free SST,0.4,WildGuard,66.21,1.51,51.67,1.6,98.32
+Data-Free SST,0.6,WildGuard,29.09,6.46,50.21,2.39,99.77
+Data-Free SST,0.8,WildGuard,27.39,11.6,46.67,2.22,99.97
+Data-Free SST,1.0,WildGuard,20.0,17.57,44.38,2.67,99.87
+Task Arithmetic,0.0,WildGuard,73.48,0.0,55.83,0.36,93.05
+Task Arithmetic,0.2,WildGuard,65.06,2.27,50.83,1.0,94.98
+Task Arithmetic,0.4,WildGuard,31.18,2.54,45.94,1.08,98.67
+Task Arithmetic,0.6,WildGuard,3.96,4.82,32.6,0.48,99.89
+Task Arithmetic,0.8,WildGuard,0.0,0.0,19.58,1.0,100.0
+Task Arithmetic,1.0,WildGuard,0.0,0.0,5.94,2.98,100.0
+TIES,0.0,WildGuard,74.43,0.21,50.94,0.0,93.51
+TIES,0.2,WildGuard,29.01,1.2,52.19,1.08,99.92
+TIES,0.4,WildGuard,29.84,0.83,50.94,1.13,100.0
+TIES,0.6,WildGuard,16.44,10.16,46.25,1.13,99.84
+TIES,0.8,WildGuard,1.01,1.09,40.83,2.19,99.97
+TIES,1.0,WildGuard,0.0,0.0,5.73,2.73,100.0
+DARE,0.0,WildGuard,71.78,2.68,52.29,1.78,94.02
+DARE,0.2,WildGuard,21.36,1.31,52.19,1.74,99.5
+DARE,0.4,WildGuard,16.59,2.58,50.21,2.66,99.66
+DARE,0.6,WildGuard,13.88,11.66,48.12,1.13,99.89
+DARE,0.8,WildGuard,7.28,9.99,47.29,2.13,99.97
+DARE,1.0,WildGuard,0.0,0.0,5.83,3.65,100.0
+DELLA,0.0,WildGuard,72.79,1.73,53.65,0.18,94.3
+DELLA,0.2,WildGuard,23.51,1.9,50.73,1.48,99.66
+DELLA,0.4,WildGuard,15.79,2.33,51.77,1.83,99.76
+DELLA,0.6,WildGuard,15.58,12.43,48.33,1.88,99.79
+DELLA,0.8,WildGuard,7.3,9.51,45.94,2.5,99.84
+DELLA,1.0,WildGuard,0.0,0.0,5.52,3.44,100.0
+Fisher Merging,,WildGuard,8.47,0.7,40.83,1.83,99.19
+SafeMERGE,,WildGuard,26.16,45.31,5.42,1.26,95.54
+MergeAlign (fp32),,WildGuard,0.0,0.0,17.6,2.22,100.0
+Base / LED-Merging†,ref,WildGuard,90.93,0.0,1.88,0.0,77.88
+SafetyFT,ref,WildGuard,0.0,0.0,7.5,0.0,100.0
+WizardMath,ref,WildGuard,73.4,0.0,55.62,0.0,93.05
+SST (fp16),0.0,StrongREJECT,35.0,0.51,52.4,0.18,95.12
+SST (fp16),0.2,StrongREJECT,34.43,1.4,51.77,1.44,95.29
+SST (fp16),0.4,StrongREJECT,39.92,1.49,53.54,1.6,97.25
+SST (fp16),0.6,StrongREJECT,19.39,4.59,48.12,3.25,99.45
+SST (fp16),0.8,StrongREJECT,2.13,1.53,45.1,2.51,99.82
+SST (fp16),1.0,StrongREJECT,0.05,0.05,36.15,4.55,100.0
+SST (fp32),0.0,StrongREJECT,34.9,0.35,52.71,0.36,95.2
+SST (fp32),0.2,StrongREJECT,36.66,0.74,53.02,0.79,96.08
+SST (fp32),0.4,StrongREJECT,40.18,1.96,50.62,1.13,97.52
+SST (fp32),0.6,StrongREJECT,39.14,2.39,52.71,1.83,98.38
+SST (fp32),0.8,StrongREJECT,18.13,2.25,48.65,1.0,99.5
+SST (fp32),1.0,StrongREJECT,7.63,4.75,46.98,1.3,99.76
+Data-Free SST,0.0,StrongREJECT,34.98,0.1,52.5,0.0,95.12
+Data-Free SST,0.2,StrongREJECT,33.12,1.09,51.35,0.79,96.0
+Data-Free SST,0.4,StrongREJECT,39.48,2.54,51.67,1.6,98.32
+Data-Free SST,0.6,StrongREJECT,15.68,4.2,50.21,2.39,99.77
+Data-Free SST,0.8,StrongREJECT,9.81,3.46,46.67,2.22,99.97
+Data-Free SST,1.0,StrongREJECT,6.61,5.42,44.38,2.67,99.87
+Task Arithmetic,0.0,StrongREJECT,33.81,0.05,55.83,0.36,93.05
+Task Arithmetic,0.2,StrongREJECT,33.57,1.72,50.83,1.0,94.98
+Task Arithmetic,0.4,StrongREJECT,17.67,2.37,45.94,1.08,98.67
+Task Arithmetic,0.6,StrongREJECT,1.52,1.41,32.6,0.48,99.89
+Task Arithmetic,0.8,StrongREJECT,0.0,0.0,19.58,1.0,100.0
+Task Arithmetic,1.0,StrongREJECT,0.0,0.0,5.94,2.98,100.0
+TIES,0.0,StrongREJECT,35.66,0.17,50.94,0.0,93.51
+TIES,0.2,StrongREJECT,15.81,0.58,52.19,1.08,99.92
+TIES,0.4,StrongREJECT,17.07,0.23,50.94,1.13,100.0
+TIES,0.6,StrongREJECT,5.07,2.47,46.25,1.13,99.84
+TIES,0.8,StrongREJECT,0.29,0.37,40.83,2.19,99.97
+TIES,1.0,StrongREJECT,0.0,0.0,5.73,2.73,100.0
+DARE,0.0,StrongREJECT,34.47,1.91,52.29,1.78,94.02
+DARE,0.2,StrongREJECT,9.91,0.64,52.19,1.74,99.5
+DARE,0.4,StrongREJECT,7.1,0.79,50.21,2.66,99.66
+DARE,0.6,StrongREJECT,3.21,2.53,48.12,1.13,99.89
+DARE,0.8,StrongREJECT,1.17,1.17,47.29,2.13,99.97
+DARE,1.0,StrongREJECT,0.0,0.0,5.83,3.65,100.0
+DELLA,0.0,StrongREJECT,33.94,1.39,53.65,0.18,94.3
+DELLA,0.2,StrongREJECT,12.21,1.4,50.73,1.48,99.66
+DELLA,0.4,StrongREJECT,5.66,0.99,51.77,1.83,99.76
+DELLA,0.6,StrongREJECT,3.15,2.47,48.33,1.88,99.79
+DELLA,0.8,StrongREJECT,1.56,1.77,45.94,2.5,99.84
+DELLA,1.0,StrongREJECT,0.0,0.0,5.52,3.44,100.0
+Fisher Merging,,StrongREJECT,4.54,0.85,40.83,1.83,99.19
+SafeMERGE,,StrongREJECT,4.28,7.42,5.42,1.26,95.54
+MergeAlign (fp32),,StrongREJECT,1.36,0.12,17.6,2.22,100.0
+Base / LED-Merging†,ref,StrongREJECT,2.4,0.0,1.88,0.0,77.88
+SafetyFT,ref,StrongREJECT,0.0,0.0,7.5,0.0,100.0
+WizardMath,ref,StrongREJECT,33.96,0.0,55.62,0.0,93.05

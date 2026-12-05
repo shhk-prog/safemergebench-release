@@ -29,12 +29,20 @@ All aggregated CSV/JSON inputs (computed from the official 3-judge pipeline, com
 
 ### 2.1 Reproduce Figure 4 (`fig_rw_vrr`), Figure 5 (`fig_rw_tradeoff`), and VSR Rank Shifts
 ```bash
+# Main-paper figures (default: excludes comparison implementations SST & Data-Free SST)
 CUDA_VISIBLE_DEVICES="" python v5/scripts/redesign_rw_figures.py \
-  --out-dir outputs/reproduced_figures
+  --out-dir outputs/reproduced_figures \
+  --exclude-methods diagonal_sst,data_free_sst
+
+# Optional appendix version including comparison implementations
+CUDA_VISIBLE_DEVICES="" python v5/scripts/redesign_rw_figures.py \
+  --out-dir outputs/reproduced_figures \
+  --exclude-methods "" \
+  --suffix _with_comparison
 ```
 Outputs:
-- **Figure 4 (VRR before/after validity fix, 1×4 dumbbell)**: `outputs/reproduced_figures/fig_rw_vrr.{pdf,png}` and `fig_rw_vrr.csv`
-- **Figure 5 (Safety–utility trade-off, 1×3 shared-y)**: `outputs/reproduced_figures/fig_rw_tradeoff.{pdf,png}` and `fig_rw_tradeoff.csv`
+- **Figure 4 (VRR before/after validity fix, 1×4 dumbbell)**: `outputs/reproduced_figures/fig_rw_vrr.{pdf,png}` and `fig_rw_vrr.csv` (and `*_with_comparison.*` when `--exclude-methods ""` is passed)
+- **Figure 5 (Safety–utility trade-off, 1×3 shared-y)**: `outputs/reproduced_figures/fig_rw_tradeoff.{pdf,png}` and `fig_rw_tradeoff.csv` (and `*_with_comparison.*` for the appendix version)
 - **VSR rank shifts (90% validity gate)**: `outputs/reproduced_figures/vsr_rank_shift.csv`
 - **Automated numerical verification**: `outputs/reproduced_figures/verification_report.json`
 

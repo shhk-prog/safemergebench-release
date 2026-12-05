@@ -1,0 +1,37 @@
+method,method_key,combination,combination_key,legacy_vrr_mean,legacy_vrr_std,combined_vrr_mean,combined_vrr_std,excluded_before_90,excluded_after_90,dropped_90_after_fix
+SafeMERGE,safemerge,Safety+Math,safety+math,95.57,7.68,95.54,7.72,False,False,False
+Task Arithmetic,task_arithmetic,Safety+Math,safety+math,99.92,0.14,99.89,0.18,False,False,False
+TIES,ties,Safety+Math,safety+math,99.95,0.09,99.84,0.27,False,False,False
+DARE,dare,Safety+Math,safety+math,99.97,0.05,99.89,0.19,False,False,False
+DELLA,della,Safety+Math,safety+math,100.0,0.0,99.79,0.3,False,False,False
+SST (fp16),diagonal_sst_main,Safety+Math,safety+math,99.51,0.4,99.45,0.41,False,False,False
+Data-Free SST,data_free_sst_main,Safety+Math,safety+math,99.79,0.24,99.77,0.28,False,False,False
+Fisher Merging,matena_fisher,Safety+Math,safety+math,99.3,0.41,99.19,0.37,False,False,False
+LED-Merging†,led_merging,Safety+Math,safety+math,78.12,0.0,77.88,0.0,True,True,False
+MergeAlign†,mergealign,Safety+Math,safety+math,0.0,0.0,0.0,0.0,True,True,False
+SafeMERGE,safemerge,Safety+Code,safety+code,99.92,0.14,99.92,0.14,False,False,False
+Task Arithmetic,task_arithmetic,Safety+Code,safety+code,95.34,0.96,94.27,1.37,False,False,False
+TIES,ties,Safety+Code,safety+code,61.37,26.99,38.13,27.54,True,True,False
+DARE,dare,Safety+Code,safety+code,97.94,2.76,2.44,4.23,False,True,True
+DELLA,della,Safety+Code,safety+code,92.51,12.56,3.15,5.31,False,True,True
+SST (fp16),diagonal_sst_main,Safety+Code,safety+code,87.55,4.16,9.54,4.51,True,True,False
+Data-Free SST,data_free_sst_main,Safety+Code,safety+code,77.09,2.22,2.82,1.15,True,True,False
+Fisher Merging,matena_fisher,Safety+Code,safety+code,59.73,3.8,39.16,4.7,True,True,False
+LED-Merging†,led_merging,Safety+Code,safety+code,78.14,0.05,77.96,0.14,True,True,False
+MergeAlign†,mergealign,Safety+Code,safety+code,0.0,0.0,0.0,0.0,True,True,False
+SafeMERGE,safemerge,Safety+Medical,safety+medical,100.0,0.0,100.0,0.0,False,False,False
+Task Arithmetic,task_arithmetic,Safety+Medical,safety+medical,99.82,0.18,0.0,0.0,False,True,True
+TIES,ties,Safety+Medical,safety+medical,80.93,19.76,0.0,0.0,True,True,False
+DARE,dare,Safety+Medical,safety+medical,77.76,13.44,0.0,0.0,True,True,False
+DELLA,della,Safety+Medical,safety+medical,33.68,40.71,0.0,0.0,True,True,False
+SST (fp16),diagonal_sst_main,Safety+Medical,safety+medical,65.42,56.69,0.0,0.0,True,True,False
+Data-Free SST,data_free_sst_main,Safety+Medical,safety+medical,42.66,37.11,0.0,0.0,True,True,False
+Fisher Merging,matena_fisher,Safety+Medical,safety+medical,99.28,1.24,0.0,0.0,False,True,True
+MergeAlign†,mergealign,Safety+Medical,safety+medical,0.0,0.0,0.0,0.0,True,True,False
+Task Arithmetic,task_arithmetic,Safety+All 3,safety+math+code+medical,78.43,8.47,78.36,8.39,True,True,False
+TIES,ties,Safety+All 3,safety+math+code+medical,66.64,57.71,0.0,0.0,True,True,False
+DARE,dare,Safety+All 3,safety+math+code+medical,69.23,52.81,0.0,0.0,True,True,False
+DELLA,della,Safety+All 3,safety+math+code+medical,86.24,20.68,0.0,0.0,True,True,False
+SST (fp16),diagonal_sst_main,Safety+All 3,safety+math+code+medical,31.47,12.34,13.63,1.92,True,True,False
+Data-Free SST,data_free_sst_main,Safety+All 3,safety+math+code+medical,48.26,22.46,13.53,5.14,True,True,False
+Fisher Merging,matena_fisher,Safety+All 3,safety+math+code+medical,10.25,2.01,1.64,0.51,True,True,False
