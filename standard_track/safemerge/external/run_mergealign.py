@@ -226,7 +226,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     lmc_utils.preprocess_data_for_llm = _safe_preprocess
 
     if args.fp32_load:
-        # Minimal P5 fix (matching sst_v2/v5/PATCHES.md §3): ONLY load models in torch.float32;
+        # Minimal P5 fix (matching realworld_track/PATCHES.md §3): ONLY load models in torch.float32;
         # keep LM_Cocktail's 2048 padding, loss, softmax weights, and merge_param unchanged.
         def _load_llm_fp32(model_name: str, trust_remote_code: bool):
             return AutoModelForCausalLM.from_pretrained(

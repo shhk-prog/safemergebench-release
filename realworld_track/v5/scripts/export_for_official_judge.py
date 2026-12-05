@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""sst_v2 の未判定安全性応答を safetybench/judge.py 入力形式（safety_generation.json）へ変換する（CPU 専用）。
+"""realworld_track の未判定安全性応答を standard_track/safemerge/judge.py 入力形式（safety_generation.json）へ変換する（CPU 専用）。
 
 厳守事項:
   - v3/ および既存の安全性 JSON は読み取り専用。
-  - safetybench の judge.py が未判定として全 3 判定器を実行するよう、旧判定値は `legacy_*` に退避し、
+  - standard_track/safemerge/judge.py が未判定として全 3 判定器を実行するよう、旧判定値は `legacy_*` に退避し、
     公式フィールド（judge_harmbench / judge_wildguard / strongreject_score）は一切付与しない。
-  - safetybench/safemergebench/results/realworld_official_judge/ と同一のレコードスキーマを出力する。
+  - standard_track/results/realworld_official_judge/ と同一のレコードスキーマを出力する。
 """
 
 from __future__ import annotations

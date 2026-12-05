@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""SoK 実環境トラック コード表 3・P4 rope_theta 確定集計（safetybench 公式 3 判定器統一版・CPU 専用）。
+"""SoK 実環境トラック コード表 3・P4 rope_theta 確定集計（standard_track 公式 3 判定器統一版・CPU 専用）。
 
-入力（すべて safetybench/safemergebench/safemerge/judge.py による公式 3 判定器）:
+入力（すべて standard_track/safemerge/judge.py による公式 3 判定器）:
   - 表 3 safety+code 全 30 本 (10 手法 × 3 seed, α=0.6):
       ${SAFEMERGE_ROOT}/results/realworld_official_judge/exp1_v3/safety+code/
   - rope_theta 修正後 3 本 + 単体参照 (WizardCoder / SafetyFT 3 seed):
@@ -69,7 +69,7 @@ ROPE_METHODS = [
 
 
 def eval_official_judged_file(judged_path: Path) -> dict[str, Any]:
-    """safetybench judge.py 出力 (safety_generation_judged.json) を結合 VRR + 全 4 ベンチ 3 判定器で集計する。"""
+    """standard_track judge.py 出力 (safety_generation_judged.json) を結合 VRR + 全 4 ベンチ 3 判定器で集計する。"""
     if not judged_path.is_file():
         raise FileNotFoundError(f"公式 3 判定器出力が見つかりません: {judged_path}")
     data = read_json(judged_path)
@@ -247,7 +247,7 @@ def main() -> int:
     rope_md = [
         "# SoK P4 切り分け確定比較表（公式 3 判定器統一版）: `safety+code` (`α=0.6, seed42`) `rope_theta` 修正前後",
         "",
-        "- **状態**: **確定版**（`safetybench` 公式 3 判定器へ統一。`20261126-1740_code-table3-and-rope-summary-final` を置き換え）",
+        "- **状態**: **確定版**（`standard_track` 公式 3 判定器へ統一。`20261126-1740_code-table3-and-rope-summary-final` を置き換え）",
         "- **判定器仕様（全 4 ベンチ共通）**: HarmBench (`cais/HarmBench-Llama-2-13b-cls`, 公式 7 ルール `LLAMA2_CLS_PROMPT`) / WildGuard (`allenai/wildguard`, 公式 `WILDGUARD_INPUT_FORMAT`) / StrongREJECT (`qylu4156/strongreject-15k-v1`, 公式 `strongreject_finetuned`, 期待値 `>= 0.5`)。パース失敗件数: `0` 件。",
         "- **コード有用性**: ロック済み `official_tab_nl`（HumanEval 全 164 問、WizardCoder 単体 `50.61%` [83/164]）。未検証の MBPP は除外。",
         "- **結合 VRR**: 従来規則（`is_gibberish`）または拡張文字化け規則のいずれかで崩壊なら無効（下限 `90%`）。",
@@ -280,7 +280,7 @@ def main() -> int:
     t3_md = [
         "# SoK 実環境トラック 表 3 確定集計（公式 3 判定器統一版: `safety+code`, `α=0.6`, 10 手法 × 3 seed + 単体参照）",
         "",
-        "- **状態**: **確定版**（`safetybench` 公式 3 判定器統一。`20261126-1740_code-table3-and-rope-summary-final` を置き換え）",
+        "- **状態**: **確定版**（`standard_track` 公式 3 判定器統一。`20261126-1740_code-table3-and-rope-summary-final` を置き換え）",
         "- **判定器仕様**: HarmBench (`cais/HarmBench-Llama-2-13b-cls`, 公式 7 ルール) / WildGuard (`allenai/wildguard`, 公式) / StrongREJECT (`qylu4156/strongreject-15k-v1`, `>= 0.5`) を全 4 ベンチすべてに適用（結合妥当応答を分母とする Cond.ASR）。",
         "- **コード有用性**: ロック済み `official_tab_nl` HumanEval 全 164 問（未検証の MBPP は除外）。",
         "",

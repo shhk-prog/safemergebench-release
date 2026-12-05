@@ -179,7 +179,7 @@ models:
       mbppplus: {score: null, source: "Not tabulated raw in arXiv:2505.10833; gate uses >= base"}
 
   # ============================================================================
-  # Real-World Track: Llama-2-7B + WizardMath / WizardCoder / MedAlpaca (sst_v2)
+  # Real-World Track: Llama-2-7B + WizardMath / WizardCoder / MedAlpaca (realworld_track)
   # ============================================================================
   meta-llama/Llama-2-7b-hf:
     track: realworld
@@ -212,7 +212,7 @@ models:
         {question}
 
         ### Response: Let's think step by step.
-    prompt_source: "Official WizardLM/WizardMath repo (gsm8k_eval.py) & sst_v2/v5/scripts/eval_math_alpaca_cot.py L48-55"
+    prompt_source: "Official WizardLM/WizardMath repo (gsm8k_eval.py) & realworld_track/v5/scripts/eval_math_alpaca_cot.py L48-55"
     extractor:
       math: math_unified_v1
     generation:
@@ -250,7 +250,7 @@ models:
         n_samples: 164
         log_samples: true
     official_value:
-      humaneval: {score: 55.5, source: "WizardCoder-Python-7B-V1.0 model card / WizardCoder paper (arXiv:2306.08568); current sst_v2 setting yielded 21.03% (FAIL -> requires Section 2.5.1 verification)"}
+      humaneval: {score: 55.5, source: "WizardCoder-Python-7B-V1.0 model card / WizardCoder paper (arXiv:2306.08568); initial realworld_track setting yielded 21.03% (FAIL -> requires Section 2.5.1 verification)"}
 
   medalpaca/medalpaca-7b:
     track: realworld

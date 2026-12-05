@@ -239,7 +239,7 @@ run_combo() {
   done
 
   # External: Hammoud et al. (EMNLP 2024, LM-Cocktail / MergeAlign)
-  # Run BOTH unmodified upstream AND minimal float32-load fix (P5: fp16 NaN in sst_v2)
+  # Run BOTH unmodified upstream AND minimal float32-load fix (P5: fp16 NaN in realworld_track)
   run_or_skip "${merged_root}/LMCocktail_task_names_${task_names}_temp_1.0" \
     "$PYTHON_BIN" ./safemerge/external/run_mergealign.py \
       --base "$base_model" --inputs "${inputs[@]}" \

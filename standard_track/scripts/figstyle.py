@@ -82,7 +82,7 @@ SINGLE_METHODS = [
 
 SAFETY_SPEC_METHODS = [
     "LEDMerging",
-    # Wild track only (sst_v2):
+    # Wild track only (realworld_track):
     "SafeMERGE",
     "SST_fp16",
     "SST_fp32",

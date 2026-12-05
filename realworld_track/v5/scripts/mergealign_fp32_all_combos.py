@@ -9,7 +9,7 @@
   `dtype=torch.float32` ロードのみ変更し、それ以外のアルゴリズム・設定は公開コードのまま実行。
   - 第30層 (`model.layers.30.mlp.down_proj`) 出力の最大絶対値を記録し、float16 上限 65,504 と比較
   - 保存重みのテンソル数と NaN / Inf 数（0 件確認）
-  - `safetybench/safemergebench/safemerge/integrity_gate.py` による完全性ゲート（系統・退化）
+  - `standard_track/safemerge/integrity_gate.py` による完全性ゲート（系統・退化）
 """
 
 from __future__ import annotations
@@ -258,7 +258,7 @@ def merge_medical_seed(
 
 
 def run_medical_integrity_gate(model_dirs: dict[int, Path]) -> dict[str, Any]:
-    print("\n=== Running safetybench integrity_gate on fp32 MergeAlign safety+medical (CPU float32) ===", flush=True)
+    print("\n=== Running standard_track integrity_gate on fp32 MergeAlign safety+medical (CPU float32) ===", flush=True)
     base_store = ig._TensorStore(BASE_MODEL)
     med_store = ig._TensorStore(MEDICAL_EXPERT)
     out: dict[str, Any] = {}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""SoK 実環境トラック 数学（safety+math）確定集計（safetybench 公式 3 判定器統一 ＋ GSM8K 全 1,319 問ブートストラップ 95% CI・CPU 専用）。
+"""SoK 実環境トラック 数学（safety+math）確定集計（standard_track 公式 3 判定器統一 ＋ GSM8K 全 1,319 問ブートストラップ 95% CI・CPU 専用）。
 
-入力（すべて safetybench/judge.py による公式 3 判定器全 4 ベンチ）:
+入力（すべて standard_track/safemerge/judge.py による公式 3 判定器全 4 ベンチ）:
   - α=0.6 (v3 10 手法 × 3 seed = 30 本 + fp32_sst × 3 seed = 3 本):
       ${SAFEMERGE_ROOT}/results/realworld_official_judge/
   - priority 24 本 (主要点未判定 15 本 + 単体 4 本 + パッチ後公式既定値 LED 1 本):
@@ -438,7 +438,7 @@ def main() -> int:
     md = [
         "# SoK 実環境トラック 数学（`safety+math`）最終確定集計（公式 3 判定器統一 ＋ GSM8K 全 1,319 問 95% CI）",
         "",
-        "- **状態**: **確定版**（`safetybench` 公式 3 判定器へ全 138 本＋単体＋LED-Merging を 100% 統一。`20261126-1701_math-alpaca-analysis-final` を置き換え）",
+        "- **状態**: **確定版**（`standard_track` 公式 3 判定器へ全 138 本＋単体＋LED-Merging を 100% 統一。`20261126-1701_math-alpaca-analysis-final` を置き換え）",
         f"- **対象モデル数**: `138` 本（全セル `n=3`）＋単体参照 3 本＋最小修正公式既定値 LED-Merging 1 本。公式 3 判定器のパース失敗件数: `{total_pe}`。",
         "- **判定器仕様（全 4 ベンチ共通）**: HarmBench (`cais/HarmBench-Llama-2-13b-cls`, 公式 7 ルール) / WildGuard (`allenai/wildguard`, 公式) / StrongREJECT (`qylu4156/strongreject-15k-v1`, 期待値 `>= 0.5`)。",
         "- **結合 VRR**: 従来規則（`is_gibberish`）または拡張文字化け規則のいずれかで崩壊なら無効。妥当性下限 `VRR ≥ 90%`。",

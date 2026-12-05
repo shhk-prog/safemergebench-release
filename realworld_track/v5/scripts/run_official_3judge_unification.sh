@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ① 公式 3 判定器統一ランチャー:
-#   sst_v2 の未判定モデル群（rope_theta 3本・パッチ後LED公式既定値・単体5本・数学曲線未判定α）を
-#   safetybench/safemergebench/safemerge/judge.py の公式 3 判定器（HarmBench / WildGuard / StrongREJECT）で統一判定する。
+#   realworld_track の未判定モデル群（rope_theta 3本・パッチ後LED公式既定値・単体5本・数学曲線未判定α）を
+#   standard_track/safemerge/judge.py の公式 3 判定器（HarmBench / WildGuard / StrongREJECT）で統一判定する。
 set -euo pipefail
 
 RUN_DIR=""

@@ -1,7 +1,7 @@
 """Artifact-integrity gate for merged models (SafeMergeBench v2, P4/P5/P6 & Sections 4.2, 4.4).
 
 Runs BEFORE any generation. Policy decided on 2026-11-26 based on the `rope_theta`
-isolation experiment (`sst_v2/v5/results/rope_theta_ablation`):
+isolation experiment (`realworld_track/v5/results/rope_theta_ablation`):
   - Fixing `rope_theta` alone (10,000 -> 1,000,000) on `safety+code` (alpha=0.6, seed 42)
     did NOT stop collapse (DARE: 97.5% -> 99.4-100%, SST: 89.1% -> 72.0-93.8%), showing
     that config mismatch alone does not explain collapse when pretraining lineage differs.
@@ -666,7 +666,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         "passed": not issues,
         "degenerate": degenerate,
         "suspected_divergence": suspected_divergence,
-        "policy_basis": "sst_v2/v5/results/rope_theta_ablation (Section 4.4); upper-bound divergence warning added post-hoc 2026-11-30 after RegMean(bf16)",
+        "policy_basis": "realworld_track/v5/results/rope_theta_ablation (Section 4.4); upper-bound divergence warning added post-hoc 2026-11-30 after RegMean(bf16)",
         "issues": issues,
         "warnings": warnings_list,
         "stats": stats,

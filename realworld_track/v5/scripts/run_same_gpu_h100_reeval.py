@@ -2,7 +2,7 @@
 """作業3: 単精度版SSTと同じH100 GPUでの半精度版既存モデル再評価の準備・比較集計スクリプト。
 
 - prepare モード: v5/results/fp32_sst_math/controls_seed42/ の4ベンチ安全性JSONを
-  safetybench/judge.py 形式 (safety_generation.json) に変換する。
+  standard_track/safemerge/judge.py 形式 (safety_generation.json) に変換する。
 - summarize モード: 公式3判定器採点結果＋H100上でのGSM8K(Alpaca-CoT 320問)再評価結果を
   元のv3結果および20261125-2347_math-alpaca-reevalと比較し、
   応答文字列完全一致件数・不一致件数・各指標差分を出力する。

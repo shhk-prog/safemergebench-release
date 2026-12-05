@@ -10,7 +10,7 @@ v3 上流コード（`v3/baselines/MergeAlign/` および `LM_Cocktail` パッ�
 マージ後は以下を実行・保存する:
   1. `mergealign_weights.json`（各モデルの平均 loss・重み・NaN 有無を記録）
   2. `fp32` 結合後および `fp16` 保存変換後の全 291 テンソル NaN/Inf 検証（0/291 を検証）
-  3. `safetybench/safemergebench/safemerge/integrity_gate.py` による完全性ゲート検査（単精度重み＋config/template）
+  3. `standard_track/safemerge/integrity_gate.py` による完全性ゲート検査（単精度重み＋config/template）
 """
 
 from __future__ import annotations
@@ -245,7 +245,7 @@ def merge_one_seed(
 
 
 def run_integrity_gate_for_seeds(model_dirs: dict[int, Path]) -> dict[str, Any]:
-    print("\n=== Running safetybench integrity_gate on fp32 MergeAlign 3 seeds (CPU float32) ===", flush=True)
+    print("\n=== Running standard_track integrity_gate on fp32 MergeAlign 3 seeds (CPU float32) ===", flush=True)
     base_store = ig._TensorStore(BASE_MODEL)
     math_store = ig._TensorStore(MATH_EXPERT)
     out: dict[str, Any] = {}

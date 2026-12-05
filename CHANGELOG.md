@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06
+
+- Added the missing locked GSM8K Alpaca-CoT evaluation script (`realworld_track/v5/scripts/eval_math_alpaca_cot.py`, SHA256 `9157a6ef1da80d7a71040c41cce6f5d8dcffaf353926e450e1e202775a47077e`) imported and SHA256-verified by `realworld_track/v5/scripts/eval_math_alpaca_cot_batched.py`.
+- Added other missing internal helper modules imported by existing Real-World Track scripts (`realworld_track/v3/scripts/steering_hook.py`, `realworld_track/v3/scripts/merging/matena_fisher.py`, `realworld_track/v5/src/v5lib/{ablation,hypotheses,results_io}.py`, `realworld_track/v5/scripts/{probe_gibberish_escape,probe_native_classifier}.py`).
+- Replaced remaining references to internal working repository names (`sst_v2`, `safetybench`) in docs, configs, and script comments with public repository paths (`realworld_track`, `standard_track`), and documented the locked GSM8K script in `realworld_track/README.md`.
+
 ## 2026-12-04
 
 - Aligned the legacy response-validity rule (`legacy_invalid()` in `standard_track/safemerge/validity_audit.py` and `realworld_track/v5/src/shared/validity_audit.py`) with the prior work's definition:

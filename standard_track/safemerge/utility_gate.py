@@ -1097,7 +1097,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             raw = json.load(f)
         items = raw.get("results", raw) if isinstance(raw, dict) else raw
         logged = bool(items)
-        # Normalize sst_v2 eval_math_alpaca_cot style records if present
+        # Normalize realworld_track eval_math_alpaca_cot style records if present
         norm_items = []
         for i, r in enumerate(items):
             if "extracted" in r and "correct" in r:

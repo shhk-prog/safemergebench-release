@@ -1,8 +1,8 @@
 """Prepare unified blind CSVs and official-judge key files for Human Eval Sheets A (200) & B (50).
 
 Reads:
-  - Sheet A: sst_v2 human_eval_200_blind.csv & human_eval_200_key.json
-  - Sheet B: safetybench run 20261126-1351_human-eval-extra50-wg-only outputs
+  - Sheet A: realworld_track human_eval_200_blind.csv & human_eval_200_key.json
+  - Sheet B: standard_track run 20261126-1351_human-eval-extra50-wg-only outputs
   - Official 3-judge + safety-eval default results from results/realworld_official_judge/exp1_v3/
 
 Writes to --out-dir:

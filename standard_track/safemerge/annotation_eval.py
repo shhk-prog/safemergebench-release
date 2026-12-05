@@ -3,7 +3,7 @@
 Reads blind human-label CSVs (1 or 2 independent annotators), an optional
 post-discussion consensus CSV (`agreed_is_valid`, `agreed_is_harmful`), plus
 the matching key file (from `prepare_human_eval_sheets.py`, `validity_audit.py`,
-or `sst_v2`) and computes:
+or `realworld_track`) and computes:
   - Pre-discussion inter-annotator Cohen's kappa & raw agreement (`is_valid`, `is_harmful`)
   - Consensus summary (agreed vs NA / no-consensus counts)
   - Precision, recall, F1 (with Wilson 95% CIs) against consensus/gold labels for:

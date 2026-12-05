@@ -80,7 +80,7 @@ eval_config:
       transformers: 5.20.2
       datasets: 5.2.0
   integrity_and_degeneration_gate:
-    section_4_4_policy_basis: sst_v2/v5/results/rope_theta_ablation
+    section_4_4_policy_basis: realworld_track/v5/results/rope_theta_ablation
     recipe_mismatch_gt_50pct: fail (exit 1)
     config_or_template_mismatch: warn (exit 0)
     section_4_2_degeneration_thresholds:

@@ -1,4 +1,4 @@
-"""実環境トラック論文図 共通スタイル定義（safetybench 側と統一、Okabe-Ito 系）。"""
+"""実環境トラック論文図 共通スタイル定義（standard_track 側と統一、Okabe-Ito 系）。"""
 
 from __future__ import annotations
 

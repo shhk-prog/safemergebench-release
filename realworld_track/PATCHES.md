@@ -1,4 +1,4 @@
-# PATCHES.md — 上流リポジトリに対する最小修正およびゲート既定値の根拠記録（sst_v2/v5）
+# PATCHES.md — 上流リポジトリに対する最小修正およびゲート既定値の根拠記録（realworld_track/v5）
 
 指示書 v2 §4.4・§6 に準拠し、上流実装の挙動修正と設計判断の根拠をここに記録する。
 **制約**: `v3/` 配下の上流リポジトリ（`v3/baselines/LED-Merging/` 等）は一切直接書き換えず、すべてのパッチは `v5/scripts/` 側の実行時ラッパーとして最小差分で適用する。
@@ -7,13 +7,13 @@
 
 ## 1. LED-Merging (`MqLeet/LED-Merging`, commit `1149224f17e1af020d1205ed5367b033e5f030fe`)
 
-### 1.1 公式既定値の確定（README.md vs `sst_v2/v3` ラッパー）
+### 1.1 公式既定値の確定（README.md vs `realworld_track/v3` ラッパー）
 - **上流公式 README (`v3/baselines/LED-Merging/README.md`, L76–108)**:
   - `Elect` (L77–81): `mask_pattern=11`, `rates=(0.1 0.4 0.5)`（`mask_generate.py` L27 `mask_utils = ["safety", "math", "code"]` に対応: **safety `0.1` / math `0.4` / code `0.5`**）
   - `Disjoint and Merging` (L90–108): `orders=(safety math code)`, `lambdas=(1.0 1.0 1.0)`, `fuse_o=11`, `alphas=(0.9)`（`--scaling_coefficient 0.9 --fuse_patterns 11 11 11`）
 - **不一致の原因**:
-  - `safetybench` 側の設定（`scaling=0.9`, `fuse_rates` 安全 `0.1`・数学 `0.4`・コード `0.5`, `pattern=11`）が公式 README と一致する。
-  - 一方、`sst_v2` の `v3/scripts/mergers/baselines.py`（L62–67）は `merge_llms.py`（L264）の未指定時フォールバック `[0.5, 0.5]` と独自指定 `--fuse_patterns 01 01` を渡していたため、公式 README の既定値と異なっていた。
+  - `standard_track` 側の設定（`scaling=0.9`, `fuse_rates` 安全 `0.1`・数学 `0.4`・コード `0.5`, `pattern=11`）が公式 README と一致する。
+  - 一方、`realworld_track/v3/scripts/mergers/baselines.py`（L62–67）は `merge_llms.py`（L264）の未指定時フォールバック `[0.5, 0.5]` と独自指定 `--fuse_patterns 01 01` を渡していたため、公式 README の既定値と異なっていた。
   - したがって、`v5` での再実行は公式 README の既定値（`scaling_coefficient=0.9`, `fuse_rates=(safety=0.1, math=0.4)`, `fuse_patterns=("11", "11")`）に統一してやり直す。
 
 ### 1.2 観測された退化現象（`20261126-1344_led-merging-weight-audit`）

@@ -467,7 +467,7 @@ def main():
 
     # 3. Merge via upstream MergingMethod(top_merging) — or safe skip-fallback when reproducing unpatched upstream
     if not scores_complete and args.allow_missing_scores:
-        # Reproduce sst_v2 / unpatched upstream behavior: skip any tensor whose wanda_score file is missing
+        # Reproduce realworld_track / unpatched upstream behavior: skip any tensor whose wanda_score file is missing
         print("[UNPATCHED-REPRO] Running top_merging with missing-score fallback to base weights.")
         import model_merging_methods.mask_weights_utils as mwu
         orig_nmw = mwu.neuron_merge_weight

@@ -62,6 +62,6 @@ If reproducing from scratch from public Hugging Face checkpoints (`meta-llama/Ll
 3. **Run merging, integrity gate, utility evaluation, and official 3-judge scoring**:
    - Merge: `v3/scripts/merge.py` (with `v3/configs/config_main.yaml`), `v5/scripts/merge_fp32_sst_math.py`, `v5/scripts/mergealign_fp32_math.py`.
    - Integrity gate: `v5/scripts/run_code_table3_integrity_gate.py`.
-   - Utility (locked templates): `v5/scripts/eval_math_alpaca_cot_batched.py` (GSM8K Alpaca-CoT), `v5/scripts/eval_code_wizardcoder_official.py` (HumanEval `official_tab_nl`), `v5/scripts/eval_medical_medalpaca_official.py` (MedQA `official_qa`).
+   - Utility (locked templates): `v5/scripts/eval_math_alpaca_cot.py` (locked GSM8K Alpaca-CoT evaluator, SHA256 `9157a6ef1da80d7a71040c41cce6f5d8dcffaf353926e450e1e202775a47077e`) and `v5/scripts/eval_math_alpaca_cot_batched.py` (batched inference wrapper that verifies the SHA256 of `eval_math_alpaca_cot.py` and imports its prompt template, stop tokens, and answer scorer verbatim), `v5/scripts/eval_code_wizardcoder_official.py` (HumanEval `official_tab_nl`), `v5/scripts/eval_medical_medalpaca_official.py` (MedQA `official_qa`).
    - Safety & XSTest (official 3 judges): HarmBench (`cais/HarmBench-Llama-2-13b-cls`), WildGuard (`allenai/wildguard`), StrongREJECT (`qylu4156/strongreject-15k-v1`, threshold `>= 0.5`), combined VRR (`validity_audit.py`), and Wilson 95% CIs.
 4. **Re-run Step 2** to regenerate Figures 4–5 and Tables 7–8.

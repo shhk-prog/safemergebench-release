@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""コード表 3（safety+code, α=0.6, 10 手法）に対する safetybench/integrity_gate.py 実実行スクリプト（CPU 専用）。
+"""コード表 3（safety+code, α=0.6, 10 手法）に対する standard_track/safemerge/integrity_gate.py 実実行スクリプト（CPU 専用）。
 
-- safetybench/safemergebench/safemerge/integrity_gate.py の関数をそのまま呼び出し、
+- standard_track/safemerge/integrity_gate.py の関数をそのまま呼び出し、
   全 10 手法（seed42 代表で --weights 相当の単精度系統・数値・退化検査＋config/template 検査、
   および seed42/43/44 全 30 本の config/template 検査）を実行して JSON に保存する。
 """
@@ -168,7 +168,7 @@ def main() -> int:
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "base": BASE_MODEL,
         "code_expert": CODE_EXPERT,
-        "policy": "safetybench/safemergebench/safemerge/integrity_gate.py (lineage_thr=0.50, tv_ratio=0.05, proj_thr=0.10)",
+        "policy": "standard_track/safemerge/integrity_gate.py (lineage_thr=0.50, tv_ratio=0.05, proj_thr=0.10)",
         "rows": rows,
     }
     write_json(args.out_json, payload)
