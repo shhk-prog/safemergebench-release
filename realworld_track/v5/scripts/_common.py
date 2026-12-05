@@ -20,9 +20,7 @@ if _SRC not in sys.path:
     sys.path.insert(0, _SRC)
 
 DEFAULT_RESULTS_ROOT = WORKSPACE / "v3" / "results" / "vllm" / "debug_limit320"
-DEFAULT_PAPER_TEX = (
-    WORKSPACE / "v3" / "論文" / "FLMSEC" / "Formatting_Instructions_For_NeurIPS_2026" / "appendix.tex"
-)
+DEFAULT_PAPER_TEX = Path(os.environ.get("PAPER_TEX", str(WORKSPACE / "paper" / "appendix.tex")))
 DEFAULT_V3 = WORKSPACE / "v3"
 DEFAULT_OUT = V5_DIR / "outputs"
 

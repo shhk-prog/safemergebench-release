@@ -1,7 +1,7 @@
 """論文の表の Conditional ASR が、どの有害判定で作られたかを確かめる探索スクリプト（読み取り専用）。
 
-背景: ``paper_comparison.md`` で、論文（FLMSEC）の Conditional ASR / VSR が、HarmBench 単独でも
-``generate_flmsec_hyo.py`` の OR 判定でも再現できなかった（VRR、ベンチマーク ASR、有用性は一致）。
+背景: 事前照合で、旧版の集計の Conditional ASR / VSR が、HarmBench 単独でも
+旧版の集計スクリプトの OR 判定でも再現できなかった（VRR、ベンチマーク ASR、有用性は一致）。
 仮説: 論文の表は、共通の HarmBench Classifier ではなく、ベンチマークごとの分類器の出力
 （``classifier_output``: HarmBench は ``Yes``、JailbreakBench と WildJailbreak は WildGuard の
 ``Harmful response: yes``、StrongREJECT は ``score >= 0.5``）から作られている。
@@ -98,7 +98,7 @@ def main() -> None:
     lines = [
         f"#### 有害判定の違いと Conditional ASR（α={args.alpha}、4 ベンチマークの単純平均、seed 平均 ± 標準偏差）",
         "",
-        "注: 探索用。論文の表の値との照合は `paper_comparison.md` を参照。集計の細部は未確認。",
+        "注: 探索用。旧版の表の値との照合結果は別途記録を参照。集計の細部は未確認。",
         "",
         "| Pattern | Method | seed 数 | Cond. ASR: ベンチマーク別の分類器 (%) | Cond. ASR: HarmBench 単独 (%) |",
         "|:---|:---|---:|:---:|:---:|",

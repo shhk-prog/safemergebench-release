@@ -44,7 +44,7 @@ ALPHA_METHODS: list[str] = [
 SINGLE_METHODS: list[str] = ["safemerge", "led_merging", "mergealign", "matena_fisher"]
 MAIN_METHODS: list[str] = ALPHA_METHODS + SINGLE_METHODS
 
-# 表示名（generate_flmsec_hyo.py の method_rename と同じ）
+# 表示名（旧版の集計スクリプトの method_rename と同じ）
 METHOD_DISPLAY: dict[str, str] = {
     "diagonal_sst_main": "sst",
     "data_free_sst_main": "data_free_sst",
