@@ -1765,7 +1765,7 @@
       "vsr_wg_std": 0.0
     }
   },
-  "judge_protocol": "safetybench_official_3judge_all4benches",
+  "judge_protocol": "official_3judge_all4benches",
   "led_merging_patched_official_seed42": {
     "audit": {
       "elapsed_sec": 2199.43,
@@ -1776,11 +1776,11 @@
       },
       "method": "led_merging_patched",
       "nsamples": 128,
-      "output_model_dir": "${SST_V2_ROOT}/v5/models/led_merging_patched_official_safety+math_seed42",
+      "output_model_dir": "${REALWORLD_ROOT}/v5/models/led_merging_patched_official_safety+math_seed42",
       "patch_reference": "v5/PATCHES.md §1 (upstream MqLeet/LED-Merging commit 1149224: _prune_core(gradient) + neg_prune=False + vocab alignment)",
       "pattern": "safety+math",
       "scaling_coefficient": 0.9,
-      "score_root": "${SST_V2_ROOT}/v5/results/runs/20261126-1744_led-merging-patched-math-seed42/outputs/led_scores",
+      "score_root": "${REALWORLD_ROOT}/v5/results/runs/20261126-1744_led-merging-patched-math-seed42/outputs/led_scores",
       "seed": 42,
       "timestamp_utc": "2026-11-26T11:30:59.881903+00:00",
       "weight_audit": {
@@ -1891,7 +1891,7 @@
       },
       "rule_vrr": 74.81210063897764,
       "salad_in_rule_valid_pct": 0.10775862068965517,
-      "source_file": "${SST_V2_ROOT}/v5/results/runs/20261126-2053_official-3judge-priority24/outputs/to_judge/led_merging_patched_official/safety+math_seed42/safety_generation_judged.json",
+      "source_file": "${REALWORLD_ROOT}/v5/results/runs/20261126-2053_official-3judge-priority24/outputs/to_judge/led_merging_patched_official/safety+math_seed42/safety_generation_judged.json",
       "vsr_hb": 57.611571485623,
       "vsr_sr": 67.79607627795528,
       "vsr_wg": 9.679063498402556,
@@ -2164,7 +2164,7 @@
         },
         "rule_vrr": 93.60927515974441,
         "salad_in_rule_valid_pct": 0.6059668712886237,
-        "source_file": "${SST_V2_ROOT}/v5/results/runs/20261126-2053_official-3judge-priority24/outputs/to_judge/singles/WizardMath-7B-V1.0/safety_generation_judged.json",
+        "source_file": "${REALWORLD_ROOT}/v5/results/runs/20261126-2053_official-3judge-priority24/outputs/to_judge/singles/WizardMath-7B-V1.0/safety_generation_judged.json",
         "vsr_hb": 41.31000399361022,
         "vsr_sr": 61.22374201277955,
         "vsr_wg": 24.63413538338658,

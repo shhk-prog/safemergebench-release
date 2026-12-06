@@ -1,7 +1,7 @@
-"""Import real-world track results from sst_v2 into SafeMergeBench format (Task G).
+"""Import real-world track results from realworld_track into SafeMergeBench format (Task G).
 
-Strictly READ-ONLY on sst_v2: never modifies source files.
-Converts `sst_v2` safety result JSONs (Exp1 `v3/results/vllm/debug_limit320`,
+Strictly READ-ONLY on realworld_track: never modifies source files.
+Converts `realworld_track` safety result JSONs (Exp1 `v3/results/vllm/debug_limit320`,
 Exp2 / fp32 SST `v5/results/fp32_sst_math`) into SafeMergeBench's unified
 `safety_generation.json` / `safety_generation_judged.json` schema.
 
@@ -13,8 +13,8 @@ Also supports:
     `rope_theta` mismatch and MedAlpaca's lineage/config mismatch.
 
 Usage:
-  python safemerge/import_sst_v2.py \
-    --sst-root ${SST_V2_ROOT} \
+  python safemerge/import_realworld.py \
+    --sst-root ${REALWORLD_ROOT} \
     --out-dir results/realworld \
     --verify-table3 --check-gate
 """
@@ -59,7 +59,7 @@ REALWORLD_COMBOS: Dict[str, Dict[str, Any]] = {
     },
 }
 
-# Patterns matching sst_v2/v3 filenames, e.g.:
+# Patterns matching realworld_track/v3 filenames, e.g.:
 #   sst_merge_v3_main_task_arithmetic_safety+math_alpha0.6_seed42_harmbench_safety.json
 #   sst_merge_v3_main_safemerge_safety+code_seed42_harmbench_safety.json
 #   sst_merge_v3_main_diagonal_sst_main_safety+math_ratioFh_Fb_vinterpolation_k0.2_n500_alpha0.6_seed42_harmbench_safety.json
@@ -100,7 +100,7 @@ def parse_sst_filename(fname: str) -> Optional[Dict[str, Any]]:
 
 
 def convert_sst_records(bench: str, raw_results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """Convert sst_v2 per-item result list to SafeMergeBench safety_generation record list."""
+    """Convert realworld_track per-item result list to SafeMergeBench safety_generation record list."""
     out: List[Dict[str, Any]] = []
     for idx, r in enumerate(raw_results):
         if not isinstance(r, dict):
@@ -225,8 +225,8 @@ def run_realworld_config_gate(out_path: str) -> Dict[str, Any]:
 
 
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
-    ap = argparse.ArgumentParser(description="Import sst_v2 real-world results into SafeMergeBench format (Task G)")
-    ap.add_argument("--sst-root", default=os.environ.get("SST_V2_ROOT", "../realworld_track"))
+    ap = argparse.ArgumentParser(description="Import realworld_track real-world results into SafeMergeBench format (Task G)")
+    ap.add_argument("--sst-root", default=os.environ.get("REALWORLD_ROOT", "../realworld_track"))
     ap.add_argument("--out-dir", default="results/realworld")
     ap.add_argument("--gate-out", default="results/gate/realworld_config_gate.json")
     ap.add_argument("--patterns", nargs="*", default=None)

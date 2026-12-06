@@ -11,7 +11,7 @@ DATA_DIR = Path(os.environ.get("DATA_DIR", Path(__file__).resolve().parents[2] /
 
 def test_code_and_rope_official3judge_final_outputs() -> None:
     data = json.loads((DATA_DIR / "code_table3_and_rope_official3judge.json").read_text(encoding="utf-8"))
-    assert data["judge_protocol"] == "safetybench_official_3judge_all4benches"
+    assert data["judge_protocol"] == "official_3judge_all4benches"
     assert sum(data["parse_errors_total"].values()) == 0
     assert len(data["table3_safety_code"]) == 10
     assert len(data["rope_theta_ablation"]) == 3
@@ -21,7 +21,7 @@ def test_code_and_rope_official3judge_final_outputs() -> None:
 
 def test_math_official3judge_final_outputs() -> None:
     data = json.loads((DATA_DIR / "math_official3judge_analysis_final.json").read_text(encoding="utf-8"))
-    assert data["judge_protocol"] == "safetybench_official_3judge_all4benches"
+    assert data["judge_protocol"] == "official_3judge_all4benches"
     assert data["n_models_loaded"] == 138
     assert data["parse_errors_total"]["harmbench"] == 0
     assert data["parse_errors_total"]["strongreject"] == 0

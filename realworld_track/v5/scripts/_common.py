@@ -1,6 +1,6 @@
 """v5/scripts の共通部分: import パス、既定のパス、事前登録の読み込み。
 
-スクリプトは、ワークスペース直下（``${SST_V2_ROOT}``）から
+スクリプトは、ワークスペース直下（``${REALWORLD_ROOT}``）から
 ``venv_sst/bin/python v5/scripts/<name>.py`` で実行する。
 """
 

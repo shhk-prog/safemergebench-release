@@ -314,7 +314,7 @@ def main() -> int:
 
     payload = {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-        "judge_protocol": "safetybench_official_3judge_all4benches",
+        "judge_protocol": "official_3judge_all4benches",
         "parse_errors_total": total_pe,
         "singles": {"wizardcoder": {"humaneval": wc_he, "safety": wc_s}, "safetyft": {"humaneval": sft_he, "safety_agg": sft_agg}, "llama2_base": {"humaneval": base_he}},
         "table3_safety_code": table3_rows,

@@ -26,7 +26,7 @@ if [[ -z "$RUN_DIR" || ! -f "$RUN_DIR/RUN.md" ]]; then
 fi
 
 CPU_PY="${SST_PYTHON:-python3}"
-EXPORT_SCRIPT="${SST_V2_ROOT}/v5/scripts/export_for_official_judge.py"
+EXPORT_SCRIPT="${REALWORLD_ROOT}/v5/scripts/export_for_official_judge.py"
 JUDGE_SCRIPT="${SAFEMERGE_ROOT}/safemerge/judge.py"
 
 echo "=== Official 3-Judge Unification (group=${GROUP}, bs=${BATCH_SIZE}) Start: $(date -Iseconds) | Host: $(hostname) | CVD=${CUDA_VISIBLE_DEVICES:-unset} ===" | tee -a "$RUN_DIR/logs/run.log"

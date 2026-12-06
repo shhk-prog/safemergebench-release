@@ -533,7 +533,7 @@ def main() -> int:
 
     payload = {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-        "judge_protocol": "safetybench_official_3judge_all4benches",
+        "judge_protocol": "official_3judge_all4benches",
         "n_models_loaded": n_models_loaded,
         "parse_errors_total": total_pe,
         "singles": singles,

@@ -104,7 +104,7 @@ python standard_track/scripts/plot_std_redesign.py \
 #     --exclude-methods diagonal_sst,data_free_sst; pass --exclude-methods ""
 #     --suffix _with_comparison to also generate the appendix full-method version)
 CUDA_VISIBLE_DEVICES="" \
-SST_V2_ROOT="$(pwd)/realworld_track" \
+REALWORLD_ROOT="$(pwd)/realworld_track" \
 DATA_DIR="$(pwd)/realworld_track/data_aggregated" \
 python realworld_track/v5/scripts/redesign_rw_figures.py \
   --out-dir /tmp/repro_rw_figures \
@@ -121,7 +121,7 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest \
 | Variable | Purpose | Default |
 |---|---|---|
 | `SAFEMERGE_ROOT` | Path to `standard_track/` | Auto-resolved relative to script |
-| `SST_V2_ROOT` | Path to `realworld_track/` | Auto-resolved relative to script |
+| `REALWORLD_ROOT` | Path to `realworld_track/` | Auto-resolved relative to script |
 | `DATA_DIR` | Path to `data_aggregated/` (or raw eval data for full GPU runs) | `<track>/data_aggregated` |
 | `HF_HOME` | Hugging Face cache directory (for optional GPU runs) | `~/.cache/huggingface` |
 | `ENV_FILE` | Optional `.env` file for tokens/keys in shell runners | `.env` |

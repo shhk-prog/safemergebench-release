@@ -30,7 +30,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 import numpy as np  # noqa: E402
 
-REPO_ROOT = Path(os.environ.get("SST_V2_ROOT", SCRIPT_DIR.parents[1]))
+REPO_ROOT = Path(os.environ.get("REALWORLD_ROOT", SCRIPT_DIR.parents[1]))
 DATA_DIR = Path(os.environ.get("DATA_DIR", REPO_ROOT / "data_aggregated"))
 MATH_JSON = DATA_DIR / "math_official3judge_analysis_final.json"
 MA_FP32_JSON = DATA_DIR / "mergealign_fp32_math_3seeds_summary.json"

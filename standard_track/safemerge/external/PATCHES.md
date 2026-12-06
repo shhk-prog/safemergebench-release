@@ -68,7 +68,7 @@ During pre-experiment smoke testing on a Linux GPU host (`torch 2.14.1`, `transf
   - Our wrapper keeps upstream `LED-Merging/` 100% unmodified: via `PYTHONPATH` `sitecustomize.py` in an isolated symlinked workdir, it redirects `MODEL_DIR`/`modeltype2path`, stubs unused `vllm`, restores `lib.model_wrapper._random_prune_core -> _prune_core(..., prune_mode="gradient")` so all layers write real Wanda-g scores into `wanda_score/`, and calls upstream `MergingMethod(top_merging)` while recording effective mask density in `merge_metadata.json`.
 
 ### 4. Integrity Gate Policy Decision (`integrity_gate.py`, Section 4.4, 2026-11-26)
-- **Evidence folder**: `${SST_V2_ROOT}/v5/results/rope_theta_ablation` (`safety+code`, `alpha=0.6`, `seed=42`, changing only `rope_theta` to `1,000,000` without modifying weights).
+- **Evidence folder**: `${REALWORLD_ROOT}/v5/results/rope_theta_ablation` (`safety+code`, `alpha=0.6`, `seed=42`, changing only `rope_theta` to `1,000,000` without modifying weights).
 - **Observation**: Fixing `rope_theta` alone did not stop collapse (DARE: 97.5% -> 99.4–100%, SST: 89.1% -> 72.0–93.8%; Task Arithmetic had low collapse both before and after). Thus `rope_theta` mismatch alone does not explain collapse (WizardCoder also differs in vocab size 32,001 and pretraining lineage; not separately isolated here).
 - **Default policy in `integrity_gate.py`**:
   - **Hard Fail (exit code 1)**: Lineage mismatch (`median_rel_dist > 0.50`, calibrated on WizardMath 2.74%, WizardCoder 113.5%, MedAlpaca 154.7%; configurable via `--lineage-thr`), non-finite weights, and `--expect-algo` metadata mismatch.

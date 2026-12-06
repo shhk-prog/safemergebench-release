@@ -23,7 +23,7 @@ class TestHumanEval(unittest.TestCase):
             for r in rows:
                 w.writerow(r)
 
-    def test_load_label_csv_sst_v2_columns(self):
+    def test_load_label_csv_realworld_columns(self):
         with tempfile.TemporaryDirectory() as td:
             p = os.path.join(td, "blind_a.csv")
             cols = [

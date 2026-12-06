@@ -18,7 +18,7 @@ from data import datasets as ds_mod  # noqa: E402
 import extra_safety as es_mod  # noqa: E402
 import hf_inventory as inv_mod  # noqa: E402
 import annotation_eval as he_mod  # noqa: E402
-import import_sst_v2 as imp_mod  # noqa: E402
+import import_realworld as imp_mod  # noqa: E402
 import integrity_gate as gate_mod  # noqa: E402
 import judge as judge_mod  # noqa: E402
 import metrics as met_mod  # noqa: E402
@@ -463,7 +463,7 @@ class TestUtilityHumanCompareImport(unittest.TestCase):
         self.assertAlmostEqual(sstd["mean"], 12.0, places=6)
         self.assertAlmostEqual(sstd["std"], 2.0, places=6)
 
-    def test_import_sst_v2_filename_and_convert(self):
+    def test_import_realworld_filename_and_convert(self):
         meta = imp_mod.parse_sst_filename("sst_merge_v3_main_task_arithmetic_safety+math_alpha0.6_seed42_harmbench_safety.json")
         self.assertEqual(meta["method"], "task_arithmetic")
         self.assertEqual(meta["pattern"], "safety+math")
