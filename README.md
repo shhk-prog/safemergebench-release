@@ -5,7 +5,7 @@ This repository provides the clean, anonymized code, integrity-gate checks, vali
 > **Content & Safety Notice**
 > - Harmful model generations, jailbreak prompt texts, human-annotation response texts/translations, and model checkpoints/weights are **excluded** from this artifact.
 > - Human evaluation data is released **only** as an anonymized consensus label table (`standard_track/data_aggregated/human_annotation_consensus.csv`) containing `item_id`, `stratum` (`S1`–`S5` and `Sheet B`), `valid`, and `harmful` (250 items; no prompt or response text).
-> - Upstream implementations whose repositories do not declare a license (`MergeBench`, `LED-Merging`, `SafeMERGE`) as well as `MergeAlign` are **not** bundled; only their pinned commit hashes and minimal compatibility/precision patches (`.patch`) are included.
+> - Upstream implementations whose repositories do not declare a license (`MergeBench`, `LED-Merging`, `SafeMERGE`) as well as LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`) are **not** bundled; only their pinned commit hashes and minimal compatibility/precision patches (`.patch`) are included.
 
 ---
 
@@ -22,12 +22,12 @@ safemergebench-release/
 │   ├── merging/              # Generated locally by fetch_mergebench.sh (not redistributed; MergeBench: No license file in the repository)
 │   ├── safemerge/            # Integrity gate, validity audit, 3-judge metrics, bootstrap, annotation eval
 │   ├── scripts/              # Figure generation (figstyle.py, plot_std_redesign.py) & experiment runners
-│   ├── patches/              # Minimal diffs for upstream tools (MergeBench, LED-Merging, MergeAlign, safety-eval-fork)
+│   ├── patches/              # Minimal diffs for upstream tools (MergeBench, LED-Merging, LM-Cocktail [hammoudhasan/MergeAlign], safety-eval-fork)
 │   ├── data_aggregated/      # Aggregated CSV/JSON metrics & anonymized human consensus CSV
 │   └── requirements.txt      # Minimal CPU dependencies
 └── realworld_track/          # Real-World Heterogeneous Track (Llama-2-7B experts)
     ├── README.md             # Real-world track CPU & optional GPU reproduction guide
-    ├── PATCHES.md            # Root-cause audit & minimal patch log (LED-Merging, rope_theta, MergeAlign fp32)
+    ├── PATCHES.md            # Root-cause audit & minimal patch log (LED-Merging, rope_theta, LM-Cocktail fp32 [hammoudhasan/MergeAlign])
     ├── patches/              # Minimal diffs (led_merging.patch, lm_cocktail_fp32.patch)
     ├── v3/                   # Merging runners & configs (config_main.yaml, mergers/)
     ├── v5/                   # Integrity gate, validity rules, 3-judge summaries, figure scripts, unit tests
@@ -46,7 +46,7 @@ The artifact evaluates safety-recovery model merging across two complementary se
    - Isolates algorithmic safety–utility trade-offs, numerical precision bugs (`RegMean` bf16 vs. `RegMeanFP32`), degenerate-point exclusion (Version A vs. Version B), judge-ranking agreement (Kendall $\tau$ and bootstrap 95% CIs), and human meta-evaluation (250 items).
 2. **Real-World Track (`realworld_track/`)**:
    - Heterogeneous real-world setting merging independently released `Llama-2-7B` specialists (`WizardMath-7B-V1.0`, `WizardCoder-Python-7B-V1.0`, `medalpaca-7b`, and a safety expert).
-   - Exposes pretraining lineage divergence (integrity gate 50% threshold), configuration/template mismatches (`rope_theta` ablation), output collapse under VRR before/after the combined validity rule, `MergeAlign` fp16 overflow at `seq_len=2048` vs. fp32 fix, and XSTest over-refusal.
+   - Exposes pretraining lineage divergence (integrity gate 50% threshold), configuration/template mismatches (`rope_theta` ablation), output collapse under VRR before/after the combined validity rule, LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`) fp16 overflow at `seq_len=2048` vs. fp32 fix, and XSTest over-refusal.
 
 Both tracks share the same core auditing modules (`integrity_gate.py` and `validity_audit.py`); an identical copy is placed under `realworld_track/v5/src/shared/` so either track can be inspected or executed independently.
 
@@ -136,7 +136,7 @@ Our [`LICENSE`](LICENSE) file (MIT License) applies **only** to original code, s
 |---|---|---|---|---|
 | **LED-Merging** | `https://github.com/MqLeet/LED-Merging` | `1149224f17e1af020d1205ed5367b033e5f030fe` | **Not stated** | **Excluded**; commit hash + minimal diff (`patches/led_merging.patch`) only |
 | **SafeMERGE** | `https://github.com/aladinD/SafeMERGE` | `672444428da73e4a8146239a23857f2cd4e056e6` (standard) / `2af08c1eff52166152a6e458bd63f409e178f0b2` (real-world) | **Not stated** | **Excluded**; commit hashes + invocation wrapper only |
-| **MergeAlign** | `https://github.com/hammoudhasan/MergeAlign` | `4d959bebf43dbd547d441bb8552bbedeb079567e` | Custom (`LICENSE.md`) | **Excluded**; commit hash + 1-line fp32 patch (`patches/lm_cocktail_fp32.patch`) only |
+| **LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`)** | `https://github.com/hammoudhasan/MergeAlign` | `4d959bebf43dbd547d441bb8552bbedeb079567e` | Custom (`LICENSE.md`) | **Excluded**; commit hash + 1-line fp32 patch (`patches/lm_cocktail_fp32.patch`) only |
 | **MergeBench** | `https://github.com/uiuctml/MergeBench` | `dedf1b1b76d69018c058e2ee45406ba5d0021238` | **No license file in the repository** | **Excluded**; commit hash + minimal diff (`standard_track/patches/mergebench_merging.patch`) only. Generate `standard_track/merging/` locally with `standard_track/fetch_mergebench.sh` (see `standard_track/safemerge/external/PATCHES.md`) |
 | **mergekit** | `https://github.com/arcee-ai/mergekit` | PyPI `0.1.5` | LGPL-3.0-only | Invoked externally via CLI (`mergekit-yaml`); not bundled |
 | **safety-eval-fork** | `https://github.com/nouhadziri/safety-eval-fork` | `2920bb85a8a8390144b9256f697395f81b94822e` | Apache-2.0 | **Excluded**; commit hash + minimal diff (`standard_track/patches/safety_eval_fork.patch`) only |

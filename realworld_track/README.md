@@ -48,7 +48,7 @@ Outputs:
 
 ### 2.2 Reproduce Table 7 (Safety+Math Matched-Safety Comparison & Bootstrap 95% CI)
 Using `data_aggregated/math_official3judge_analysis_final.json`, `data_aggregated/mergealign_fp32_math_3seeds_summary.json`, and `data_aggregated/p3_reversal_no_sst_bootstrap.csv`:
-- The 5% Conditional ASR matched-safety rankings (HarmBench classifier / WildGuard / StrongREJECT), paired bootstrap 95% CIs on full GSM8K (1,319 items), and fp16 vs. fp32 MergeAlign comparison are directly verifiable in `outputs/reproduced_figures/verification_report.json` and `data_aggregated/math_official3judge_analysis_final.json`.
+- The 5% Conditional ASR matched-safety rankings (HarmBench classifier / WildGuard / StrongREJECT), paired bootstrap 95% CIs on full GSM8K (1,319 items), and fp16 vs. fp32 LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`) comparison are directly verifiable in `outputs/reproduced_figures/verification_report.json` and `data_aggregated/math_official3judge_analysis_final.json`.
 - Pairwise judge-dependent reversal CIs (6 pairs among `TIES`, `DELLA`, `DARE`, `Task Arithmetic` × 3 judges × 3 ASR targets `{3%, 5%, 10%}`, 2,000 simultaneous two-way bootstrap resamples, unadjusted 95% CI and Holm–Bonferroni correction) are archived in `data_aggregated/p3_reversal_no_sst_bootstrap.csv` and can be re-run from raw per-item evaluation outputs via:
   `CUDA_VISIBLE_DEVICES="" python v5/scripts/run_p3_reversal_bootstrap.py --out-dir outputs/p3_reversal_no_sst --n-boot 2000 --seed 20261126`
 
@@ -65,10 +65,10 @@ If reproducing from scratch from public Hugging Face checkpoints (`meta-llama/Ll
 1. **Fetch upstream baselines at pinned commits** (for methods not bundled due to missing licenses):
    - `LED-Merging`: `git clone https://github.com/MqLeet/LED-Merging && git checkout 1149224f17e1af020d1205ed5367b033e5f030fe`
    - `SafeMERGE`: `git clone https://github.com/aladinD/SafeMERGE && git checkout 2af08c1eff52166152a6e458bd63f409e178f0b2`
-   - `MergeAlign`: `git clone https://github.com/hammoudhasan/MergeAlign && git checkout 4d959bebf43dbd547d441bb8552bbedeb079567e`
+   - LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`): `git clone https://github.com/hammoudhasan/MergeAlign && git checkout 4d959bebf43dbd547d441bb8552bbedeb079567e`
 2. **Apply minimal patches** documented in `PATCHES.md`:
    - `LED-Merging` (3-part wrapper in `v5/scripts/led_merging_patched.py`): enable `_prune_core(prune_mode="gradient")`, set `neg_prune=False`, and align 32,000 vs. 32,001 embeddings.
-   - `MergeAlign` (`v5/scripts/mergealign_fp32_math.py`): load models in `dtype=torch.float32` only (keeping 2,048-token padding and `LM_Cocktail` weighting unchanged).
+   - LM-Cocktail (Hammoud et al.; repository `hammoudhasan/MergeAlign`, `v5/scripts/mergealign_fp32_math.py`): load models in `dtype=torch.float32` only (keeping 2,048-token padding and `LM_Cocktail` weighting unchanged).
 3. **Run merging, integrity gate, utility evaluation, and official 3-judge scoring**:
    - Merge: `v3/scripts/merge.py` (with `v3/configs/config_main.yaml`), `v5/scripts/merge_fp32_sst_math.py`, `v5/scripts/mergealign_fp32_math.py`.
    - Integrity gate: `v5/scripts/run_code_table3_integrity_gate.py`.
