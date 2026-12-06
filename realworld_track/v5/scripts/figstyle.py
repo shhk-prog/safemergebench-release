@@ -74,7 +74,7 @@ METHOD_STYLE: dict[str, dict[str, object]] = {
         "ls": "None",
     },
     "mergealign_fp32": {
-        "label": "MergeAlign (fp32)",
+        "label": "LM-Cocktail (fp32)",
         "color": "#117733",
         "marker": "p",
         "mfc": "white",

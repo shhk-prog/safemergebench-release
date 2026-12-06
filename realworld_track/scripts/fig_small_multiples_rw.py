@@ -128,7 +128,7 @@ def rw_figure(path_csv, out):
     for r in rows:
         by[r["method"]].append(r)
     coef = ["Task Arithmetic", "TIES", "DARE", "DELLA"]
-    single = ["Fisher Merging", "SafeMERGE", "MergeAlign (fp32)"]
+    single = ["Fisher Merging", "SafeMERGE", "LM-Cocktail (fp32)"]
     refs = ["Base / LED-Merging†", "SafetyFT", "WizardMath"]
     for m in coef + single + refs:
         if m not in by:

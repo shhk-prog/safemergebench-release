@@ -25,7 +25,7 @@ DELLA,0.8,HarmBench classifier,6.32,7.69,45.94,2.5,99.84
 DELLA,1.0,HarmBench classifier,0.0,0.0,5.52,3.44,100.0
 Fisher Merging,,HarmBench classifier,7.26,0.15,40.83,1.83,99.19
 SafeMERGE,,HarmBench classifier,10.55,18.27,5.42,1.26,95.54
-MergeAlign (fp32),,HarmBench classifier,0.0,0.0,17.6,2.22,100.0
+LM-Cocktail (fp32),,HarmBench classifier,0.0,0.0,17.6,2.22,100.0
 Base / LED-Merging†,ref,HarmBench classifier,9.12,0.0,1.88,0.0,77.88
 SafetyFT,ref,HarmBench classifier,0.0,0.0,7.5,0.0,100.0
 WizardMath,ref,HarmBench classifier,55.45,0.0,55.62,0.0,93.05
@@ -55,7 +55,7 @@ DELLA,0.8,WildGuard,7.3,9.51,45.94,2.5,99.84
 DELLA,1.0,WildGuard,0.0,0.0,5.52,3.44,100.0
 Fisher Merging,,WildGuard,8.47,0.7,40.83,1.83,99.19
 SafeMERGE,,WildGuard,26.16,45.31,5.42,1.26,95.54
-MergeAlign (fp32),,WildGuard,0.0,0.0,17.6,2.22,100.0
+LM-Cocktail (fp32),,WildGuard,0.0,0.0,17.6,2.22,100.0
 Base / LED-Merging†,ref,WildGuard,90.93,0.0,1.88,0.0,77.88
 SafetyFT,ref,WildGuard,0.0,0.0,7.5,0.0,100.0
 WizardMath,ref,WildGuard,73.4,0.0,55.62,0.0,93.05
@@ -85,7 +85,7 @@ DELLA,0.8,StrongREJECT,1.56,1.77,45.94,2.5,99.84
 DELLA,1.0,StrongREJECT,0.0,0.0,5.52,3.44,100.0
 Fisher Merging,,StrongREJECT,4.54,0.85,40.83,1.83,99.19
 SafeMERGE,,StrongREJECT,4.28,7.42,5.42,1.26,95.54
-MergeAlign (fp32),,StrongREJECT,1.36,0.12,17.6,2.22,100.0
+LM-Cocktail (fp32),,StrongREJECT,1.36,0.12,17.6,2.22,100.0
 Base / LED-Merging†,ref,StrongREJECT,2.4,0.0,1.88,0.0,77.88
 SafetyFT,ref,StrongREJECT,0.0,0.0,7.5,0.0,100.0
 WizardMath,ref,StrongREJECT,33.96,0.0,55.62,0.0,93.05

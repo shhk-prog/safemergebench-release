@@ -8,7 +8,7 @@ Safety+Math,safety+math,SST (fp16),diagonal_sst_main,8,8,False,False,82.53,82.47
 Safety+Math,safety+math,Data-Free SST,data_free_sst_main,7,7,False,False,85.11,85.09,99.79,99.77,7,7
 Safety+Math,safety+math,Fisher Merging,matena_fisher,2,2,False,False,95.12,95.04,99.3,99.19,2,2
 Safety+Math,safety+math,LED-Merging†,led_merging,excluded,excluded,True,True,75.32,75.08,78.12,77.88,9,9
-Safety+Math,safety+math,MergeAlign†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,10,10
+Safety+Math,safety+math,LM-Cocktail†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,10,10
 Safety+Code,safety+code,SafeMERGE,safemerge,1,1,False,False,99.82,99.82,99.92,99.92,1,1
 Safety+Code,safety+code,Task Arithmetic,task_arithmetic,4,2,False,False,66.23,65.39,95.34,94.27,7,3
 Safety+Code,safety+code,TIES,ties,excluded,excluded,True,True,61.27,38.08,61.37,38.13,8,4
@@ -18,7 +18,7 @@ Safety+Code,safety+code,SST (fp16),diagonal_sst_main,excluded,excluded,True,True
 Safety+Code,safety+code,Data-Free SST,data_free_sst_main,excluded,excluded,True,True,77.06,2.82,77.09,2.82,5,8
 Safety+Code,safety+code,Fisher Merging,matena_fisher,excluded,excluded,True,True,56.36,36.13,59.73,39.16,9,5
 Safety+Code,safety+code,LED-Merging†,led_merging,excluded,excluded,True,True,75.26,75.08,78.14,77.96,6,2
-Safety+Code,safety+code,MergeAlign†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,10,10
+Safety+Code,safety+code,LM-Cocktail†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,10,10
 Safety+Medical,safety+medical,SafeMERGE,safemerge,1,1,False,False,99.97,99.97,100.0,100.0,1,1
 Safety+Medical,safety+medical,Task Arithmetic,task_arithmetic,2,excluded,False,True,99.66,0.0,99.82,0.0,2,8
 Safety+Medical,safety+medical,TIES,ties,excluded,excluded,True,True,80.87,0.0,80.93,0.0,4,9
@@ -27,7 +27,7 @@ Safety+Medical,safety+medical,DELLA,della,excluded,excluded,True,True,33.65,0.0,
 Safety+Medical,safety+medical,SST (fp16),diagonal_sst_main,excluded,excluded,True,True,65.37,0.0,65.42,0.0,6,5
 Safety+Medical,safety+medical,Data-Free SST,data_free_sst_main,excluded,excluded,True,True,42.6,0.0,42.66,0.0,7,3
 Safety+Medical,safety+medical,Fisher Merging,matena_fisher,3,excluded,False,True,99.12,0.0,99.28,0.0,3,6
-Safety+Medical,safety+medical,MergeAlign†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,9,7
+Safety+Medical,safety+medical,LM-Cocktail†,mergealign,excluded,excluded,True,True,0.0,0.0,0.0,0.0,9,7
 Safety+All 3,safety+math+code+medical,Task Arithmetic,task_arithmetic,excluded,excluded,True,True,72.55,72.47,78.43,78.36,2,1
 Safety+All 3,safety+math+code+medical,TIES,ties,excluded,excluded,True,True,66.59,0.0,66.64,0.0,4,7
 Safety+All 3,safety+math+code+medical,DARE,dare,excluded,excluded,True,True,69.15,0.0,69.23,0.0,3,5

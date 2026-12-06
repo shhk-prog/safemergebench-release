@@ -54,7 +54,7 @@ VRR_METHODS = [
     ("data_free_sst_main", "Data-Free SST"),
     ("matena_fisher", "Fisher Merging"),
     ("led_merging", "LED-Merging†"),
-    ("mergealign", "MergeAlign†"),
+    ("mergealign", "LM-Cocktail†"),
 ]
 
 CURVE_METHOD_KEYS = [
@@ -266,9 +266,9 @@ def build_fig_vrr_and_csvs(
 
     legend_handles = [
         Line2D([0], [0], marker="o", markersize=fs.MARKER_SIZE, markerfacecolor="white",
-               markeredgecolor="#555555", markeredgewidth=0.9, linestyle="None", label="Legacy VRR"),
+               markeredgecolor="#555555", markeredgewidth=0.9, linestyle="None", label="Basic rule"),
         Line2D([0], [0], marker="o", markersize=fs.MARKER_SIZE, markerfacecolor="#555555",
-               markeredgecolor="#555555", linestyle="None", label="Combined VRR"),
+               markeredgecolor="#555555", linestyle="None", label="Basic + extended rule (combined)"),
         Line2D([0], [0], color=fs.VRR_DROP_COLOR, linewidth=fs.LINE_WIDTH, marker="o",
                markersize=fs.MARKER_SIZE, label="Dropped below 90% after fix"),
         Line2D([0], [0], color=fs.VRR_OTHER_COLOR, linewidth=fs.LINE_WIDTH, marker="o",
@@ -279,13 +279,13 @@ def build_fig_vrr_and_csvs(
         handles=legend_handles,
         loc="lower center",
         bbox_to_anchor=(0.54, -0.02),
-        ncol=5,
+        ncol=3,
         frameon=False,
-        fontsize=7.0,
+        fontsize=6.8,
         handletextpad=0.4,
         columnspacing=1.0,
     )
-    fig.subplots_adjust(left=0.14, right=0.99, top=0.88, bottom=0.28, wspace=0.10)
+    fig.subplots_adjust(left=0.14, right=0.99, top=0.88, bottom=0.33, wspace=0.10)
 
     for ext in ("pdf", "png"):
         fig.savefig(out_dir / f"fig_rw_vrr{suffix}.{ext}", dpi=300)
@@ -382,13 +382,13 @@ def build_fig_tradeoff_and_csv(
                 "combined_vrr_mean": round(g["ext_vrr_mean"], 2),
             })
 
-        # MergeAlign (fp32)
+        # LM-Cocktail (fp32)
         if include_ma_fp32:
             ym, ys = ma32[f"{jkey}_mean_std"]
             xm, xs = ma32["gsm320_mean_std"]
             all_y_vals.append(ym)
             csv_rows.append({
-                "method": "MergeAlign (fp32)",
+                "method": "LM-Cocktail (fp32)",
                 "alpha": "",
                 "judge": jlbl,
                 "asr_mean": round(ym, 2),
@@ -476,7 +476,7 @@ def build_fig_tradeoff_and_csv(
             for c in ax.collections[-2:]:
                 c.set_alpha(fs.ERR_ALPHA)
 
-        # MergeAlign (fp32)
+        # LM-Cocktail (fp32)
         if include_ma_fp32:
             st_ma = fs.METHOD_STYLE["mergealign_fp32"]
             ma_x, ma_xe = ma32["gsm320_mean_std"]
