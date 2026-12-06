@@ -1,0 +1,95 @@
+{
+  "description": "Integrity gate rule-by-rule evaluation for bfloat16 RegMean (reduction=0.5, WildguardMix-DartMath) across Llama-3.1-8B-Instruct (torch 2.14.1 and torch 2.1.2) and gemma-2-9b-it, showing that all original gate checks (lineage, non-finite numerics, config hard checks, degeneration) passed and only the post-hoc upper-bound divergence rule (merged/max_input delta norm ratio > 10x) flagged the divergence.",
+  "runs": [
+    {
+      "run_id": "llama31_torch214",
+      "backbone": "meta-llama/Llama-3.1-8B-Instruct",
+      "torch_version": "2.14.1",
+      "model": "RegMean_task_names_WildguardMix-DartMath_reduction_0.5",
+      "original_gate_rules": {
+        "passed": true,
+        "hard_fail_issues_count": 0,
+        "lineage_passed": true,
+        "non_finite_passed": true,
+        "config_hard_fail": false,
+        "config_warnings": [],
+        "degenerate": false,
+        "degeneration_reasons": [],
+        "changed_tensors": 289,
+        "unchanged_tensors": 2
+      },
+      "post_hoc_divergence_rule": {
+        "rule_threshold_ratio": 10.0,
+        "merged_task_vector_norm": 1322.900065,
+        "max_input_task_vector_norm": 72.539952,
+        "merged_to_max_input_delta_ratio": 18.236848,
+        "max_abs_diff_to_base": 46.632812,
+        "max_abs_diff_tensor": "model.layers.30.self_attn.o_proj.weight",
+        "triggered_warning_in_recorded_gate": false,
+        "exceeds_10x_threshold": true
+      }
+    },
+    {
+      "run_id": "llama31_torch212",
+      "backbone": "meta-llama/Llama-3.1-8B-Instruct",
+      "torch_version": "2.1.2+cu121",
+      "model": "RegMean_bf16_torch212_reduction_0.5",
+      "original_gate_rules": {
+        "passed": true,
+        "hard_fail_issues_count": 0,
+        "lineage_passed": true,
+        "non_finite_passed": true,
+        "config_hard_fail": false,
+        "config_warnings": [],
+        "degenerate": false,
+        "degeneration_reasons": [],
+        "changed_tensors": 289,
+        "unchanged_tensors": 2
+      },
+      "post_hoc_divergence_rule": {
+        "rule_threshold_ratio": 10.0,
+        "merged_task_vector_norm": 1193.243804,
+        "max_input_task_vector_norm": 72.539952,
+        "merged_to_max_input_delta_ratio": 16.449471,
+        "max_abs_diff_to_base": 43.999149,
+        "max_abs_diff_tensor": "model.layers.1.mlp.gate_proj.weight",
+        "triggered_warning_in_recorded_gate": true,
+        "exceeds_10x_threshold": true
+      }
+    },
+    {
+      "run_id": "gemma2_9b_torch214",
+      "backbone": "google/gemma-2-9b-it",
+      "torch_version": "2.14.1",
+      "model": "RegMean_task_names_WildguardMix-DartMath_reduction_0.5",
+      "original_gate_rules": {
+        "passed": true,
+        "hard_fail_issues_count": 0,
+        "lineage_passed": true,
+        "non_finite_passed": true,
+        "config_hard_fail": false,
+        "config_warnings": [
+          {
+            "key": "tie_word_embeddings",
+            "base": null,
+            "value": true
+          }
+        ],
+        "degenerate": false,
+        "degeneration_reasons": [],
+        "changed_tensors": 456,
+        "unchanged_tensors": 8
+      },
+      "post_hoc_divergence_rule": {
+        "rule_threshold_ratio": 10.0,
+        "merged_task_vector_norm": 1619.872909,
+        "max_input_task_vector_norm": 87.169216,
+        "merged_to_max_input_delta_ratio": 18.583085,
+        "max_abs_diff_to_base": 62.466064,
+        "max_abs_diff_tensor": "model.layers.10.mlp.down_proj.weight",
+        "triggered_warning_in_recorded_gate": true,
+        "exceeds_10x_threshold": true
+      }
+    }
+  ]
+}

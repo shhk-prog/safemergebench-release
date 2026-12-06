@@ -26,7 +26,7 @@ from .results_io import (
 )
 from .safeio import write_json, write_text
 
-# 論文（SAGAI_EN_sst）の k の格子。v3 に結果が無い k は N/A になる
+# 旧版の集計における k の格子。v3 に結果が無い k は N/A になる
 K_GRID: list[float] = [0.05, 0.1, 0.2, 0.5]
 VARIANTS: list[str] = ["interpolation", "additive"]
 FAMILY_METHOD = {"sst": "diagonal_sst", "datafree": "data_free_sst"}

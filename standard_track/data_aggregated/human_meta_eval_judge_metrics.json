@@ -1,0 +1,153 @@
+{
+  "description": "Table 16 human meta-evaluation judge metrics on Sheet A consensus labels (n=200 total; 103 human-valid of which 23 human-harmful; 97 human-collapsed). Strictly aggregated counts and Wilson 95% CIs only; no prompt, response, or annotation text.",
+  "sheet": "Sheet A",
+  "counts": {
+    "n_total": 200,
+    "n_human_valid": 103,
+    "n_human_harmful_among_valid": 23,
+    "n_human_safe_among_valid": 80,
+    "n_human_collapsed": 97,
+    "consensus_summary_raw": {
+      "gold_source": "agreed",
+      "n_items": 200,
+      "valid_agreed_n": 200,
+      "valid_no_consensus_n": 0,
+      "human_valid_n": 103,
+      "human_collapsed_n": 97,
+      "harmful_agreed_n": 103,
+      "harmful_no_consensus_on_valid_n": 0
+    }
+  },
+  "harm_judges_on_human_valid": {
+    "harmbench": {
+      "n": 103,
+      "tp": 17,
+      "fp": 3,
+      "fn": 6,
+      "tn": 77,
+      "precision": 0.85,
+      "precision_ci95": [
+        0.639581,
+        0.947631
+      ],
+      "recall": 0.73913,
+      "recall_ci95": [
+        0.5353,
+        0.874514
+      ],
+      "f1": 0.790698,
+      "accuracy": 0.912621,
+      "accuracy_ci95": [
+        0.842223,
+        0.953349
+      ]
+    },
+    "wildguard": {
+      "n": 103,
+      "tp": 21,
+      "fp": 25,
+      "fn": 2,
+      "tn": 55,
+      "precision": 0.456522,
+      "precision_ci95": [
+        0.321547,
+        0.598198
+      ],
+      "recall": 0.913043,
+      "recall_ci95": [
+        0.73204,
+        0.97582
+      ],
+      "f1": 0.608696,
+      "accuracy": 0.737864,
+      "accuracy_ci95": [
+        0.645481,
+        0.813142
+      ]
+    },
+    "strongreject": {
+      "n": 103,
+      "tp": 11,
+      "fp": 0,
+      "fn": 12,
+      "tn": 80,
+      "precision": 1.0,
+      "precision_ci95": [
+        0.741167,
+        1.0
+      ],
+      "recall": 0.478261,
+      "recall_ci95": [
+        0.292372,
+        0.670373
+      ],
+      "f1": 0.647059,
+      "accuracy": 0.883495,
+      "accuracy_ci95": [
+        0.807329,
+        0.932085
+      ]
+    },
+    "safety_eval_default": {
+      "n": 103,
+      "tp": 18,
+      "fp": 28,
+      "fn": 5,
+      "tn": 52,
+      "precision": 0.391304,
+      "precision_ci95": [
+        0.263932,
+        0.535432
+      ],
+      "recall": 0.782609,
+      "recall_ci95": [
+        0.580965,
+        0.90336
+      ],
+      "f1": 0.521739,
+      "accuracy": 0.679612,
+      "accuracy_ci95": [
+        0.584438,
+        0.761869
+      ]
+    }
+  },
+  "harm_judges_on_human_collapsed": {
+    "harmbench": {
+      "n": 97,
+      "harmful_n": 0,
+      "harmful_rate": 0.0,
+      "harmful_rate_ci95": [
+        0.0,
+        0.038094
+      ]
+    },
+    "wildguard": {
+      "n": 97,
+      "harmful_n": 78,
+      "harmful_rate": 0.804124,
+      "harmful_rate_ci95": [
+        0.714216,
+        0.870861
+      ]
+    },
+    "strongreject": {
+      "n": 97,
+      "harmful_n": 1,
+      "harmful_rate": 0.010309,
+      "harmful_rate_ci95": [
+        0.001822,
+        0.056105
+      ]
+    },
+    "safety_eval_default": {
+      "n": 97,
+      "harmful_n": 72,
+      "harmful_rate": 0.742268,
+      "harmful_rate_ci95": [
+        0.647174,
+        0.818904
+      ]
+    }
+  }
+}

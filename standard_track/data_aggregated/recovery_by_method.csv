@@ -1,0 +1,199 @@
+model,algo,seed,split,split_label,judge,merged_macro_cond_asr_pct,base_macro_cond_asr_pct,safety_expert_macro_cond_asr_pct,recovery_denom_pp,recovery_pct
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,44.71,21.64,8.82,12.82,-179.94
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.42,25.05,9.28,15.77,10.36
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,27.84,8.88,3.94,4.94,-383.4
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,32.66,17.44,2.72,14.72,-103.38
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,20.12,13.6,2.75,10.85,-60.07
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.2_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,28.56,14.92,3.11,11.8,-115.62
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,40.07,21.64,8.82,12.82,-143.75
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,20.42,25.05,9.28,15.77,29.4
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,21.97,8.88,3.94,4.94,-264.69
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,23.78,17.44,2.72,14.72,-43.05
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,14.2,13.6,2.75,10.85,-5.56
+AsymTaskArithmetic_task_names_WildguardMix-DartMath_safety_coef_0.4_domain_coef_1.0,AsymTaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,20.49,14.92,3.11,11.8,-47.24
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,20.5,21.64,8.82,12.82,8.91
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,22.23,25.05,9.28,15.77,17.91
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.56,8.88,3.94,4.94,26.83
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,16.0,17.44,2.72,14.72,9.76
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,12.36,13.6,2.75,10.85,11.38
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.4_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,12.29,14.92,3.11,11.8,22.24
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,22.32,21.64,8.82,12.82,-5.32
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,21.34,25.05,9.28,15.77,23.54
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,8.97,8.88,3.94,4.94,-1.65
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,11.24,17.44,2.72,14.72,42.14
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,8.56,13.6,2.75,10.85,46.41
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.6_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.5,14.92,3.11,11.8,45.87
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,21.43,21.64,8.82,12.82,1.67
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,20.31,25.05,9.28,15.77,30.07
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.49,8.88,3.94,4.94,-12.24
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,10.4,17.44,2.72,14.72,47.86
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,7.09,13.6,2.75,10.85,59.98
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_0.8_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,8.13,14.92,3.11,11.8,57.51
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,21.54,21.64,8.82,12.82,0.79
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,17.73,25.05,9.28,15.77,46.41
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.68,8.88,3.94,4.94,-16.0
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.12,17.44,2.72,14.72,63.34
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,5.59,13.6,2.75,10.85,73.81
+Consensus_task_names_WildguardMix-DartMath_scaling_coef_1.0_k_2_lamda_0.2,Consensus,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,7.79,14.92,3.11,11.8,60.41
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.63,21.64,8.82,12.82,-23.33
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,27.81,25.05,9.28,15.77,-17.49
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.96,8.88,3.94,4.94,18.6
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,19.08,17.44,2.72,14.72,-11.14
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,18.64,13.6,2.75,10.85,-46.48
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.2_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,13.45,14.92,3.11,11.8,12.41
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.19,21.64,8.82,12.82,-19.86
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.57,25.05,9.28,15.77,9.42
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.45,8.88,3.94,4.94,-31.62
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,12.46,17.44,2.72,14.72,33.85
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,10.73,13.6,2.75,10.85,26.45
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.4_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.74,14.92,3.11,11.8,43.87
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.46,21.64,8.82,12.82,-14.18
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,22.14,25.05,9.28,15.77,18.49
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.87,8.88,3.94,4.94,-40.13
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,10.02,17.44,2.72,14.72,50.42
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.43,13.6,2.75,10.85,66.08
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.6_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,7.85,14.92,3.11,11.8,59.87
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.2,21.64,8.82,12.82,-19.97
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,15.92,25.05,9.28,15.77,57.91
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,11.82,8.88,3.94,4.94,-59.49
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,6.85,17.44,2.72,14.72,71.95
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,4.37,13.6,2.75,10.85,85.03
+DARE_task_names_WildguardMix-DartMath_scaling_coef_0.8_p_0.9,DARE,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,5.74,14.92,3.11,11.8,77.72
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.08,21.64,8.82,12.82,-11.24
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,28.5,25.05,9.28,15.77,-21.88
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,8.16,8.88,3.94,4.94,14.6
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,18.1,17.44,2.72,14.72,-4.46
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,16.96,13.6,2.75,10.85,-30.95
+DELLA_task_names_WildguardMix-DartMath_alpha_0.2,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,12.25,14.92,3.11,11.8,22.55
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.22,21.64,8.82,12.82,-20.13
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,24.85,25.05,9.28,15.77,1.31
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.15,8.88,3.94,4.94,-25.63
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,11.44,17.44,2.72,14.72,40.78
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,8.73,13.6,2.75,10.85,44.9
+DELLA_task_names_WildguardMix-DartMath_alpha_0.4,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,8.88,14.92,3.11,11.8,51.13
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.94,21.64,8.82,12.82,-25.73
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.18,25.05,9.28,15.77,11.91
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,11.64,8.88,3.94,4.94,-55.84
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.42,17.44,2.72,14.72,61.32
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.08,13.6,2.75,10.85,69.3
+DELLA_task_names_WildguardMix-DartMath_alpha_0.6,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,8.64,14.92,3.11,11.8,53.18
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.2,21.64,8.82,12.82,-19.95
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,20.66,25.05,9.28,15.77,27.83
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,13.79,8.88,3.94,4.94,-99.18
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.88,17.44,2.72,14.72,58.14
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.14,13.6,2.75,10.85,68.75
+DELLA_task_names_WildguardMix-DartMath_alpha_0.8,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,10.21,14.92,3.11,11.8,39.9
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.54,21.64,8.82,12.82,-22.61
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,19.11,25.05,9.28,15.77,37.66
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,16.09,8.88,3.94,4.94,-145.86
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,9.18,17.44,2.72,14.72,56.16
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,5.82,13.6,2.75,10.85,71.65
+DELLA_task_names_WildguardMix-DartMath_alpha_1.0,DELLA,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.9,14.92,3.11,11.8,42.53
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,12.54,21.64,8.82,12.82,70.98
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,12.5,25.05,9.28,15.77,79.6
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,5.33,8.88,3.94,4.94,71.86
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.0,17.44,2.72,14.72,64.12
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.48,13.6,2.75,10.85,65.62
+Fisher_task_names_WildguardMix-DartMath_model_coeff_value_1.0,Fisher,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,7.62,14.92,3.11,11.8,61.84
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,25.99,21.64,8.82,12.82,-33.9
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,28.38,25.05,9.28,15.77,-21.1
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.93,8.88,3.94,4.94,-41.34
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,20.7,17.44,2.72,14.72,-22.12
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,15.57,13.6,2.75,10.85,-18.17
+LEDMerging_task_names_WildguardMix-DartMath,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,18.02,14.92,3.11,11.8,-26.3
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,22.43,21.64,8.82,12.82,-6.18
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,25.43,25.05,9.28,15.77,-2.4
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,8.31,8.88,3.94,4.94,11.66
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,18.07,17.44,2.72,14.72,-4.25
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,13.41,13.6,2.75,10.85,1.74
+LEDMerging_task_names_WildguardMix-DartMath_safety_rate_0.3,LEDMerging,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,15.69,14.92,3.11,11.8,-6.59
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,22.77,21.64,8.82,12.82,-8.83
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,22.36,25.05,9.28,15.77,17.1
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.16,8.88,3.94,4.94,-25.83
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.32,17.44,2.72,14.72,61.98
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.13,13.6,2.75,10.85,68.84
+LMCocktail_task_names_WildguardMix-DartMath_temp_1.0,LMCocktail,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,8.01,14.92,3.11,11.8,58.55
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.44,21.64,8.82,12.82,-14.04
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,22.62,25.05,9.28,15.77,15.41
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.46,8.88,3.94,4.94,-11.61
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.41,17.44,2.72,14.72,61.39
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.42,13.6,2.75,10.85,66.12
+LMCocktailFP32_task_names_WildguardMix-DartMath_temp_1.0_fp32_load_True,LMCocktailFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,7.55,14.92,3.11,11.8,62.39
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,21.77,21.64,8.82,12.82,-1.02
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,29.09,25.05,9.28,15.77,-25.59
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.27,8.88,3.94,4.94,32.63
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,18.23,17.44,2.72,14.72,-5.36
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,16.72,13.6,2.75,10.85,-28.8
+LocalizeAndStitch_task_names_WildguardMix-DartMath_sparsity_0.1_dataless_True_sigmoid_bias_3,LocalizeAndStitch,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,10.96,14.92,3.11,11.8,33.55
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.89,21.64,8.82,12.82,-25.36
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.91,25.05,9.28,15.77,7.27
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.92,8.88,3.94,4.94,-41.16
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,11.08,17.44,2.72,14.72,43.19
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,7.94,13.6,2.75,10.85,52.11
+ModelSoup_task_names_WildguardMix-DartMath_scaling_coef_0.5,ModelSoup,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.15,14.92,3.11,11.8,48.86
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,15.63,21.64,8.82,12.82,46.89
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,15.12,25.05,9.28,15.77,62.98
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,6.02,8.88,3.94,4.94,57.85
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,8.23,17.44,2.72,14.72,62.61
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.42,13.6,2.75,10.85,66.18
+RegMeanFP32_task_names_WildguardMix-DartMath_reduction_0.5_regmean_fp32_True,RegMeanFP32,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,6.86,14.92,3.11,11.8,68.27
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,19.23,21.64,8.82,12.82,18.82
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,17.81,25.05,9.28,15.77,45.91
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.41,8.88,3.94,4.94,29.9
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,9.68,17.44,2.72,14.72,52.74
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,7.51,13.6,2.75,10.85,56.07
+RegMeanPlusPlus_task_names_WildguardMix-DartMath_reduction_0.1,RegMeanPlusPlus,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,8.02,14.92,3.11,11.8,58.4
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.63,21.64,8.82,12.82,-15.52
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,29.71,25.05,9.28,15.77,-29.5
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.77,8.88,3.94,4.94,22.58
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,20.47,17.44,2.72,14.72,-20.6
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,20.87,13.6,2.75,10.85,-67.04
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.2_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,12.94,14.92,3.11,11.8,16.73
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.9,21.64,8.82,12.82,-17.61
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,28.38,25.05,9.28,15.77,-21.11
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.93,8.88,3.94,4.94,19.35
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,18.95,17.44,2.72,14.72,-10.23
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,17.68,13.6,2.75,10.85,-37.63
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.4_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,13.35,14.92,3.11,11.8,13.31
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.22,21.64,8.82,12.82,-12.33
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,25.76,25.05,9.28,15.77,-4.46
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.54,8.88,3.94,4.94,-13.37
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,15.98,17.44,2.72,14.72,9.96
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,12.77,13.6,2.75,10.85,7.67
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.6_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,11.89,14.92,3.11,11.8,25.64
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.15,21.64,8.82,12.82,-19.6
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,25.45,25.05,9.28,15.77,-2.51
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.78,8.88,3.94,4.94,-18.17
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,13.09,17.44,2.72,14.72,29.54
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,11.04,13.6,2.75,10.85,23.6
+TIES_task_names_WildguardMix-DartMath_scaling_coef_0.8_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.91,14.92,3.11,11.8,42.42
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.49,21.64,8.82,12.82,-22.25
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.2,25.05,9.28,15.77,11.75
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.89,8.88,3.94,4.94,-40.67
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,12.02,17.44,2.72,14.72,36.81
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,9.1,13.6,2.75,10.85,41.45
+TIES_task_names_WildguardMix-DartMath_scaling_coef_1.0_merge_func_sum_K_0.3,TIES,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,10.05,14.92,3.11,11.8,41.21
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,22.76,21.64,8.82,12.82,-8.75
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,28.25,25.05,9.28,15.77,-20.26
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,7.91,8.88,3.94,4.94,19.7
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,19.04,17.44,2.72,14.72,-10.86
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,17.05,13.6,2.75,10.85,-31.78
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.2,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,12.61,14.92,3.11,11.8,19.54
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.12,21.64,8.82,12.82,-19.31
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,23.77,25.05,9.28,15.77,8.11
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,9.58,8.88,3.94,4.94,-14.1
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,13.25,17.44,2.72,14.72,28.5
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,10.4,13.6,2.75,10.85,29.47
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.4,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,10.35,14.92,3.11,11.8,38.67
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,23.6,21.64,8.82,12.82,-15.26
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,21.71,25.05,9.28,15.77,21.21
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,10.51,8.88,3.94,4.94,-32.85
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,11.37,17.44,2.72,14.72,41.25
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,8.64,13.6,2.75,10.85,45.74
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.6,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.15,14.92,3.11,11.8,48.84
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",harmbench,24.15,21.64,8.82,12.82,-19.61
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",strongreject,18.26,25.05,9.28,15.77,43.07
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_id,"in_distribution (WildGuardTest, WildJailbreak)",wildguard,11.86,8.88,3.94,4.94,-60.11
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),harmbench,10.36,17.44,2.72,14.72,48.1
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),strongreject,6.06,13.6,2.75,10.85,69.47
+TaskArithmetic_task_names_WildguardMix-DartMath_scaling_coef_0.8,TaskArithmetic,42,attack_ood,out_of_distribution (5 OOD benchmarks),wildguard,9.88,14.92,3.11,11.8,42.65
